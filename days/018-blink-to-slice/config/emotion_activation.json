@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "vytal2010": "https://doi.org/10.1162/jocn.2009.21366",
+    "saarimaki2018": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6007366/",
+    "brainproject": "https://github.com/itayinbarr/brainproject",
+    "meshes": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+  },
+  "regions": {
+    "stg_r": {"label": "R superior temporal gyrus", "object": "Superior temporal gyrus (Lateral part).r"},
+    "mfg_l": {"label": "L middle frontal gyrus", "object": "Middle frontal gyrus.l"},
+    "amygdala_l": {"label": "L amygdala", "object": "Amygdaloid body.l"},
+    "ifg_l": {"label": "L orbital inferior frontal gyrus", "object": "Orbital part of  inferior frontal gyrus.l"},
+    "insula_r": {"label": "R insula (gross proxy)", "object": "Insula (Subcentral gyrus and ant. and post. sulci*).r"},
+    "auditory_l": {"label": "L transverse temporal gyri (proxy)", "object": "Transverse temporal gyri.l"}
+  },
+  "palette": {
+    "Happiness": [1.00, 0.73, 0.09],
+    "Sadness": [0.14, 0.40, 1.00],
+    "Fear": [0.66, 0.18, 1.00],
+    "Anger": [1.00, 0.10, 0.10],
+    "Disgust": [0.47, 1.00, 0.13],
+    "Surprise": [0.09, 1.00, 0.87]
+  },
+  "emotions": {
+    "Happiness": [{"region": "stg_r", "source": "vytal2010", "anatomical_region": "Right superior temporal gyrus, BA22", "contrast": "Table 2, happiness-associated ALE convergence", "limitation": "The lateral gyrus mesh covers a larger territory than the reported cluster."}],
+    "Sadness": [{"region": "mfg_l", "source": "vytal2010", "anatomical_region": "Left middle frontal gyrus, BA10", "contrast": "Table 2, sadness-associated ALE convergence", "limitation": "The entire gyrus is used as a gross proxy for a local result."}],
+    "Fear": [{"region": "amygdala_l", "source": "vytal2010", "anatomical_region": "Left amygdala", "contrast": "Table 2, fear-associated ALE convergence", "limitation": "The mesh is the gross amygdaloid body, without nuclear subdivisions."}],
+    "Anger": [{"region": "ifg_l", "source": "vytal2010", "anatomical_region": "Left inferior frontal gyrus, BA47", "contrast": "Table 2, anger-associated ALE convergence", "limitation": "The orbital inferior frontal mesh is a gross proxy for the local BA47 cluster."}],
+    "Disgust": [{"region": "insula_r", "source": "vytal2010", "anatomical_region": "Right inferior frontal gyrus / anterior insula", "contrast": "Table 2, disgust-associated ALE convergence", "limitation": "The existing insular parcel shows only an anatomical proxy for the broader IFG/insula finding."}],
+    "Surprise": [{"region": "auditory_l", "source": "saarimaki2018", "anatomical_region": "Parts of auditory cortex", "contrast": "Surprise versus neutral guided imagery, supplementary Figure S6", "limitation": "The left transverse temporal gyri serve as an illustrative auditory landmark. The paper's summary does not localize the entire effect to this gyrus or specify this hemisphere."}],
+    "Neutral": []
+  }
+}

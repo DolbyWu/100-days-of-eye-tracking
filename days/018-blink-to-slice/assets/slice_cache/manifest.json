@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "steps": 49,
+  "regions": {
+    "emotion_amygdala_l": {
+      "watertight": true,
+      "triangles": 384,
+      "sha256": "af7e2039e79eec9d6aa85f26eec9b465945e64fb29ac829c7d2c30c9a160bdad",
+      "file": "assets/emotion_regions/amygdala_l.obj"
+    },
+    "emotion_auditory_l": {
+      "watertight": true,
+      "triangles": 234,
+      "sha256": "707e55b6506f1a27062ff4d9132f4f6dd1aa85f25a0cafef2257fe1853ee2516",
+      "file": "assets/emotion_regions/auditory_l.obj"
+    },
+    "emotion_ifg_l": {
+      "watertight": true,
+      "triangles": 186,
+      "sha256": "98abe97d8ce9706d3d763fcbc04cf49123f5b4d3547c01f2a6fffed5b45fb922",
+      "file": "assets/emotion_regions/ifg_l.obj"
+    },
+    "emotion_insula_r": {
+      "watertight": true,
+      "triangles": 740,
+      "sha256": "ee65ff767450306df6db66721d81f883193db89f922861eedcd87c9c84926011",
+      "file": "assets/emotion_regions/insula_r.obj"
+    },
+    "emotion_mfg_l": {
+      "watertight": false,
+      "triangles": 2277,
+      "sha256": "42a9b8a25f14d786c3326ed1ab310a89d29a4244ac3e06be2342fde00085dbb6",
+      "file": "assets/emotion_regions/mfg_l.obj"
+    },
+    "emotion_stg_r": {
+      "watertight": true,
+      "triangles": 1072,
+      "sha256": "fe9cfe05ee3657f0410587ad43879c05392eb677e6104aea470c09c5d946b3f4",
+      "file": "assets/emotion_regions/stg_r.obj"
+    },
+    "FEF_L": {
+      "watertight": false,
+      "triangles": 2277,
+      "sha256": "e568292036d902b5c92639c1aa63301785568e0448b1efed2ec038a07de911f5",
+      "file": "assets/meshes/FEF_L.obj"
+    },
+    "FEF_R": {
+      "watertight": false,
+      "triangles": 2277,
+      "sha256": "eab4e29f1ea053fd7187619cea3a369638260248ef78d1c21230d9d3a6c78521",
+      "file": "assets/meshes/FEF_R.obj"
+    },
+    "IPS_L": {
+      "watertight": true,
+      "triangles": 852,
+      "sha256": "1b7ea46088c03bd577f1b6bc3e59195f66f4499c9832d783a76f94bafe386169",
+      "file": "assets/meshes/IPS_L.obj"
+    },
+    "IPS_R": {
+      "watertight": true,
+      "triangles": 852,
+      "sha256": "9c0c06ff2741f252a27e2cb5bc48608166482ee67aa16222f83f35c30d0ba2da",
+      "file": "assets/meshes/IPS_R.obj"
+    },
+    "LGN_L": {
+      "watertight": true,
+      "triangles": 604,
+      "sha256": "d709d7d2394c19cdf6c158e55f4808757b0221213fe5e3aeb2adb23da5902861",
+      "file": "assets/meshes/LGN_L.obj"
+    },
+    "LGN_R": {
+      "watertight": true,
+      "triangles": 604,
+      "sha256": "1c86df9328e31e4f7f4285952d1ce8252cfbbbd584f1796f1b9bc473e2aa16be",
+      "file": "assets/meshes/LGN_R.obj"
+    },
+    "MT_MST_L": {
+      "watertight": true,
+      "triangles": 1312,
+      "sha256": "2187616f0bad12d0008f4bd179f759a32f08ae90bd5376ee771cb6d9dd9f1f8a",
+      "file": "assets/meshes/MT_MST_L.obj"
+    },
+    "MT_MST_R": {
+      "watertight": true,
+      "triangles": 1312,
+      "sha256": "3843d0c354cad9ff0882ac352effd7fb42f468d93ee1669c5a572bb7bb5e625a",
+      "file": "assets/meshes/MT_MST_R.obj"
+    },
+    "SC_L": {
+      "watertight": true,
+      "triangles": 458,
+      "sha256": "2228a0679f628abf1d336cc1da5eb573dc773b99759200ad5dfcbcd49c52f569",
+      "file": "assets/meshes/SC_L.obj"
+    },
+    "SC_R": {
+      "watertight": true,
+      "triangles": 458,
+      "sha256": "0259a8b84be46e835328ad695525ab4698a80dfb10d9c395274ccef081015394",
+      "file": "assets/meshes/SC_R.obj"
+    },
+    "V1_L": {
+      "watertight": false,
+      "triangles": 872,
+      "sha256": "f929122e79bdbb7cb7e40be4206fdfaf8eff7669f72a6e8f647583ced51baf1c",
+      "file": "assets/meshes/V1_L.obj"
+    },
+    "V1_R": {
+      "watertight": false,
+      "triangles": 872,
+      "sha256": "f4b1ffe2e8eced7f787efc27ee3a339cbc5aab6629c68abdb2451f2300f04f95",
+      "file": "assets/meshes/V1_R.obj"
+    },
+    "brain_L": {
+      "watertight": false,
+      "triangles": 55513,
+      "sha256": "cbd2a2c622a3f39f75a67526d559ed7f32111740cfb95dbe6eddcf4422467a20",
+      "file": "assets/meshes/brain_L.obj"
+    },
+    "brain_R": {
+      "watertight": false,
+      "triangles": 55513,
+      "sha256": "345c3ef6122197f71e1fdd4a93d77e02c1b1b23c40e838513fd510a56d97de55",
+      "file": "assets/meshes/brain_R.obj"
+    },
+    "brainstem": {
+      "watertight": false,
+      "triangles": 44686,
+      "sha256": "b1f4a75ba4628983bdef0002c8c48c1c4bf20d639e0e2ed07b682955d26ba89f",
+      "file": "assets/meshes/brainstem.obj"
+    },
+    "cerebellum": {
+      "watertight": false,
+      "triangles": 150509,
+      "sha256": "240e059a737c390ad783043b6e35a1c24ffb245e25ec393dcebdb1bf580e7398",
+      "file": "assets/meshes/cerebellum.obj"
+    },
+    "chiasm": {
+      "watertight": true,
+      "triangles": 1780,
+      "sha256": "79e29f8f93dd256c4a717b93c2fc81151bbe8b32835ba4d9e0eec9c8212a2514",
+      "file": "assets/meshes/chiasm.obj"
+    }
+  },
+  "bounds": [
+    [
+      -0.6582072,
+      -0.5935607,
+      -0.9330792
+    ],
+    [
+      0.6592074,
+      0.9443535,
+      0.7947991
+    ]
+  ],
+  "space": "Z-Anatomy normalized head coordinates; x=left, y=superior, z=anterior; not MNI or MRI",
+  "source_manifest_sha256": "eec7ec313ac2194f1232b33f7f1b57b36df4d2e6c287a69292c9d6e0c382a331"
+}

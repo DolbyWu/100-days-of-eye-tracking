@@ -20,10 +20,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 015 | Interactive Eye Circles | [Open Day 015](days/015-eye-flow/) | [Fire preview](days/015-eye-flow/media/fire-ring.mp4) |
 | 016 | The Seeing Brain | [Open Day 016](days/016-seeing-brain/) | [Watch video](https://youtu.be/_Fubeu3Un7g) |
 | 017 | The Seeing Brain · Emotion Study | [Open Day 017](days/017-neural-silk/) | [TouchDesigner setup](days/017-neural-silk/#emotion-study) |
+| 018 | The Seeing Brain · Blink to Slice | [Open Day 018](days/018-blink-to-slice/) | [MRI archive and setup](days/018-blink-to-slice/) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 017 · The Seeing Brain · Emotion Study
+## Latest — Day 018 · The Seeing Brain · Blink to Slice
+
+[![Day 018 live Neon dashboard, 3D brain, and MRI slice archive](days/018-blink-to-slice/media/cover.png)](days/018-blink-to-slice/)
+
+Two quick blinks save a numbered MRI template slice with colors from the pre-blink 3D brain visualization. [Open the Day 018 project and setup guide](days/018-blink-to-slice/).
+
+## Day 017 · The Seeing Brain · Emotion Study
 
 [![Day 017 preview of the translucent anatomical head and emotion dashboard during a synthetic replay](days/017-neural-silk/media/cover.png)](days/017-neural-silk/)
 

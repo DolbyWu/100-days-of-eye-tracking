@@ -1,0 +1,17 @@
+{
+  "method": "Axis-aligned brain bounds fit, approximate visualization alignment",
+  "mask": "TemplateFlow MNI152NLin2009cAsym res-01 desc-brain mask",
+  "mask_sha256": "e40bb1816736504d4c25abc243c1c8503df1d308f64c048318aa4b829e09a7ae",
+  "scale": [
+    109.30499783439473,
+    104.75274792211928,
+    100.1356252513957
+  ],
+  "offset": [
+    96.05466342941698,
+    121.74261022897272,
+    65.43657181915611
+  ],
+  "source_axes": "left/superior/anterior",
+  "target_axes": "right/anterior/superior"
+}
