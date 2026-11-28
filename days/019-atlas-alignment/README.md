@@ -41,3 +41,10 @@ one emotion, including the transition from Neutral back to Surprise.
 The first gesture selects Surprise when Manual mode is inactive. The sequence
 then cycles through Happiness, Sadness, Fear, Anger, Disgust, and Neutral.
 The gesture uses the Mac camera hand landmarks and pauses during skull separation.
+
+## References
+
+- Vytal, K., & Hamann, S. (2010). *Neuroimaging support for discrete neural correlates of basic emotions: A voxel-based meta-analysis*. Journal of Cognitive Neuroscience. The project draws on this analysis for happiness, sadness, fear, anger, and disgust. [DOI: 10.1162/jocn.2009.21366](https://doi.org/10.1162/jocn.2009.21366)
+- Saarimäki, H., et al. (2018). *Distributed affective space represents multiple emotion categories across the human brain*. Social Cognitive and Affective Neuroscience. The guided imagery and fMRI study informs the project's surprise visualization. [DOI: 10.1093/scan/nsy018](https://doi.org/10.1093/scan/nsy018)
+- Kragel, P. A., & LaBar, K. S. (2015). *Multivariate neural biomarkers of emotional states are categorically distinct*. Social Cognitive and Affective Neuroscience. This music- and film-evoked fMRI study informs the broader visual concept. Its seven experimental categories differ from the project's gesture menu. [DOI: 10.1093/scan/nsv032](https://doi.org/10.1093/scan/nsv032)
+- Manera, A. L., et al. (2020). *CerebrA, registration and manual label correction of Mindboggle-101 atlas for MNI-ICBM152 template*. Scientific Data. The atlas provides the matching anatomical labels for the 3D highlights and MRI overlays. [DOI: 10.1038/s41597-020-0557-9](https://doi.org/10.1038/s41597-020-0557-9)
