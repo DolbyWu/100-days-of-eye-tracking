@@ -21,10 +21,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 016 | The Seeing Brain | [Open Day 016](days/016-seeing-brain/) | [Watch video](https://youtu.be/_Fubeu3Un7g) |
 | 017 | The Seeing Brain · Emotion Study | [Open Day 017](days/017-neural-silk/) | [TouchDesigner setup](days/017-neural-silk/#emotion-study) |
 | 018 | The Seeing Brain · Blink to Slice | [Open Day 018](days/018-blink-to-slice/) | [MRI archive and setup](days/018-blink-to-slice/) |
+| 019 | The Seeing Brain · Atlas Alignment | [Open Day 019](days/019-atlas-alignment/) | [Aligned MRI preview](days/019-atlas-alignment/media/alignment-test.png) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 018 · The Seeing Brain · Blink to Slice
+## Latest — Day 019 · The Seeing Brain · Atlas Alignment
+
+[![Day 019 atlas-aligned MRI preview](days/019-atlas-alignment/media/alignment-test.png)](days/019-atlas-alignment/)
+
+MRI overlays and 3D highlights use shared CerebrA labels. Turn your right palm over to cycle emotions, then blink twice to save a slice. [Open Day 019](days/019-atlas-alignment/).
+
+## Day 018 · The Seeing Brain · Blink to Slice
 
 [![Day 018 live Neon dashboard, 3D brain, and MRI slice archive](days/018-blink-to-slice/media/cover.png)](days/018-blink-to-slice/)
 
