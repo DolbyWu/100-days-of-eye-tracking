@@ -58,6 +58,18 @@ BrainProject references the same Z-Anatomy source. The OBJ parcels were exported
 
 The output displays **Research-informed emotion visualization. Estimated affect, not measured brain activity.** Eye tracking does not directly measure neural activity. Establishing affect from eye data requires independent validation.
 
+### Emotion decoding reference
+
+Kragel, P. A., & LaBar, K. S. (2015). **Multivariate neural biomarkers of emotional states are categorically distinct.** *Social Cognitive and Affective Neuroscience, 10*(11), 1437–1448. [DOI: 10.1093/scan/nsv032](https://doi.org/10.1093/scan/nsv032).
+
+This fMRI study informs the project's use of distributed emotion-associated patterns. It does not validate emotion prediction from Neon eye measurements. Its categories include contentment and amusement; they are not identical to the seven labels used in this interface.
+
+![Reference figure showing distributed emotion-related brain patterns and classification confusion matrices across three studies](media/kragel-labar-2016-figure-4.jpeg)
+
+**Figure source:** the complete image supplied for this project is **Figure 4** in Kragel, P. A., & LaBar, K. S. (2016), *Decoding the nature of emotion in the brain*, *Trends in Cognitive Sciences, 20*(6), 444–455. [DOI: 10.1016/j.tics.2016.03.011](https://doi.org/10.1016/j.tics.2016.03.011) · [Authors' PDF, page 452](https://dibs-web01.vm.duke.edu/labar/pdfs/Kragel%26LaBar_2016b.pdf#page=9). **Panel B corresponds to the 2015 study cited above; the full A–C composite is from the 2016 review.** Image credit: the source authors and publishers; this reference image is not covered by the project's code or anatomical-asset licenses.
+
+The colored maps and confusion matrices illustrate brain-imaging research. They are not registered activation masks for this model, universal emotion color codes, or performance results of this application. Day 17's illumination colors are artistic labels, and Live mode remains **Unknown** without a validated eye-only model.
+
 ### Rebuild and test
 
 The included OBJ files are ready to use. To regenerate them, first prepare the pinned Blender source using the [Day 016 asset instructions](../016-seeing-brain/#reproduce-the-build), then run `src/prepare_emotion_meshes.py` and `src/prepare_exploded_skull.py` in Blender from this directory. See [anatomical asset credits and build notes](assets/README.md). To rebuild the TouchDesigner version, open the Saccade Study and run `emotion/touchdesigner/build_network.py` from its Textport. The script embeds the temporal feature and dashboard adapters and saves a new project file. It expects the target project filename to be available. Run `python3 -m unittest discover -s tests -v` to check the temporal features, replay format, and saccade task state.
