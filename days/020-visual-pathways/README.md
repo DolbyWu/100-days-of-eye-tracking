@@ -1,5 +1,10 @@
 # Day 020 · Visual Pathways
 
+![Day 020 showing fingertip MRI selection and left superior quadrantanopia in both live eye previews](media/cover.png)
+
+The cover shows the right Meyer loop example. Both previews lose the upper-left
+part of the field relative to fixation.
+
 Open [Day20-MRI-Insert.toe](Day20-MRI-Insert.toe) in TouchDesigner 2025.33230
 on macOS. Select `/project1/seeing_brain` and open **Visual Pathways**.
 View `out_scan`. Use the existing [Neon bridge](../012-gaze-fluid/) on OSC
@@ -28,12 +33,29 @@ artistic mode inspired by research on hallucinations.
 | Right Meyer loop | Left upper quadrant in both eyes |
 | Right parietal optic radiation | Left lower quadrant in both eyes |
 
+## Why the patterns differ
+
+At the optic chiasm, fibers from the nasal half of each retina cross. They
+carry information from the outer half of that eye's visual field. Damage at
+the chiasm can therefore affect the outside of each eye's field. Past the
+chiasm, each optic tract carries information from the opposite half of
+visual space for both eyes. A right optic tract lesion can therefore affect
+the left half in both previews.
+
+The optic radiations divide this information further. The right temporal
+branch (Meyer loop) carries the left upper field. The right parietal branch
+carries the left lower field. A left central scotoma shows loss around fixation
+in one eye and can have several causes.
+
 The patterns are teaching examples. A central scotoma can have multiple
 causes. The MRI comes from a public anatomical template. Yellow markers locate
 illustrative sites approximately. The reconstructed pathway fibers are
 schematic. The scene uses black to make field loss visible. It does not measure
 brain activity, diagnose an individual, or reproduce their subjective vision.
 
+## Research references
+
+- [Horton and Hoyt, retinotopic organization in human striate cortex](https://doi.org/10.1001/archopht.1991.01080060080030)
 - [Clinical assessment of visual fields and localization](https://www.ncbi.nlm.nih.gov/books/NBK220/)
 - [MRI and visual field loss in chiasmal compression](https://doi.org/10.1097/WNO.0000000000000763)
 - [Zhang et al., 904 cases of homonymous hemianopia](https://doi.org/10.1212/01.wnl.0000203913.12088.93)

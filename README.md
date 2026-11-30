@@ -28,6 +28,8 @@ Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready
 
 ## Latest — Day 020 · Visual Pathways
 
+[![Day 020: simulated left superior quadrantanopia in both live eye previews](days/020-visual-pathways/media/cover.png)](days/020-visual-pathways/)
+
 Pinch an MRI card from a fingertip and insert it into the 3D brain. The marked structure lights up, and two live first-person views show the corresponding field loss. [Open Day 020](days/020-visual-pathways/).
 
 ## Day 019 · The Seeing Brain · Atlas Alignment
