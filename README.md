@@ -22,10 +22,15 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 017 | The Seeing Brain · Emotion Study | [Open Day 017](days/017-neural-silk/) | [TouchDesigner setup](days/017-neural-silk/#emotion-study) |
 | 018 | The Seeing Brain · Blink to Slice | [Open Day 018](days/018-blink-to-slice/) | [MRI archive and setup](days/018-blink-to-slice/) |
 | 019 | The Seeing Brain · Atlas Alignment | [Open Day 019](days/019-atlas-alignment/) | [Aligned MRI preview](days/019-atlas-alignment/media/alignment-test.png) |
+| 020 | Visual Pathways · MRI Insert | [Open Day 020](days/020-visual-pathways/) | [Controls and research](days/020-visual-pathways/#five-lesion-cards) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 019 · The Seeing Brain · Atlas Alignment
+## Latest — Day 020 · Visual Pathways
+
+Pinch an MRI card from a fingertip and insert it into the 3D brain. The marked structure lights up, and two live first-person views show the corresponding field loss. [Open Day 020](days/020-visual-pathways/).
+
+## Day 019 · The Seeing Brain · Atlas Alignment
 
 [![Day 019 atlas-aligned MRI preview](days/019-atlas-alignment/media/alignment-test.png)](days/019-atlas-alignment/)
 
