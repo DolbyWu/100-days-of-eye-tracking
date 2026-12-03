@@ -23,10 +23,15 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 018 | The Seeing Brain · Blink to Slice | [Open Day 018](days/018-blink-to-slice/) | [MRI archive and setup](days/018-blink-to-slice/) |
 | 019 | The Seeing Brain · Atlas Alignment | [Open Day 019](days/019-atlas-alignment/) | [Aligned MRI preview](days/019-atlas-alignment/media/alignment-test.png) |
 | 020 | Visual Pathways · MRI Insert | [Open Day 020](days/020-visual-pathways/) | [Controls and research](days/020-visual-pathways/#five-lesion-cards) |
+| 022 | Skull Cycle and MRI Folio | [Open Day 022](days/022-mri-folio/) | [TouchDesigner project](days/022-mri-folio/Day22-Skull-Cycle.toe) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 020 · Visual Pathways
+## Latest — Day 022 · Skull Cycle and MRI Folio
+
+Make a fist to form a particle skull over your face. Pull a research card from a fingertip and insert it into the brain to change the live camera image. A paired MRI slice and 3D brain show the same highlighted atlas regions, with a short description of the visual effect and the related research. [Open Day 022](days/022-mri-folio/).
+
+## Day 020 · Visual Pathways
 
 [![Day 020: simulated left superior quadrantanopia in both live eye previews](days/020-visual-pathways/media/cover.png)](days/020-visual-pathways/)
 

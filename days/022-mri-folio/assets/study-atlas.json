@@ -1,0 +1,125 @@
+{
+  "fragmentation": {
+    "axis": 1,
+    "slice": 57,
+    "doi": "10.1016/j.neuropsychologia.2015.07.003",
+    "regions": {
+      "lateral": {
+        "ids": [
+          85,
+          34
+        ],
+        "rgb": [
+          250,
+          174,
+          90
+        ]
+      },
+      "superior": {
+        "ids": [
+          60,
+          9
+        ],
+        "rgb": [
+          194,
+          124,
+          249
+        ]
+      }
+    }
+  },
+  "contrast": {
+    "axis": 2,
+    "slice": 86,
+    "doi": "10.1523/JNEUROSCI.1852-08.2008",
+    "regions": {
+      "pericalcarine": {
+        "ids": [
+          57,
+          6
+        ],
+        "rgb": [
+          84,
+          213,
+          254
+        ]
+      }
+    }
+  },
+  "motion": {
+    "axis": 2,
+    "slice": 67,
+    "doi": "10.1176/appi.ajp.2018.18010072",
+    "regions": {
+      "temporal": {
+        "ids": [
+          79,
+          28
+        ],
+        "rgb": [
+          103,
+          244,
+          157
+        ]
+      }
+    }
+  },
+  "depth": {
+    "axis": 2,
+    "slice": 86,
+    "doi": "10.1016/j.neuroimage.2009.03.033",
+    "regions": {
+      "pericalcarine": {
+        "ids": [
+          57,
+          6
+        ],
+        "rgb": [
+          98,
+          147,
+          255
+        ]
+      },
+      "lateral": {
+        "ids": [
+          85,
+          34
+        ],
+        "rgb": [
+          255,
+          130,
+          132
+        ]
+      }
+    }
+  },
+  "hallucination": {
+    "axis": 2,
+    "slice": 62,
+    "doi": "10.1093/schbul/sbu031",
+    "regions": {
+      "amygdala": {
+        "ids": [
+          70,
+          19
+        ],
+        "rgb": [
+          255,
+          111,
+          198
+        ]
+      },
+      "lingual": {
+        "ids": [
+          63,
+          12
+        ],
+        "rgb": [
+          168,
+          241,
+          137
+        ]
+      }
+    }
+  }
+}
