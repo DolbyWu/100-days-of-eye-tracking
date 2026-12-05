@@ -3,6 +3,7 @@ import math
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import sys
+from types import SimpleNamespace
 import unittest
 
 try:
@@ -45,6 +46,23 @@ class TestSurface(unittest.TestCase):
         self.mapper.update(self.bgr,now=10)
         self.assertIsNotNone(self.mapper.map_xy(600,400,now=10.1))
         self.assertIsNone(self.mapper.map_xy(600,400,now=10.4))
+
+    def test_layout_can_allow_small_corner_error_across_the_screen(self):
+        import json
+        detections=self.mapper.detector.detect(cv2.cvtColor(self.bgr,cv2.COLOR_BGR2GRAY))
+        inset_corners=[SimpleNamespace(tag_id=tag.tag_id,
+                                      corners=tag.center+.86*(tag.corners-tag.center))
+                       for tag in detections]
+        detector=SimpleNamespace(detect=lambda image:inset_corners)
+        self.mapper.detector=detector
+        self.assertFalse(self.mapper.update(self.bgr))
+        self.layout['fit_tolerance_px']=12
+        self.path.write_text(json.dumps(self.layout))
+        mapper=SurfaceMapper(self.path)
+        mapper.detector=detector
+        self.assertTrue(mapper.update(self.bgr))
+        self.assertEqual(mapper.marker_count,4)
+        np.testing.assert_allclose(mapper.map_xy(600,400),(600,400),atol=2)
 
     def test_bridge_requires_mapped_surface(self):
         class Output:

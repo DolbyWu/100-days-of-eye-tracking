@@ -24,10 +24,15 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 019 | The Seeing Brain · Atlas Alignment | [Open Day 019](days/019-atlas-alignment/) | [Aligned MRI preview](days/019-atlas-alignment/media/alignment-test.png) |
 | 020 | Visual Pathways · MRI Insert | [Open Day 020](days/020-visual-pathways/) | [Controls and research](days/020-visual-pathways/#five-lesion-cards) |
 | 022 | Skull Cycle and MRI Folio | [Open Day 022](days/022-mri-folio/) | [TouchDesigner project](days/022-mri-folio/Day22-Skull-Cycle.toe) |
+| 023 | Unfolding Neural Film | [Open Day 023](days/023-unfolding-neural-film/) | [TouchDesigner project](days/023-unfolding-neural-film/Day23-Unfolding-Neural-Film.toe) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 022 · Skull Cycle and MRI Folio
+## Latest — Day 023 · Unfolding Neural Film
+
+Stretch a whole-brain MRI between your fingertips through green oscilloscope traces. Select a tag and blink or hold your gaze to send its real MRI slice into a cube. Collect the slices to assemble a grayscale volume. [Open Day 023](days/023-unfolding-neural-film/).
+
+## Day 022 · Skull Cycle and MRI Folio
 
 Make a fist to form a particle skull over your face. Pull a research card from a fingertip and insert it into the brain to change the live camera image. A paired MRI slice and 3D brain show the same highlighted atlas regions, with a short description of the visual effect and the related research. [Open Day 022](days/022-mri-folio/).
 

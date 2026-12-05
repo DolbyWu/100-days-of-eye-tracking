@@ -21,7 +21,10 @@ def load_layout(path):
         markers[int(key)] = corners
     if len(markers) < 3:
         raise ValueError("At least three unique AprilTags are required")
-    return (int(width), int(height)), markers
+    tolerance = float(data.get("fit_tolerance_px", 5.0))
+    if not math.isfinite(tolerance) or tolerance <= 0:
+        raise ValueError("AprilTag fit tolerance must be positive and finite")
+    return (int(width), int(height)), markers, tolerance
 
 
 class SurfaceMapper:
@@ -31,7 +34,7 @@ class SurfaceMapper:
         from pupil_apriltags import Detector
         self.cv2 = cv2
         self.np = __import__("numpy")
-        self.size, self.markers = load_layout(layout_path)
+        self.size, self.markers, self.fit_tolerance = load_layout(layout_path)
         self.detector = Detector(families="tag36h11", nthreads=2,
                                  quad_decimate=2.0, decode_sharpening=1.0)
         self.min_tags = min_tags
@@ -63,7 +66,7 @@ class SurfaceMapper:
             return False
         src = self.np.asarray(source, dtype=self.np.float32)
         dst = self.np.asarray(target, dtype=self.np.float32)
-        matrix, mask = self.cv2.findHomography(src, dst, self.cv2.RANSAC, 5.0)
+        matrix, mask = self.cv2.findHomography(src, dst, self.cv2.RANSAC, self.fit_tolerance)
         if matrix is None or not self.np.isfinite(matrix).all():
             return False
         self.inlier_count = int(mask.sum()) if mask is not None else 0

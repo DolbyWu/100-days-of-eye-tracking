@@ -1,0 +1,4 @@
+__pycache__/
+.gaze-calibration.json
+.Verify*.toe
+*.1.toe
