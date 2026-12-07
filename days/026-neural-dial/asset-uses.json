@@ -1,0 +1,40 @@
+{
+  "assets": [
+    {
+      "id": "day20-skull",
+      "use": "Simplified Z-Anatomy skull mesh, preserved shared head coordinates."
+    },
+    {
+      "id": "cerebra-2009c-labels",
+      "use": "Smoothed labeled subcortical and ventricular surfaces in the Day 19 shared head transform."
+    },
+    {
+      "id": "mni152-2009c-t1w",
+      "use": "Source template for CerebrA alignment and all 229 native coronal sections, spaced 1 mm apart, for the two-hand glass scanner."
+    },
+    {
+      "id": "hcp842-recobundles-80",
+      "use": "32 representative streamlines per bundle, resampled to 28 points and rendered as slim tubes. Common MNI display transform, without cross-atlas nonlinear registration."
+    },
+    {
+      "id": "microns-v1300-pyramidal-mesh",
+      "use": "Decimated real mouse pyramidal-cell mesh, normalized for head-mounted presentation."
+    },
+    {
+      "id": "microns-v661-example-skeleton",
+      "use": "Separate real mouse neuron skeleton converted to a tubular branching mesh."
+    },
+    {
+      "id": "neuro3dmodels-kofi",
+      "use": "Research reference for anatomy, directional tract coloring and cellular zoom."
+    },
+    {
+      "id": "neuro3dmodels-open-collection",
+      "use": "Research reference for source data and asset reuse terms."
+    },
+    {
+      "id": "neuro3dmodels-action-potentials",
+      "use": "Original licensed 3-second animation loop as final full-screen camera filter, center-cropped to fill landscape with on-screen author/data/license credit. Simulated activity on reconstructed mouse neuron."
+    }
+  ]
+}

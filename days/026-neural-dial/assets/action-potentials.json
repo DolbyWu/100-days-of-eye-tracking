@@ -1,0 +1,20 @@
+{
+  "title": "Approach Animation - Action Potentials",
+  "creator": "Neuro3DModels / Oskar Żółciński",
+  "source_url": "https://ko-fi.com/s/8e8eed66fc",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "source_data": "MICrONS Consortium, mouse visual cortex, Nature 2025",
+  "doi": "10.1038/s41586-025-08790-w",
+  "activity": "simulated, not measured",
+  "sha256": "db567f491757197f4af219dd52227dbfc5bf02a2bf84a48892ee91bc93b33e26",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "duration_seconds": 3.008,
+  "original_file": "Approach - Action Potentials.mp4",
+  "acquired": "2026-12-07",
+  "display_transform": "Center cover to 1280x720; RGB blended with live camera. Audio not used."
+}
