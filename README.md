@@ -25,6 +25,7 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 020 | Visual Pathways · MRI Insert | [Open Day 020](days/020-visual-pathways/) | [Controls and research](days/020-visual-pathways/#five-lesion-cards) |
 | 022 | Skull Cycle and MRI Folio | [Open Day 022](days/022-mri-folio/) | [TouchDesigner project](days/022-mri-folio/Day22-Skull-Cycle.toe) |
 | 023 | Unfolding Neural Film | [Open Day 023](days/023-unfolding-neural-film/) | [TouchDesigner project](days/023-unfolding-neural-film/Day23-Unfolding-Neural-Film.toe) |
+| 024 | MRI Window | [Open Day 024](days/024-mri-window/) | [TouchDesigner project](days/024-mri-window/Day24-MRI-Window.toe) |
 | 026 | Neural Dial | [Open Day 026](days/026-neural-dial/) | [TouchDesigner project](days/026-neural-dial/Day26-Neural-Dial.toe) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
@@ -32,6 +33,10 @@ Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready
 ## Latest — Day 026 · Neural Dial
 
 Turn your palm to move from the skull to the brain, ventricles and nerve fibers. Open the other hand on its own to reveal a reconstructed neuron and a full-screen action-potential animation. Hold up both hands and move the glass window vertically to scan all 229 coronal MRI sections across the live portrait. [Open Day 026](days/026-neural-dial/).
+
+## Day 024 · MRI Window
+
+Frame the live portrait with your fingertips to reveal a sheet of MRI film. Blink to collect the first three slices, then scan more tiles with your gaze. Once 20 slices have landed, the rest fly into the cube in sequence to complete the 64-slice brain. [Open Day 024](days/024-mri-window/).
 
 ## Day 023 · Unfolding Neural Film
 
