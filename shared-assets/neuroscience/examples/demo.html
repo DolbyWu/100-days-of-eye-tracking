@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuroscience interaction examples</title>
+<style>
+:root{color-scheme:dark;background:#0f1418;color:#e7eef0;font:16px system-ui}
+body{margin:2rem auto;padding:0 1rem;max-width:900px} header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
+h1{font-size:1.3rem;margin:0}select,button,input{font:inherit}select,button{color:inherit;background:#222d32;border:1px solid #6d7c80;border-radius:4px;padding:.55rem}
+canvas{width:100%;aspect-ratio:3/2;display:block;background:#151d21;border:1px solid #35454c;touch-action:none}label,output{display:block;margin:.75rem 0}a{color:#99e8dd}
+</style>
+<header><h1>Neuroscience interaction examples</h1><select id="mode" aria-label="Example">
+<option>Gaze-based anatomy</option><option>Blink pulse (simulated)</option><option>Gaze branch highlight</option><option>Skeleton explorer</option><option>Hand rotation and exploded brain</option><option>Gaze-selected MRI film</option><option>Macro to micro</option><option>Handheld-style exploration game</option>
+</select></header>
+<p id="instructions"></p>
+<canvas id="view" width="840" height="560" tabindex="0" aria-label="Interactive neuroscience visualization"></canvas>
+<label id="spread-label">Simulated hand spread <input id="spread" type="range" min="0" max="1" step=".01" value="0"></label>
+<button id="blink">Simulate blink</button>
+<output id="status"></output>
+<footer><a href="ATTRIBUTION.md">Source attribution</a></footer>
+<script src="demo.js" defer></script>
+</html>

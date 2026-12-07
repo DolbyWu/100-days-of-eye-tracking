@@ -1,0 +1,8 @@
+# MICrONS sample data and derivatives
+
+Credit the MICrONS Consortium and the Allen Institute, Princeton University, Baylor College of Medicine, and the participating laboratories listed in the release. The project applies CC BY 4.0 to its published materials and asks users to cite the relevant release. [Terms and license](https://www.microns-explorer.org/terms-and-conditions) · [Citation policy](https://www.microns-explorer.org/citation-policy) · [Functional connectomics paper](https://doi.org/10.1038/s41586-025-08790-w)
+
+- **v1300 PLY mesh** uses tutorial segment `864691135572530981` at LOD 3. CloudVolume supplied aligned-space vertices and triangle indices. They were serialized as PLY without normalization or extra decimation. [Mesh tutorial](https://tutorial.microns-explorer.org/quickstart_notebooks/06-cloudvolume-download-mesh.html)
+- **v661 SWC and meshwork** are the tutorial example for segment `864691135122603047` and nucleus `292685`. The catalog pins the individually fetched files. [Static repository example](https://tutorial.microns-explorer.org/static-repositories.html#example-load-cell-with-known-nucleus-id-and-segment-id)
+- **Synapse CSV** is a labeled excerpt of the v661 meshwork with the first 64 incoming and 64 outgoing records in source order. Its JSON sidecar records the original SHA-256 and coordinate field. Treat the 18-digit segment identifiers as strings in JavaScript.
+- **Simulated pulse MP4** projects the v661 skeleton to XY and adds synthetic highlights. Its JSON sidecar records the transform and source fingerprint. The animation depicts a visualization cue.

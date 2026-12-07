@@ -188,3 +188,7 @@ The mouse playgrounds run directly in the browser. Live eye tracking requires th
 [![Watch Blink Bloom on YouTube](days/004-blink-bloom/media/blink-bloom-video-cover.png)](https://youtu.be/rY8b1xuCErE)
 
 [Watch on YouTube](https://youtu.be/rY8b1xuCErE) · [View the screenshots](days/004-blink-bloom/#gallery)
+
+## Shared neuroscience assets
+
+Find reusable anatomy, MRI, and cell-scale data, prepare format-specific assets, and generate project attribution with the [shared neuroscience asset library](shared-assets/neuroscience/README.md).

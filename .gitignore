@@ -1,2 +1,13 @@
 .DS_Store
 node_modules/
+
+# Neuroscience downloads and reproducible output
+/shared-assets/neuroscience/cache/*
+!/shared-assets/neuroscience/cache/.gitkeep
+/shared-assets/neuroscience/processed/*
+!/shared-assets/neuroscience/processed/.gitkeep
+/shared-assets/neuroscience/previews/*
+!/shared-assets/neuroscience/previews/.gitkeep
+!/shared-assets/neuroscience/previews/samples/
+/shared-assets/neuroscience/.venv/
+**/__pycache__/

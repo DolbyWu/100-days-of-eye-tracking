@@ -1,0 +1,9 @@
+# Install the processing tools in a separate Python environment.
+numpy>=1.26,<3
+nibabel>=5.2,<6
+pydicom>=3,<4
+tifffile>=2024.8.30
+trimesh>=4.6,<5
+fast-simplification>=0.1.11,<0.2
+pillow>=10,<13
+matplotlib>=3.8,<4

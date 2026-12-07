@@ -1,0 +1,8 @@
+{
+  "source_sha256": "d05a823e3593e7a62149ebaf0eac0a59c4bc48ce995bbbc14e16b343184ad7b0",
+  "limit_per_direction": 64,
+  "coordinate_system": "MICrONS minnie65 v661 meshwork ctr_pt_position",
+  "units": "native annotation voxel indices",
+  "ids": "read IDs as strings in Javascript",
+  "selection": "First rows sorted by original row index within each direction, no coordinate transform"
+}

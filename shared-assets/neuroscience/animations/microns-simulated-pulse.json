@@ -1,0 +1,8 @@
+{
+  "source_asset_id": "microns-v661-example-skeleton",
+  "source_sha256": "e68193211d6344399846bb1e09150f21ea7f0fb5cfd7e709866fc67d2c636a16",
+  "frames": 48,
+  "fps": 24,
+  "projection": "XY orthographic, centered and uniformly scaled",
+  "animation": "Synthetic moving highlights on anatomical branches. No recorded neural activity."
+}
