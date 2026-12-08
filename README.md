@@ -27,7 +27,7 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 023 | Unfolding Neural Film | [Open Day 023](days/023-unfolding-neural-film/) | [TouchDesigner project](days/023-unfolding-neural-film/Day23-Unfolding-Neural-Film.toe) |
 | 024 | MRI Window | [Open Day 024](days/024-mri-window/) | [TouchDesigner project](days/024-mri-window/Day24-MRI-Window.toe) |
 | 026 | Neural Dial | [Open Day 026](days/026-neural-dial/) | [TouchDesigner project](days/026-neural-dial/Day26-Neural-Dial.toe) |
-| 031 | The Invisible Reflex | [Open Day 031](days/031-the-invisible-reflex/) | [Unity simulation and live setup](days/031-the-invisible-reflex/#run-in-unity) |
+| 031 | The Invisible Reflex | [Open Day 031](days/031-the-invisible-reflex/) | [Watch video](https://youtu.be/MK35ZdpS2gw) · [Unity setup](days/031-the-invisible-reflex/#run-in-unity) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
@@ -35,7 +35,7 @@ Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready
 
 [![Day 031 simulation showing both eye signals and the skull opening around the brain](days/031-the-invisible-reflex/media/cover.png)](days/031-the-invisible-reflex/)
 
-Watch both eyes compensate as a seated participant turns. A translucent skull opens into its constituent bone groups while a modeled pathway lights across the brainstem. The project runs in Unity with simulated data or with Quest 3 and Pupil Labs Neon. [Open Day 031](days/031-the-invisible-reflex/).
+Watch both eyes compensate as a seated participant turns. A translucent skull opens into its constituent bone groups while a modeled pathway lights across the brainstem. The project runs in Unity with simulated data or with Quest 3 and Pupil Labs Neon. [Watch the Day 031 video](https://youtu.be/MK35ZdpS2gw) · [Open Day 031](days/031-the-invisible-reflex/)
 
 ## Day 026 · Neural Dial
 

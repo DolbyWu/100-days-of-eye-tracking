@@ -2,7 +2,9 @@
 
 A Unity observation station for seated rotation with Meta Quest 3 and Pupil Labs Neon. An operator turns the chair while the wearer looks at a room-fixed white point on a dark background. The desktop view shows both infrared eye feeds, independent horizontal eye-motion bands, pupil size, gaze X/Y and a translucent 3D skull.
 
-![Simulated Observation view with the skull opened around the brain and a cyan pathway lit near the brainstem](media/cover.png)
+[![Simulated Observation view with the skull opened around the brain and a cyan pathway lit near the brainstem](media/cover.png)](https://youtu.be/MK35ZdpS2gw)
+
+[Watch the Day 031 video on YouTube](https://youtu.be/MK35ZdpS2gw)
 
 The skull turns with the tracked head pose. During rotation, 13 bone groups separate to expose the brain and brainstem. They close as the head slows. When the two eye signals indicate counter-rotation, a cyan pulse crosses the brainstem midline and branches toward the two eyes. The pathway mirrors when the turn reverses.
 
