@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "companionIp": "",
+  "companionApiPort": 8080,
+  "websocketPort": 8686,
+  "rtspPort": 8086,
+  "showEyeVideo": true,
+  "eyeVideoTransport": "udp",
+  "decoderPath": "",
+  "firstEye": "unknown",
+  "mountCalibrationVerified": false,
+  "calibrationId": "",
+  "mountPositionMeters": { "x": 0, "y": 0, "z": 0 },
+  "mountRotationDegrees": { "x": 0, "y": 0, "z": 0 }
+}
+

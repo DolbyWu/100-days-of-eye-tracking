@@ -1,0 +1,108 @@
+{
+  "parts": [
+    {
+      "name": "frontal",
+      "offset": {
+        "x": 0,
+        "y": 0.43,
+        "z": 0.43
+      }
+    },
+    {
+      "name": "occipital",
+      "offset": {
+        "x": 0,
+        "y": -0.1,
+        "z": -0.74
+      }
+    },
+    {
+      "name": "base",
+      "offset": {
+        "x": 0,
+        "y": -0.42,
+        "z": -0.32
+      }
+    },
+    {
+      "name": "nose",
+      "offset": {
+        "x": 0,
+        "y": 0.02,
+        "z": 0.63
+      }
+    },
+    {
+      "name": "mandible",
+      "offset": {
+        "x": 0,
+        "y": -0.73,
+        "z": 0.19
+      }
+    },
+    {
+      "name": "parietal_l",
+      "offset": {
+        "x": 0.52,
+        "y": 0.52,
+        "z": -0.12
+      }
+    },
+    {
+      "name": "temporal_l",
+      "offset": {
+        "x": 0.68,
+        "y": -0.13,
+        "z": -0.27
+      }
+    },
+    {
+      "name": "cheek_l",
+      "offset": {
+        "x": 0.62,
+        "y": 0.03,
+        "z": 0.33
+      }
+    },
+    {
+      "name": "maxilla_l",
+      "offset": {
+        "x": 0.38,
+        "y": -0.4,
+        "z": 0.44
+      }
+    },
+    {
+      "name": "parietal_r",
+      "offset": {
+        "x": -0.52,
+        "y": 0.52,
+        "z": -0.12
+      }
+    },
+    {
+      "name": "temporal_r",
+      "offset": {
+        "x": -0.68,
+        "y": -0.13,
+        "z": -0.27
+      }
+    },
+    {
+      "name": "cheek_r",
+      "offset": {
+        "x": -0.62,
+        "y": 0.03,
+        "z": 0.33
+      }
+    },
+    {
+      "name": "maxilla_r",
+      "offset": {
+        "x": -0.38,
+        "y": -0.4,
+        "z": 0.44
+      }
+    }
+  ]
+}

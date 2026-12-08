@@ -1,0 +1,133 @@
+{
+  "sourceCommit": "75d8774d109406e7353b310e5f1f9d10e1e99dbc",
+  "shape": [
+    193,
+    229,
+    193
+  ],
+  "affine": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -96.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -132.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -78.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "voxelAxes": [
+    "Right",
+    "Anterior",
+    "Superior"
+  ],
+  "cerebraLabels": {
+    "left": 57,
+    "right": 6
+  },
+  "modelCenter": [
+    96.0,
+    115.5,
+    80.0
+  ],
+  "modelScale": 0.008397790055248619,
+  "modelOffset": [
+    0,
+    0.32,
+    -0.08
+  ],
+  "views": [
+    {
+      "id": "sagittal-0",
+      "plane": "Sagittal",
+      "index": 87,
+      "rasMm": -9.0,
+      "edge": "P/A/S",
+      "hasOverlay": true
+    },
+    {
+      "id": "sagittal-1",
+      "plane": "Sagittal",
+      "index": 96,
+      "rasMm": 0.0,
+      "edge": "P/A/S",
+      "hasOverlay": false
+    },
+    {
+      "id": "sagittal-2",
+      "plane": "Sagittal",
+      "index": 105,
+      "rasMm": 9.0,
+      "edge": "P/A/S",
+      "hasOverlay": true
+    },
+    {
+      "id": "coronal-0",
+      "plane": "Coronal",
+      "index": 44,
+      "rasMm": -88.0,
+      "edge": "L/R/S",
+      "hasOverlay": true
+    },
+    {
+      "id": "coronal-1",
+      "plane": "Coronal",
+      "index": 56,
+      "rasMm": -76.0,
+      "edge": "L/R/S",
+      "hasOverlay": true
+    },
+    {
+      "id": "coronal-2",
+      "plane": "Coronal",
+      "index": 68,
+      "rasMm": -64.0,
+      "edge": "L/R/S",
+      "hasOverlay": true
+    },
+    {
+      "id": "axial-0",
+      "plane": "Axial",
+      "index": 74,
+      "rasMm": -4.0,
+      "edge": "L/R/A",
+      "hasOverlay": true
+    },
+    {
+      "id": "axial-1",
+      "plane": "Axial",
+      "index": 86,
+      "rasMm": 8.0,
+      "edge": "L/R/A",
+      "hasOverlay": true
+    },
+    {
+      "id": "axial-2",
+      "plane": "Axial",
+      "index": 98,
+      "rasMm": 20.0,
+      "edge": "L/R/A",
+      "hasOverlay": false
+    }
+  ],
+  "inputSha256": {
+    "tpl-MNI152NLin2009cSym_res-1_T1w.nii.gz": "317e112c49d086b971e4a26cba853b041ee210faf750a6fe02e04f15909b6b6b",
+    "tpl-MNI152NLin2009cSym_res-1_atlas-CerebrA_dseg.nii.gz": "c05df93e85b8f1c1446e56f45f0b6a28fdf6e5c8263ea8f365617254bf79ecbf",
+    "atlas-slices.npz": "966e4489ee1f324e5a600825676e528c6edb87b0f6cadfaa1547ec81367577a8"
+  }
+}

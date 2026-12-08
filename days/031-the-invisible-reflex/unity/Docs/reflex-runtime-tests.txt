@@ -1,0 +1,14 @@
+PASS signed head yaw unwrap and tracking-gap behavior
+PASS Time Echo monotonic timestamp arithmetic
+PASS Pupil intrinsics accepted only when well-formed and verified
+PASS World cue does not move when head pose changes
+PASS Independent eye bar signs and 29/26-tick fixture
+PASS Head history interpolation and gap refusal
+PASS Auto-ranged pupil millimeters and gaze pixels retain small variations
+PASS 13 imported bones expand and both modeled pathways cross the midline
+PASS bones close as rotation slows and reopen after reversal
+PASS session CSVs contain simulation, pose and manually marked phases
+PASS no simulated data appears in disconnected Live mode
+PASS skull reassembles and pathway clears on missing live tracking
+PASS FFmpeg frame ingestion and left/right crop from local fixture
+PASS GazeFlow WebSocket/RTP/RTCP + Time Echo over loopback
