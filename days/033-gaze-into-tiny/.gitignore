@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.log
+*.1.toe
+/gaze_data/
+/touchdesigner/face_hand_track
+/results/touchdesigner_state.*
+/results/touchdesigner_monitor.*
+/results/*.jsonl

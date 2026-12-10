@@ -1,0 +1,16 @@
+{
+  "input": "one second of top-left normalized gaze at 50 Hz",
+  "target": "4x192 frozen Tiny EEG registers from simultaneous EEG",
+  "calibration": "ZuCo 2.0 screen eye tracking",
+  "holdout_participant": "sub-YFS",
+  "training_participants": [
+    "sub-YDR",
+    "sub-YHS"
+  ],
+  "train_windows": 384,
+  "heldout_windows": 64,
+  "heldout_adapter_nmse": 3.1790008544921875,
+  "heldout_mean_nmse": 1.1023346185684204,
+  "heldout_direct_ridge_nmse": 1.1266118288040161,
+  "adjacent_gaze_output_rms_difference": 0.22129836678504944
+}

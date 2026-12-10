@@ -1,0 +1,199 @@
+{
+  "schema": "zuco-200ms-gaze-shift-v1",
+  "source": "ZuCo 2.0 task-specific reading, NEMAR nm000279",
+  "coordinate_space": "screen (800 by 600 px, normalized separately to [0,1])",
+  "history_samples": 50,
+  "sample_rate_hz": 50,
+  "stride_seconds": 0.2,
+  "horizon_ms": 200,
+  "normalized_displacement_threshold": 0.05,
+  "positive_definition": "At least one centered three-sample future median in the next 200 ms moves at least 0.05 in Euclidean normalized-screen position relative to the last five history samples' valid median.",
+  "eligibility": "At least 40/50 valid history samples, last sample valid, at least four of last five valid, all 10 future samples valid for labels.",
+  "tiny": "Frozen existing gaze adapter and Meta Tiny encoder, 12-dimensional PCA fit separately per development fold. Adapter previously trained to approximate paired EEG features on YDR/YHS; YFS has not trained it.",
+  "selection": "Logistic regularization chosen by mean Brier on development participants held out in turn. Combined readout must beat gaze-only Brier on both development subjects. Model choice does not access YFS.",
+  "selected": "gaze",
+  "selected_beats_holdout_prevalence": false,
+  "development_participants": [
+    "sub-YDR",
+    "sub-YHS"
+  ],
+  "holdout_participant": "sub-YFS",
+  "counts": {
+    "sub-YDR": {
+      "windows": 1480,
+      "runs": 3,
+      "positive_fraction": 0.8216216216216217
+    },
+    "sub-YFS": {
+      "windows": 466,
+      "runs": 1,
+      "positive_fraction": 0.8304721030042919
+    },
+    "sub-YHS": {
+      "windows": 1496,
+      "runs": 3,
+      "positive_fraction": 0.8161764705882353
+    }
+  },
+  "development_prevalence": {
+    "sub-YDR": {
+      "brier": 0.14658918217525485,
+      "log_loss": 0.46902519481645516,
+      "roc_auc": 0.5,
+      "average_precision": 0.8216216216216217,
+      "mean_probability": 0.8161764705882353
+    },
+    "sub-YHS": {
+      "brier": 0.1500620891161432,
+      "log_loss": 0.47724239235333443,
+      "roc_auc": 0.5,
+      "average_precision": 0.8161764705882353,
+      "mean_probability": 0.821621621621622
+    }
+  },
+  "development_candidates": {
+    "gaze": {
+      "0.1": {
+        "sub-YDR": {
+          "brier": 0.15026949130668024,
+          "log_loss": 0.4763052833623066,
+          "roc_auc": 0.6514902312599681,
+          "average_precision": 0.8956299752439751,
+          "mean_probability": 0.7870257373320786
+        },
+        "sub-YHS": {
+          "brier": 0.13712458829917054,
+          "log_loss": 0.4371855834207038,
+          "roc_auc": 0.699569652296925,
+          "average_precision": 0.907367175565105,
+          "mean_probability": 0.831562101135888
+        }
+      },
+      "1.0": {
+        "sub-YDR": {
+          "brier": 0.14808442208389253,
+          "log_loss": 0.4776557819055596,
+          "roc_auc": 0.6786751146331738,
+          "average_precision": 0.9051111675124539,
+          "mean_probability": 0.7846868383739717
+        },
+        "sub-YHS": {
+          "brier": 0.1343398504064664,
+          "log_loss": 0.42636949004559677,
+          "roc_auc": 0.7348432730250911,
+          "average_precision": 0.9202124473392661,
+          "mean_probability": 0.830133641504639
+        }
+      },
+      "10.0": {
+        "sub-YDR": {
+          "brier": 0.14699441719555348,
+          "log_loss": 0.4861508309274439,
+          "roc_auc": 0.6918423544657097,
+          "average_precision": 0.9078154068431353,
+          "mean_probability": 0.7864089104929192
+        },
+        "sub-YHS": {
+          "brier": 0.13435830822737774,
+          "log_loss": 0.4270934347813851,
+          "roc_auc": 0.7288898816171543,
+          "average_precision": 0.9159915114002508,
+          "mean_probability": 0.8284323793492313
+        }
+      }
+    },
+    "tiny_and_gaze": {
+      "0.1": {
+        "sub-YDR": {
+          "brier": 0.14966660283387584,
+          "log_loss": 0.47362876663714776,
+          "roc_auc": 0.6635142543859649,
+          "average_precision": 0.8991388295376332,
+          "mean_probability": 0.7851023023385232
+        },
+        "sub-YHS": {
+          "brier": 0.13606967268543999,
+          "log_loss": 0.4344544473137806,
+          "roc_auc": 0.7017913781550146,
+          "average_precision": 0.9063908080968441,
+          "mean_probability": 0.8280900898475826
+        }
+      },
+      "1.0": {
+        "sub-YDR": {
+          "brier": 0.14829424530717575,
+          "log_loss": 0.4784471307625847,
+          "roc_auc": 0.6880295554226475,
+          "average_precision": 0.9068162035677236,
+          "mean_probability": 0.7847820536764485
+        },
+        "sub-YHS": {
+          "brier": 0.13355929688172416,
+          "log_loss": 0.42394328361865946,
+          "roc_auc": 0.7336996500632864,
+          "average_precision": 0.9199179313902106,
+          "mean_probability": 0.8250552530871206
+        }
+      },
+      "10.0": {
+        "sub-YDR": {
+          "brier": 0.14761777279129898,
+          "log_loss": 0.4895813791202818,
+          "roc_auc": 0.6994586074561404,
+          "average_precision": 0.9087970946580691,
+          "mean_probability": 0.785922351942005
+        },
+        "sub-YHS": {
+          "brier": 0.13372957583648656,
+          "log_loss": 0.4252342109058774,
+          "roc_auc": 0.7299739408830318,
+          "average_precision": 0.916634701511164,
+          "mean_probability": 0.823776569834297
+        }
+      }
+    }
+  },
+  "selected_regularization": {
+    "gaze": 10.0,
+    "tiny_and_gaze": 10.0
+  },
+  "holdout_results": {
+    "prevalence": {
+      "brier": 0.14092246379747816,
+      "log_loss": 0.45559730184404357,
+      "roc_auc": 0.5,
+      "average_precision": 0.8304721030042919,
+      "mean_probability": 0.8188844086021501
+    },
+    "gaze": {
+      "brier": 0.14666500965501464,
+      "log_loss": 0.4730761914756373,
+      "roc_auc": 0.6611062048212475,
+      "average_precision": 0.8818229858577659,
+      "mean_probability": 0.8066038898559323
+    },
+    "tiny_and_gaze": {
+      "brier": 0.14436499182773993,
+      "log_loss": 0.4695433132062625,
+      "roc_auc": 0.6638210185457757,
+      "average_precision": 0.8826948616040287,
+      "mean_probability": 0.823486515959891
+    }
+  },
+  "experimental_ranking": {
+    "head": "tiny_and_gaze",
+    "score": "Combined-model logit centered and scaled by its training-window mean and standard deviation.",
+    "training_logit_mean": 1.7946473947844521,
+    "training_logit_std": 1.0443812656632994,
+    "has_discrimination": true,
+    "auc_gate": "Combined ROC AUC must exceed 0.5 on both development folds and untouched YFS.",
+    "development_combined_roc_auc": {
+      "sub-YDR": 0.6994586074561404,
+      "sub-YHS": 0.7299739408830318
+    },
+    "holdout_combined_roc_auc": 0.6638210185457757,
+    "holdout_gaze_only_roc_auc": 0.6611062048212475,
+    "interpretation": "Unitless experimental ranking, not a calibrated probability. This comparison does not establish a reliable improvement from Tiny features."
+  },
+  "limitations": "One held-out participant during screen reading, overlapping windows, no cross-device validation or EEG inference. Forecast probabilities are experimental."
+}

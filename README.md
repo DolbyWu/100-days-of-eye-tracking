@@ -28,10 +28,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 024 | MRI Window | [Open Day 024](days/024-mri-window/) | [TouchDesigner project](days/024-mri-window/Day24-MRI-Window.toe) |
 | 026 | Neural Dial | [Open Day 026](days/026-neural-dial/) | [TouchDesigner project](days/026-neural-dial/Day26-Neural-Dial.toe) |
 | 031 | The Invisible Reflex | [Open Day 031](days/031-the-invisible-reflex/) | [Watch video](https://youtu.be/MK35ZdpS2gw) · [Unity setup](days/031-the-invisible-reflex/#run-in-unity) |
+| 033 | Gaze into Tiny | [Open Day 033](days/033-gaze-into-tiny/) | [TouchDesigner setup](days/033-gaze-into-tiny/#run-on-a-mac) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 031 · The Invisible Reflex
+## Latest — Day 033 · Gaze into Tiny
+
+[![Day 033 Tiny point cloud and feature curves driven by recorded gaze](days/033-gaze-into-tiny/media/cover.png)](days/033-gaze-into-tiny/)
+
+Pull a modality label from a fingertip and send it into a rotating 3D head. A Neon gaze trace feeds an experimental Meta Tiny adapter, and three curves show the latest model features. [Open Day 033](days/033-gaze-into-tiny/)
+
+## Day 031 · The Invisible Reflex
 
 [![Day 031 simulation showing both eye signals and the skull opening around the brain](days/031-the-invisible-reflex/media/cover.png)](days/031-the-invisible-reflex/)
 
