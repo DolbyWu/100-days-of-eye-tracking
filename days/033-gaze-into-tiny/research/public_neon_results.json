@@ -1,0 +1,299 @@
+{
+  "source": "https://osf.io/download/gv46n/",
+  "scope": "Public Neon recordings without EEG. Aggregate results only.",
+  "recordings": [
+    {
+      "gaze": {
+        "count": 1048,
+        "span_s": 5.259867,
+        "median_spacing_hz": 200.0
+      },
+      "eye_states": {
+        "count": 1048,
+        "span_s": 5.259867,
+        "median_spacing_hz": 200.0
+      },
+      "imu": {
+        "count": 622,
+        "span_s": 5.414378,
+        "median_spacing_hz": 124.81278082875687
+      },
+      "scene_frames": {
+        "count": 217,
+        "span_s": 8.221411111,
+        "median_spacing_hz": 29.990002832555767
+      },
+      "exact_gaze_eye_timestamp_match": true,
+      "eye_state_fields": {
+        "pupil diameter": {
+          "columns": [
+            "pupil diameter left [mm]",
+            "pupil diameter right [mm]"
+          ],
+          "complete_rows": 1048
+        },
+        "eyelid": {
+          "columns": [
+            "eyelid angle top left [rad]",
+            "eyelid angle bottom left [rad]",
+            "eyelid aperture left [mm]",
+            "eyelid angle top right [rad]",
+            "eyelid angle bottom right [rad]",
+            "eyelid aperture right [mm]"
+          ],
+          "complete_rows": 1048
+        },
+        "eyeball center": {
+          "columns": [
+            "eyeball center left x [mm]",
+            "eyeball center left y [mm]",
+            "eyeball center left z [mm]",
+            "eyeball center right x [mm]",
+            "eyeball center right y [mm]",
+            "eyeball center right z [mm]"
+          ],
+          "complete_rows": 1048
+        },
+        "optical axis": {
+          "columns": [
+            "optical axis left x",
+            "optical axis left y",
+            "optical axis left z",
+            "optical axis right x",
+            "optical axis right y",
+            "optical axis right z"
+          ],
+          "complete_rows": 1048
+        }
+      },
+      "gaze_fields": [
+        "timestamp [ns]",
+        "gaze x [px]",
+        "gaze y [px]",
+        "worn",
+        "azimuth [deg]",
+        "elevation [deg]"
+      ],
+      "imu_fields": [
+        "timestamp [ns]",
+        "gyro x [deg/s]",
+        "gyro y [deg/s]",
+        "gyro z [deg/s]",
+        "acceleration x [g]",
+        "acceleration y [g]",
+        "acceleration z [g]",
+        "roll [deg]",
+        "pitch [deg]",
+        "yaw [deg]",
+        "quaternion w",
+        "quaternion x",
+        "quaternion y",
+        "quaternion z"
+      ],
+      "gaze_to_nearest_imu": {
+        "median_ms": 2.152,
+        "p95_ms": 4.7349499999999995
+      },
+      "scene_frames_within_gaze_span": 156,
+      "overlapping_scene_frames_to_nearest_gaze": {
+        "median_ms": 1.2343885,
+        "p95_ms": 2.4010082500000003
+      },
+      "scene_camera_has_intrinsics": true,
+      "eye_events": {
+        "blinks": {
+          "count": 1,
+          "overlap_gaze": 1,
+          "ordered_intervals": 1
+        },
+        "fixations": {
+          "count": 13,
+          "overlap_gaze": 13,
+          "ordered_intervals": 13
+        },
+        "saccades": {
+          "count": 13,
+          "overlap_gaze": 13,
+          "ordered_intervals": 13
+        }
+      },
+      "custom_event_count": 2,
+      "bridge": {
+        "frames_with_both_pupil_values_in_osc": 1048,
+        "adapter_windows": 4
+      }
+    },
+    {
+      "gaze": {
+        "count": 663,
+        "span_s": 3.313115,
+        "median_spacing_hz": 200.0
+      },
+      "eye_states": {
+        "count": 663,
+        "span_s": 3.313115,
+        "median_spacing_hz": 200.0
+      },
+      "imu": {
+        "count": 378,
+        "span_s": 3.559961,
+        "median_spacing_hz": 97.40892265731541
+      },
+      "scene_frames": {
+        "count": 173,
+        "span_s": 6.633311111,
+        "median_spacing_hz": 29.990002832555767
+      },
+      "exact_gaze_eye_timestamp_match": true,
+      "eye_state_fields": {
+        "pupil diameter": {
+          "columns": [
+            "pupil diameter left [mm]",
+            "pupil diameter right [mm]"
+          ],
+          "complete_rows": 663
+        },
+        "eyelid": {
+          "columns": [
+            "eyelid angle top left [rad]",
+            "eyelid angle bottom left [rad]",
+            "eyelid aperture left [mm]",
+            "eyelid angle top right [rad]",
+            "eyelid angle bottom right [rad]",
+            "eyelid aperture right [mm]"
+          ],
+          "complete_rows": 663
+        },
+        "eyeball center": {
+          "columns": [
+            "eyeball center left x [mm]",
+            "eyeball center left y [mm]",
+            "eyeball center left z [mm]",
+            "eyeball center right x [mm]",
+            "eyeball center right y [mm]",
+            "eyeball center right z [mm]"
+          ],
+          "complete_rows": 663
+        },
+        "optical axis": {
+          "columns": [
+            "optical axis left x",
+            "optical axis left y",
+            "optical axis left z",
+            "optical axis right x",
+            "optical axis right y",
+            "optical axis right z"
+          ],
+          "complete_rows": 663
+        }
+      },
+      "gaze_fields": [
+        "timestamp [ns]",
+        "gaze x [px]",
+        "gaze y [px]",
+        "worn",
+        "azimuth [deg]",
+        "elevation [deg]"
+      ],
+      "imu_fields": [
+        "timestamp [ns]",
+        "gyro x [deg/s]",
+        "gyro y [deg/s]",
+        "gyro z [deg/s]",
+        "acceleration x [g]",
+        "acceleration y [g]",
+        "acceleration z [g]",
+        "roll [deg]",
+        "pitch [deg]",
+        "yaw [deg]",
+        "quaternion w",
+        "quaternion x",
+        "quaternion y",
+        "quaternion z"
+      ],
+      "gaze_to_nearest_imu": {
+        "median_ms": 2.526,
+        "p95_ms": 6.813699999999995
+      },
+      "scene_frames_within_gaze_span": 98,
+      "overlapping_scene_frames_to_nearest_gaze": {
+        "median_ms": 1.3556115,
+        "p95_ms": 2.31414945
+      },
+      "scene_camera_has_intrinsics": true,
+      "eye_events": {
+        "blinks": {
+          "count": 0,
+          "overlap_gaze": 0,
+          "ordered_intervals": 0
+        },
+        "fixations": {
+          "count": 8,
+          "overlap_gaze": 8,
+          "ordered_intervals": 8
+        },
+        "saccades": {
+          "count": 8,
+          "overlap_gaze": 8,
+          "ordered_intervals": 8
+        }
+      },
+      "custom_event_count": 2,
+      "bridge": {
+        "frames_with_both_pupil_values_in_osc": 663,
+        "adapter_windows": 2
+      }
+    }
+  ],
+  "media": {
+    "scene_streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1600,
+        "height": 1200,
+        "nb_frames": "217"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 1,
+        "nb_frames": "356"
+      }
+    ],
+    "native_eye_streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 384,
+        "height": 192,
+        "nb_frames": "1092"
+      }
+    ],
+    "scene_frames_decoded": 217,
+    "scene_frames_with_valid_gaze_luminance_patch": 156,
+    "gaze_luminance_patch_has_variation": true,
+    "both_eye_image_halves_decoded": true,
+    "audio_rms_one_second_windows": 8,
+    "audio_rms_is_finite": true
+  },
+  "adapter": {
+    "input_shape": [
+      6,
+      50,
+      3
+    ],
+    "output_shape": [
+      6,
+      4,
+      192
+    ],
+    "finite": true,
+    "model_input_columns": [
+      "x",
+      "y",
+      "valid"
+    ]
+  }
+}

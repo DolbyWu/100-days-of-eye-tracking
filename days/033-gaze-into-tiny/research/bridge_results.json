@@ -1,0 +1,32 @@
+{
+  "protocol": {
+    "source": "synthetic bridge fixtures",
+    "tested": [
+      "binocular_gaze",
+      "raw_scene_coordinates",
+      "screen_coordinates",
+      "sample_validity_and_staleness",
+      "bilateral_pupil",
+      "eyelid_aperture",
+      "monocular_only_and_combined",
+      "eye_events",
+      "imu",
+      "scene_eye_video_and_audio"
+    ],
+    "adapter_columns": [
+      "x",
+      "y",
+      "valid"
+    ],
+    "checks": "Optional fields did not alter adapter coordinates; media are separate from OSC."
+  },
+  "encoder": {
+    "source": "synthetic gaze with the published checkpoint",
+    "output_shape": [
+      3,
+      4,
+      192
+    ],
+    "reverse_direction_rms_change": 0.07429827749729156
+  }
+}

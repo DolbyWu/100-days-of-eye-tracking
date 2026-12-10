@@ -35,6 +35,10 @@ The adapter takes a 50 × 3 window of normalized gaze x, y and validity. It send
 
 The 200 ms gaze-shift score combines gaze history and Tiny features. It estimates a change in gaze behavior. The held-out ZuCo screen-reading AUC was 0.664 with Tiny and 0.661 with gaze alone. Probability calibration did not beat a constant baseline, and transfer to the Neon scene has not been validated. The experiment that predicted concurrent EEG features from gaze also lost to the held-out mean baseline. [Gaze shift evaluation](results/gaze_forecast.json) · [Gaze adapter evaluation](results/gaze_adapter.json)
 
+## Neon and Tiny signal audit
+
+See the [signal-by-signal audit](research/) for official Tiny input checks, synchronized EEG comparisons, and reproducible results for 23 eye-feature groups.
+
 ## Credits
 
 The experiment uses Meta's Tiny release and synchronized ZuCo 2.0 EEG and gaze. The included adapter checkpoint stores only the separately fitted gaze tokenizer and position parameters. The forecast archive contains the fitted readouts. Raw research recordings and Meta's pretrained weights are downloaded at the source as needed. [Universal Brain Model](https://github.com/facebookresearch/universal-brain) · [ZuCo 2.0 dataset, CC BY 4.0](https://doi.org/10.82901/nemar.nm000279)

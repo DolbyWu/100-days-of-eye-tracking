@@ -1,0 +1,178 @@
+{
+  "release": "facebook/universal-brain-tiny",
+  "expected_revision": "ff11aae548ba58e318f041e2aed581ee69f85383",
+  "checkpoint_tokenizers": [
+    "eeg",
+    "fmri",
+    "fnirs",
+    "ieeg",
+    "meg"
+  ],
+  "runtime": {
+    "system": "Darwin",
+    "architecture": "arm64",
+    "compute": "CPU",
+    "torch": "2.15.0",
+    "universal_brain": "0.1.1"
+  },
+  "native_checks": [
+    {
+      "modality": "eeg",
+      "input_source": "synthetic",
+      "input_shape": [
+        1,
+        12,
+        1600
+      ],
+      "output_shape": [
+        1,
+        192,
+        192
+      ],
+      "finite": true,
+      "passed": true,
+      "elapsed_seconds": 1.157
+    },
+    {
+      "modality": "meg",
+      "input_source": "synthetic",
+      "input_shape": [
+        1,
+        8,
+        1600
+      ],
+      "output_shape": [
+        1,
+        128,
+        192
+      ],
+      "finite": true,
+      "passed": true,
+      "elapsed_seconds": 0.159
+    },
+    {
+      "modality": "ieeg",
+      "input_source": "synthetic",
+      "input_shape": [
+        1,
+        12,
+        4000
+      ],
+      "output_shape": [
+        1,
+        192,
+        192
+      ],
+      "finite": true,
+      "passed": true,
+      "elapsed_seconds": 0.291
+    },
+    {
+      "modality": "fnirs",
+      "input_source": "synthetic",
+      "input_shape": [
+        1,
+        8,
+        80
+      ],
+      "output_shape": [
+        1,
+        32,
+        192
+      ],
+      "finite": true,
+      "passed": true,
+      "elapsed_seconds": 0.12
+    },
+    {
+      "modality": "fmri",
+      "input_source": "synthetic",
+      "input_shape": [
+        1,
+        91282,
+        16
+      ],
+      "output_shape": [
+        1,
+        3256,
+        192
+      ],
+      "finite": true,
+      "passed": true,
+      "elapsed_seconds": 8.731
+    },
+    {
+      "modality": "eeg",
+      "input_source": "MNE public sample",
+      "input_shape": [
+        1,
+        60,
+        200
+      ],
+      "output_shape": [
+        1,
+        120,
+        192
+      ],
+      "finite": true,
+      "passed": true,
+      "elapsed_seconds": 1.03
+    },
+    {
+      "modality": "meg",
+      "input_source": "MNE public sample",
+      "input_shape": [
+        1,
+        306,
+        200
+      ],
+      "output_shape": [
+        1,
+        612,
+        192
+      ],
+      "finite": true,
+      "passed": true,
+      "elapsed_seconds": 1.977
+    }
+  ],
+  "unsupported_device_checks": [
+    {
+      "device": "gaze",
+      "rejected": true,
+      "error_type": "KeyError",
+      "missing_key": "neuro"
+    },
+    {
+      "device": "pupil",
+      "rejected": true,
+      "error_type": "KeyError",
+      "missing_key": "neuro"
+    },
+    {
+      "device": "imu",
+      "rejected": true,
+      "error_type": "KeyError",
+      "missing_key": "neuro"
+    },
+    {
+      "device": "scene",
+      "rejected": true,
+      "error_type": "KeyError",
+      "missing_key": "neuro"
+    },
+    {
+      "device": "stimulus",
+      "rejected": true,
+      "error_type": "KeyError",
+      "missing_key": "neuro"
+    },
+    {
+      "device": "dino",
+      "rejected": true,
+      "error_type": "KeyError",
+      "missing_key": "neuro"
+    }
+  ],
+  "passed": true
+}

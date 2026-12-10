@@ -1,0 +1,60 @@
+{
+  "source": "https://s3.amazonaws.com/openneuro.org/ds007262/sourcedata/xdf/001_arithmetic.xdf",
+  "sample": "one OpenNeuro ds007262 (CC0) participant, Pupil Core + measured 19-channel EEG",
+  "revision": "ff11aae548ba58e318f041e2aed581ee69f85383",
+  "target": "Official Tiny device=eeg, template standard_1020, four 192-dim registers per 1 s",
+  "common_nonoverlapping_window_count": 331,
+  "window_seconds": 1,
+  "feature_dimensions": {
+    "gaze": 6,
+    "pupil": 9,
+    "geometry": 36
+  },
+  "feature_summary": "Median, MAD, and slope of four quarter medians per variable. Pupil uses both raw mm diameters and their within-sample difference. Rays and eye origins use both raw 3D vectors.",
+  "quality_gate": "Aligned source timestamps sorted and deduplicated; confidence >=0.6, in-frame gaze, both diameters 1\u20139 mm, both ray norm 0.95\u20131.05, both origin norms 1\u2013100 mm. >=75% jointly valid and >=15 valid samples per quarter in each window.",
+  "regularization_alpha": 100.0,
+  "temporal_gap_seconds": 5,
+  "eeg_preprocessing": "Official band/notch/resampling on each chronological block separately, omitting 18 seconds at each edge. The official robust scaler and clamp are reproduced using only calibration seconds 20\u201379 from the first training block.",
+  "notes": "Single-person exploratory feasibility analysis; fixed forward folds, feature/target standardization fits each training block only, baseline is its mean target. Quarter summaries use whole window, with no forecasting or cross-person generalization assessed. Ratios below one favor that model.",
+  "folds": [
+    {
+      "train_window_count": 224,
+      "test_window_count": 44,
+      "train_before_seconds": 374,
+      "test_interval_seconds": [
+        379,
+        517
+      ],
+      "mse_relative_to_each_training_mean_baseline": {
+        "mean": 1.0,
+        "gaze_2d": 1.0151589048804441,
+        "gaze_2d_pupil_3d": 1.0309242210756682,
+        "gaze_2d_ray_origin": 1.0678425830666596,
+        "gaze_2d_pupil_3d_ray_origin": 1.073381661445975
+      }
+    },
+    {
+      "train_window_count": 268,
+      "test_window_count": 63,
+      "train_before_seconds": 512,
+      "test_interval_seconds": [
+        517,
+        690
+      ],
+      "mse_relative_to_each_training_mean_baseline": {
+        "mean": 1.0,
+        "gaze_2d": 0.989712736457446,
+        "gaze_2d_pupil_3d": 0.9578745358321346,
+        "gaze_2d_ray_origin": 1.0131153067216783,
+        "gaze_2d_pupil_3d_ray_origin": 1.020686173446923
+      }
+    }
+  ],
+  "pooled_relative_mse": {
+    "mean": 1.0,
+    "gaze_2d": 1.0012310514207845,
+    "gaze_2d_pupil_3d": 0.9909407825306864,
+    "gaze_2d_ray_origin": 1.0378878381121972,
+    "gaze_2d_pupil_3d_ray_origin": 1.044539007312918
+  }
+}

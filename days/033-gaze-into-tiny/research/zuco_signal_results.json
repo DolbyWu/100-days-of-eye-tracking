@@ -1,0 +1,2195 @@
+{
+  "source": "ZuCo 2.0 screen reading (NEMAR nm000279), same-window scalp EEG encoded by Meta Tiny",
+  "sample_join": "Run plus archived window start; BIDS gaze StartTime and 500 Hz offset to 50 Hz. Reconstructed x/y and validity checked against all 448 archived windows.",
+  "cohort": "One common cohort across every variant requiring at least 250 finite positive native pupil samples in the prior eight seconds, never using future samples for the pupil baseline.",
+  "windows_original": 448,
+  "windows_evaluated": 447,
+  "heldout_counts": {
+    "sub-YDR": 192,
+    "sub-YFS": 64,
+    "sub-YHS": 191
+  },
+  "target_evaluation": "Full 4\u00d7192 register tensor flattened (primary), per-register RMS and per-register feature-coordinate mean (exploratory secondary).",
+  "validation": "Outer leave-one-participant-out. Each alpha chosen using two inner participant-held-out comparisons and mean ratio of normalized MSE to inner training-mean baseline. Standardization, regression, output scales and baseline fitted only on each training fold.",
+  "alphas": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0
+  ],
+  "skill": "1 minus test normalized MSE divided by held-out normalized MSE of the training target mean. Positive is an improvement. Macro skill averages equally by participant.",
+  "event_handling": "ZuCo EyeLink event onsets and occupancy observed within each same-time window. Durations of crossing events are clipped for occupancy, and full durations/saccade endpoints are only taken from events completed within the window. Implausible-duration, off-screen and blink-overlapping saccades removed.",
+  "not_covered": "Neon-specific bilateral diameter/asymmetry, eyelid aperture, per-eye eyeball pose, IMU, world/eye camera, and wearable surface/head motion were not recorded alongside this public EEG. ZuCo pupil is left-eye area in arbitrary units, and algorithms/hardware differ.",
+  "limitations": "Three participants in one reading task. Contemporaneous descriptive associations can include shared stimulus or ocular artifacts and do not validate Neon-to-EEG transfer. Secondary outcomes/groups are exploratory.",
+  "sources": {
+    "sub-YDR_task-tsr_run-1_eeg": {
+      "gaze_start": -0.018,
+      "native_hz": 500.0,
+      "pupil_units": "arbitrary",
+      "observed_events": {
+        "fixation": 572,
+        "saccade": 521,
+        "blink": 50
+      }
+    },
+    "sub-YDR_task-tsr_run-6_eeg": {
+      "gaze_start": 0.052,
+      "native_hz": 500.0,
+      "pupil_units": "arbitrary",
+      "observed_events": {
+        "fixation": 330,
+        "saccade": 320,
+        "blink": 8
+      }
+    },
+    "sub-YDR_task-tsr_run-7_eeg": {
+      "gaze_start": 0.044,
+      "native_hz": 500.0,
+      "pupil_units": "arbitrary",
+      "observed_events": {
+        "fixation": 379,
+        "saccade": 358,
+        "blink": 21
+      }
+    },
+    "sub-YFS_task-tsr_run-7_eeg": {
+      "gaze_start": 0.058,
+      "native_hz": 500.0,
+      "pupil_units": "arbitrary",
+      "observed_events": {
+        "fixation": 465,
+        "saccade": 429,
+        "blink": 37
+      }
+    },
+    "sub-YHS_task-tsr_run-1_eeg": {
+      "gaze_start": -0.04,
+      "native_hz": 500.0,
+      "pupil_units": "arbitrary",
+      "observed_events": {
+        "fixation": 329,
+        "saccade": 320,
+        "blink": 6
+      }
+    },
+    "sub-YHS_task-tsr_run-6_eeg": {
+      "gaze_start": 0.016,
+      "native_hz": 500.0,
+      "pupil_units": "arbitrary",
+      "observed_events": {
+        "fixation": 451,
+        "saccade": 446,
+        "blink": 5
+      }
+    },
+    "sub-YHS_task-tsr_run-7_eeg": {
+      "gaze_start": 0.026,
+      "native_hz": 500.0,
+      "pupil_units": "arbitrary",
+      "observed_events": {
+        "fixation": 412,
+        "saccade": 393,
+        "blink": 17
+      }
+    }
+  },
+  "results": {
+    "gaze_x": {
+      "features": [
+        "gaze_x"
+      ],
+      "feature_count": 50,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 9.968291249632759e-05,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.201151595981713,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.0010617336657081644
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.1062732181770403,
+              "constant_nmse": 1.105180160797447,
+              "skill": -0.0009890309456916935
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9972819031121601,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.00022634601747251182
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": 0.000912632658950141,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.925881618984389,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.001989242007995773
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7337440514904068,
+              "constant_nmse": 0.7306184348201715,
+              "skill": -0.004278042438122354
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5490082641090612,
+              "constant_nmse": 0.5517819053336004,
+              "skill": 0.005026698406977004
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.0017686616940371842,
+          "improved_folds": 0,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.351779749802001,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.0006664202225541427
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3746855979041843,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.003739219426685869
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4301941884312328,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.000900345432871541
+            }
+          }
+        }
+      }
+    },
+    "gaze_y": {
+      "features": [
+        "gaze_y"
+      ],
+      "feature_count": 50,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.0015342102442340948,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1993785698733253,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.0018663777575153029
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.1045863229875377,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.0005373221769388037
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9953142346340144,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.0021989307982481776
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.000399658332564982,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.94841774107824,
+              "constant_nmse": 2.9317135066472204,
+              "skill": -0.00569777176151276
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7244724846690627,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.008411983407757284
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5539411309159193,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.00391318664393947
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": 0.001445360086612335,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.341246651069787,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.002478213073484503
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.371543042046564,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.0014446536231729201
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4241886805881616,
+              "constant_nmse": 1.428907677929414,
+              "skill": 0.003302520809525422
+            }
+          }
+        }
+      }
+    },
+    "validity": {
+      "features": [
+        "validity"
+      ],
+      "feature_count": 55,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.006641508709760657,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.1717200118621207,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.01441853093018064
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.0938603348613791,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.010242516412799163
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.0022324013149073,
+              "constant_nmse": 0.9975076850040591,
+              "skill": -0.004736521213697831
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.0044157607091050615,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.932626471823076,
+              "constant_nmse": 2.9317135066472204,
+              "skill": -0.000311410093034592
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7272406240563514,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.004623221373618258
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5614706953501415,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.01755909340789885
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.010402011988994117,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 3.361931156082118,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.0036971000824552736
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3644706143503724,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.003719343923647811
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.4735300067158432,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.031228279808174886
+            }
+          }
+        }
+      }
+    },
+    "speed": {
+      "features": [
+        "speed"
+      ],
+      "feature_count": 14,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.016576771162669052,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.1285628948723363,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.03400432216076321
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 100.0,
+              "nmse": 1.1169245258289857,
+              "constant_nmse": 1.105180160797447,
+              "skill": -0.010626652059212205
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.9712207207058977,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.026352643386456154
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": 0.05559274572460796,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.836545696945887,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.03246149717070057
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 100.0,
+              "nmse": 0.7155854667203696,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.02057567587040421
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 0.4890216442517774,
+              "constant_nmse": 0.5517819053336004,
+              "skill": 0.11374106413271912
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.0013697822029245705,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.335551293028613,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.004178549601648096
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.379134188773448,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.0069873985983239795
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4307659689524697,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.0013004976120978284
+            }
+          }
+        }
+      }
+    },
+    "direction": {
+      "features": [
+        "direction"
+      ],
+      "feature_count": 26,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": -0.009139853651841556,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.1227042722424114,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.03666311328797489
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 100.0,
+              "nmse": 1.183873073036997,
+              "constant_nmse": 1.105180160797447,
+              "skill": -0.0712036960406246
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.9904044110363455,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.007121021797125038
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": 0.013962672021686662,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 100.0,
+              "nmse": 2.746780244859471,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.06308026393726429
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7230086795302497,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.01041549860673141
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 0.569222487909049,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.03160774647893572
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.045692719061460885,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.3268934222768975,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.006763337737676567
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.558180361664169,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.13771959372181852
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4376553095579634,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.006121901200240698
+            }
+          }
+        }
+      }
+    },
+    "dwell_proxy": {
+      "features": [
+        "dwell_proxy"
+      ],
+      "feature_count": 9,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": -0.0039537073333845525,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.1916878648359557,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.005356614218712807
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.1012223306553195,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.0035811628569876186
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.0182547466718472,
+              "constant_nmse": 0.9975076850040591,
+              "skill": -0.020798899075854083
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.09543328356157998,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.903823375771612,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.009513252509964487
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7236402775854844,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.009551028145634799
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 0.7202763075451125,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.30536413134033924
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.06167600648222452,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 3.3394072690847416,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.003027356490949762
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.3844538485856157,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.010871596698326824
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10.0,
+              "nmse": 1.6820869404889953,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.1771837792392965
+            }
+          }
+        }
+      }
+    },
+    "saccade_proxy": {
+      "features": [
+        "saccade_proxy"
+      ],
+      "feature_count": 9,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": -0.003582984190372914,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.205672333768327,
+              "constant_nmse": 2.203491116682384,
+              "skill": -0.0009898914814900905
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.102269027615867,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.0026340802023440135
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.009869938684143,
+              "constant_nmse": 0.9975076850040591,
+              "skill": -0.012393141291972665
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.04647880161787632,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10.0,
+              "nmse": 2.9598682300414425,
+              "constant_nmse": 2.9317135066472204,
+              "skill": -0.009603504343240088
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7281759090131544,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.0033430935911413773
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 0.625266009103639,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.13317599410153025
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.044498330897185946,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.3492857794612,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 7.814909863057551e-05
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.370481824627535,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.0006697960517818569
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10.0,
+              "nmse": 1.6188142890775306,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.13290334573840656
+            }
+          }
+        }
+      }
+    },
+    "pupil_level": {
+      "features": [
+        "pupil_level"
+      ],
+      "feature_count": 6,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.0005240470748706372,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.2225020195170813,
+              "constant_nmse": 2.203491116682384,
+              "skill": -0.008627628534904508
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.104900536369666,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.00025301252926868134
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9875857182260173,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.009946757230247738
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.00517183965898782,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.9807223600845734,
+              "constant_nmse": 2.9317135066472204,
+              "skill": -0.01671679491404343
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7342472344539752,
+              "constant_nmse": 0.7306184348201715,
+              "skill": -0.004966750715367452
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5483784998351645,
+              "constant_nmse": 0.5517819053336004,
+              "skill": 0.0061680266524474225
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": 0.01446531077047101,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.4160912694996086,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.019866481980394424
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3135773870917675,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.04087949769301724
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.396924556546949,
+              "constant_nmse": 1.428907677929414,
+              "skill": 0.022382916598790215
+            }
+          }
+        }
+      }
+    },
+    "pupil_relative": {
+      "features": [
+        "pupil_relative"
+      ],
+      "feature_count": 6,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.010714858049466,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 100.0,
+              "nmse": 2.152875104890311,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.02297082634409764
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 100.0,
+              "nmse": 1.0913399686428924,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.012523019002230518
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 1.0008486087631572,
+              "constant_nmse": 0.9975076850040591,
+              "skill": -0.0033492711979301593
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.001766571269422294,
+          "improved_folds": 0,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.9323682793042836,
+              "constant_nmse": 2.9317135066472204,
+              "skill": -0.0002233412833752002
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7318950215997829,
+              "constant_nmse": 0.7306184348201715,
+              "skill": -0.001747268777751998
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5536188445422503,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.0033291037471396834
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.021713180786082382,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.3477864887594286,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.0005257590167653259
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3683816341554964,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.0008636771643958374
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10.0,
+              "nmse": 1.5239714461691758,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.06652897853940831
+            }
+          }
+        }
+      }
+    },
+    "pupil_dynamics": {
+      "features": [
+        "pupil_dynamics"
+      ],
+      "feature_count": 14,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.018420990641900465,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.138244142241253,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.029610727244214208
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.0868920179286599,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.016547657583349307
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.9884257894048777,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.009104587098137884
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.02841135005362183,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.9286742779792845,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.0010366731473061552
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7320652580702515,
+              "constant_nmse": 0.7306184348201715,
+              "skill": -0.00198027202863571
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.5982918511420517,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.08429045127953594
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.008764781847343603,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 3.3353176050410576,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.004248316632721627
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.373135604963753,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.0026074779532045955
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.4688244771479564,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.027935184221547837
+            }
+          }
+        }
+      }
+    },
+    "fixation_event": {
+      "features": [
+        "fixation_event"
+      ],
+      "feature_count": 16,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": -0.01493124145407502,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.2001211239506495,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.0015293879363617036
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.1005391560292614,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.004199319651953193
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 1.0479041991398172,
+              "constant_nmse": 0.9975076850040591,
+              "skill": -0.05052243195053996
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.0337424968529663,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.898849838824386,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.01120971327802689
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7149650257573059,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.02142487558053252
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 0.6256445785664833,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.1338620794174583
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.050739271111348204,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.3489630490351754,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.00017449955248305393
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.4442662798674208,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.05454418858285748
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 1.5687236140179202,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.09784812430367018
+            }
+          }
+        }
+      }
+    },
+    "saccade_event": {
+      "features": [
+        "saccade_event"
+      ],
+      "feature_count": 34,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.004185645108206293,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.190782580103244,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.005767455327105653
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.108400625787448,
+              "constant_nmse": 1.105180160797447,
+              "skill": -0.002913972856404934
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9878284162112011,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.00970345285391816
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": 0.04070546316555923,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.8708659505659155,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.020754946192164447
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 0.7008920868900123,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.04068655609199878
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.5183026004615778,
+              "constant_nmse": 0.5517819053336004,
+              "skill": 0.06067488721251446
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.016948131717495356,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 3.4280328474018447,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.023431613612908686
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3626571448932645,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.005043465177341555
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 1.4752846580599908,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.032456246716918935
+            }
+          }
+        }
+      }
+    },
+    "blink_event": {
+      "features": [
+        "blink_event"
+      ],
+      "feature_count": 16,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.001077535537891472,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1818857349163423,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.009805068694159758
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.1018770562567115,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.0029887475887661052
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.0070450651270726,
+              "constant_nmse": 0.9975076850040591,
+              "skill": -0.009561209669251447
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.037375981633261245,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.9305418705230415,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.00039964209378662297
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7264424813966405,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.005715642015738154
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.6170263795291538,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.1182432290093085
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.01907976454864709,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.34292649531624,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.0019766992945052797
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3834253007598316,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.010120593128223554
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.4990604716721139,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.049095399812222995
+            }
+          }
+        }
+      }
+    },
+    "nuisance_time": {
+      "features": [
+        "nuisance_time"
+      ],
+      "feature_count": 6,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": -0.04899386744405251,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.204758297913587,
+              "constant_nmse": 2.203491116682384,
+              "skill": -0.0005750788925853456
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.1024036071362382,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.0025123086350060664
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 1.1460553644402798,
+              "constant_nmse": 0.9975076850040591,
+              "skill": -0.14891883207457823
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.37131132555062707,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.931710312708255,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 1.089444435109499e-06
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7273215777366708,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.004512419789013622
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 0.1,
+              "nmse": 1.168920990110983,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -1.11844748588533
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.041555695338563625,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.3519005470194965,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.0007024839642755243
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3678974441550902,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.0012172129065342041
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 1.6077809344599674,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.12518181495794956
+            }
+          }
+        }
+      }
+    },
+    "gaze_xy": {
+      "features": [
+        "gaze_x",
+        "gaze_y"
+      ],
+      "feature_count": 100,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.0014144591686252965,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1973196832165334,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.0028007525962447932
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.1061526715137957,
+              "constant_nmse": 1.105180160797447,
+              "skill": -0.000879956726373976
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9951908919730947,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.002322581636005072
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": 0.0019912544395253398,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.9275063913269506,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.001435036305809212
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7279622787281939,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.003635490107269823
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5512835155529177,
+              "constant_nmse": 0.5517819053336004,
+              "skill": 0.0009032369054969847
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": 0.001032789414526521,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.343561882826067,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.001787005760808591
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3711574854671196,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.0011631359723831558
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.42537184808782,
+              "constant_nmse": 1.428907677929414,
+              "skill": 0.0024744984551541283
+            }
+          }
+        }
+      }
+    },
+    "gaze_xy_validity": {
+      "features": [
+        "gaze_x",
+        "gaze_y",
+        "validity"
+      ],
+      "feature_count": 155,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.0078795173887903,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1847499885248483,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.008505197963199707
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.0920578721427028,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.011873438485609178
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9942558940233255,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.003259915717562012
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.002211123259778532,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.928249378876796,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.001181605147491438
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7250264533068347,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.007653764601098789
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5603172759034285,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.015468739527925823
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.00010706894834307719,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.3428527081977912,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.0019987282752820246
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3673945955613978,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.0015843723906315832
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4344865729087979,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.0039043075109428393
+            }
+          }
+        }
+      }
+    },
+    "all_gaze_motion": {
+      "features": [
+        "gaze_x",
+        "gaze_y",
+        "speed",
+        "direction",
+        "validity",
+        "dwell_proxy",
+        "saccade_proxy"
+      ],
+      "feature_count": 213,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": -0.0017329121765297106,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1580964085108807,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.02060126670256346
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.1415764943114477,
+              "constant_nmse": 1.105180160797447,
+              "skill": -0.03293248902309176
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.990392975614415,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.007132485790939169
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.01004753158427781,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.8714890969020863,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.020542392566185064
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7041592738602922,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.036214745890434275
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.5997316056968938,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.08689973320945277
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.010933749040407337,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.3108062543482806,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.01156612609022245
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.4084916638170477,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.028423026591754885
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4516906772338565,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.015944346619689576
+            }
+          }
+        }
+      }
+    },
+    "all_detected_events": {
+      "features": [
+        "fixation_event",
+        "saccade_event",
+        "blink_event"
+      ],
+      "feature_count": 66,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.004148412203178853,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.169264090785843,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.015533090030366736
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 1000.0,
+              "nmse": 1.093648334655034,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.010434340527875618
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.0109961773860086,
+              "constant_nmse": 0.9975076850040591,
+              "skill": -0.013522193948705796
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.0032662375106552455,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.8296778725156435,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.03480409456798095
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7002498318835577,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.04156561275939952
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.5993280802231761,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.0861684198593462
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.05798479758667104,
+          "improved_folds": 0,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.3523513893451558,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.0008370819420002729
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3971585774317263,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.020148070267603124
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 100.0,
+              "nmse": 1.6474866002389261,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.15296924055040972
+            }
+          }
+        }
+      }
+    },
+    "all_pupil": {
+      "features": [
+        "pupil_level",
+        "pupil_relative",
+        "pupil_dynamics"
+      ],
+      "feature_count": 26,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.0092604934422722,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1981054167329788,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.002444166853512786
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.092136493439162,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.0118022995896645
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9840064046384922,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.013535013883639313
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.012810756027246942,
+          "improved_folds": 0,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.9779342207700057,
+              "constant_nmse": 2.9317135066472204,
+              "skill": -0.01576576770478666
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7375050883033694,
+              "constant_nmse": 0.7306184348201715,
+              "skill": -0.009425786641823253
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5590878915863478,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.013240713735130916
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": 0.01323531352002875,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.406859248575581,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.017110282582145864
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3121476207282585,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.04192345463550573
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4076272866645274,
+              "constant_nmse": 1.428907677929414,
+              "skill": 0.014892768506726384
+            }
+          }
+        }
+      }
+    },
+    "gaze_motion_events": {
+      "features": [
+        "gaze_x",
+        "gaze_y",
+        "speed",
+        "direction",
+        "validity",
+        "dwell_proxy",
+        "saccade_proxy",
+        "fixation_event",
+        "saccade_event",
+        "blink_event"
+      ],
+      "feature_count": 279,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.02028734298239025,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1401562572282256,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.028742961101434483
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.079269870540904,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.023444404066977897
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9888546412199213,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.008674663778758362
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": 0.011333723962339263,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 2.818835270483,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.038502478468065204
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.6877581344452259,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.05866304261196864
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 0.5866348502804797,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.06316434919301606
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.05594624540938705,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.319782697829871,
+              "constant_nmse": 3.3495475435825512,
+              "skill": 0.00888622877131795
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.4306189606904325,
+              "constant_nmse": 1.3695644957356305,
+              "skill": -0.04457947409187768
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 1000.0,
+              "nmse": 1.6177313844910375,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.13214549090760142
+            }
+          }
+        }
+      }
+    },
+    "gaze_pupil": {
+      "features": [
+        "gaze_x",
+        "gaze_y",
+        "pupil_level",
+        "pupil_relative",
+        "pupil_dynamics"
+      ],
+      "feature_count": 126,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.010374768424099642,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1928383649642993,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.0048344881617329305
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.0929435465878692,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.011072053809533133
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9823278491627061,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.01521776330103286
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.010006558081564698,
+          "improved_folds": 0,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.972591830264555,
+              "constant_nmse": 2.9317135066472204,
+              "skill": -0.01394349192874711
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.7339692326854506,
+              "constant_nmse": 0.7306184348201715,
+              "skill": -0.004586248725169106
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5581218427824763,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.011489933590777879
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": 0.01387447302454988,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.401798427674706,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.0155993857117398
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3142811358584277,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.040365649116443136
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4048203587660053,
+              "constant_nmse": 1.428907677929414,
+              "skill": 0.0168571556689463
+            }
+          }
+        }
+      }
+    },
+    "motion_events_pupil": {
+      "features": [
+        "speed",
+        "direction",
+        "validity",
+        "dwell_proxy",
+        "saccade_proxy",
+        "fixation_event",
+        "saccade_event",
+        "blink_event",
+        "pupil_level",
+        "pupil_relative",
+        "pupil_dynamics"
+      ],
+      "feature_count": 205,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.02549702247869623,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1486371733042944,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.02489410688465976
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.0693981309350038,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.03237664874170787
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9783352762656881,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.019220311809721058
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": -0.0043022031188742664,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 1000.0,
+              "nmse": 3.022147358277582,
+              "constant_nmse": 2.9317135066472204,
+              "skill": -0.03084675614630039
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.6954328017165403,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.048158698749904305
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5684559555106367,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.030218551960226714
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.00262652153599896,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.377389707176794,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.008312216271593398
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.3486402969564257,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.015277994460542677
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.4501203022334646,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.01484534279694616
+            }
+          }
+        }
+      }
+    },
+    "all_eye_features": {
+      "features": [
+        "gaze_x",
+        "gaze_y",
+        "speed",
+        "direction",
+        "validity",
+        "dwell_proxy",
+        "saccade_proxy",
+        "fixation_event",
+        "saccade_event",
+        "blink_event",
+        "pupil_level",
+        "pupil_relative",
+        "pupil_dynamics"
+      ],
+      "feature_count": 305,
+      "targets": {
+        "all_768_registers": {
+          "macro_skill": 0.025378615504601448,
+          "improved_folds": 3,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.1462115957898393,
+              "constant_nmse": 2.203491116682384,
+              "skill": 0.02599489530903376
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.0711133844999814,
+              "constant_nmse": 1.105180160797447,
+              "skill": 0.030824636114427317
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.9782395122554818,
+              "constant_nmse": 0.9975076850040591,
+              "skill": 0.01931631509034326
+            }
+          }
+        },
+        "four_register_rms": {
+          "macro_skill": 0.009791596517817394,
+          "improved_folds": 2,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 2.911259599972947,
+              "constant_nmse": 2.9317135066472204,
+              "skill": 0.006976775400426072
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 0.6928911621786082,
+              "constant_nmse": 0.7306184348201715,
+              "skill": 0.05163744965023931
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 0.5679156967631316,
+              "constant_nmse": 0.5517819053336004,
+              "skill": -0.029239435497213195
+            }
+          }
+        },
+        "four_register_means": {
+          "macro_skill": -0.0035357156269578693,
+          "improved_folds": 1,
+          "heldout_folds": {
+            "sub-YDR": {
+              "n": 192,
+              "alpha": 10000.0,
+              "nmse": 3.374740439143801,
+              "constant_nmse": 3.3495475435825512,
+              "skill": -0.007521283168384185
+            },
+            "sub-YFS": {
+              "n": 64,
+              "alpha": 10000.0,
+              "nmse": 1.354615100173703,
+              "constant_nmse": 1.3695644957356305,
+              "skill": 0.010915437431734731
+            },
+            "sub-YHS": {
+              "n": 191,
+              "alpha": 10000.0,
+              "nmse": 1.448914244635398,
+              "constant_nmse": 1.428907677929414,
+              "skill": -0.014001301144224154
+            }
+          }
+        }
+      }
+    }
+  }
+}

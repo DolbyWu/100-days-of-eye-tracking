@@ -1,0 +1,144 @@
+{
+  "dataset": "OpenNeuro ds007262 v1.1.0, CC0, Pupil Core + EEG arithmetic, sub-001",
+  "xdf_download": "https://s3.amazonaws.com/openneuro.org/ds007262/sourcedata/xdf/001_arithmetic.xdf",
+  "xdf_size_bytes": 48686194,
+  "xdf_sha256": "d000a79aa6fe3a80042cc32220f5251d8892f2303937f52ff07d045b356dbb16",
+  "synchronization": "pyxdf LSL clock-offset correction and regular-stream dejittering",
+  "streams": [
+    {
+      "name": "UoHDataOffsetStream",
+      "type": "Markers",
+      "shape": [
+        159,
+        1
+      ],
+      "nominal_hz": 0.0,
+      "clock_correction_samples": 139,
+      "duration_seconds": 681.2125855293448
+    },
+    {
+      "name": "EEGStream",
+      "type": "ExGStream",
+      "shape": [
+        172704,
+        24
+      ],
+      "nominal_hz": 250.0,
+      "clock_correction_samples": 139,
+      "duration_seconds": 691.0966070836598
+    },
+    {
+      "name": "pupil_capture",
+      "type": "Gaze",
+      "shape": [
+        164474,
+        22
+      ],
+      "nominal_hz": 0.0,
+      "clock_correction_samples": 139,
+      "duration_seconds": 691.0153112746116
+    },
+    {
+      "name": "arithmetic-Markers",
+      "type": "Markers",
+      "shape": [
+        144,
+        1
+      ],
+      "nominal_hz": 0.0,
+      "clock_correction_samples": 139,
+      "duration_seconds": 661.1144072579577
+    }
+  ],
+  "pupil_capture": {
+    "channels": [
+      "confidence",
+      "norm_pos_x",
+      "norm_pos_y",
+      "gaze_point_3d_x",
+      "gaze_point_3d_y",
+      "gaze_point_3d_z",
+      "eye_center0_3d_x",
+      "eye_center0_3d_y",
+      "eye_center0_3d_z",
+      "eye_center1_3d_x",
+      "eye_center1_3d_y",
+      "eye_center1_3d_z",
+      "gaze_normal0_x",
+      "gaze_normal0_y",
+      "gaze_normal0_z",
+      "gaze_normal1_x",
+      "gaze_normal1_y",
+      "gaze_normal1_z",
+      "diameter0_2d",
+      "diameter1_2d",
+      "diameter0_3d",
+      "diameter1_3d"
+    ],
+    "nonincreasing_timestamps_before_sort": 5030,
+    "valid_gaze_samples": 124823,
+    "positive_finite_pupil_diameter_samples_by_raw_columns_0_1": [
+      150535,
+      150490
+    ],
+    "first_gaze_minus_first_eeg_seconds": -0.02347992592240189,
+    "overlap_seconds": 690.9918313486892,
+    "confidence_threshold_for_window_qc": 0.6
+  },
+  "eeg_channels": [
+    "Pz",
+    "Fz",
+    "Cz",
+    "T6",
+    "T5",
+    "T4",
+    "T3",
+    "F8",
+    "F7",
+    "O2",
+    "O1",
+    "P4",
+    "P3",
+    "C4",
+    "C3",
+    "F4",
+    "F3",
+    "Fp2",
+    "Fp1"
+  ],
+  "eeg_montage": "MNE standard_1020 template, participant electrode locations not measured",
+  "model": "facebook/universal-brain-tiny",
+  "revision": "ff11aae548ba58e318f041e2aed581ee69f85383",
+  "model_input": "measured EEG only via official device=eeg processor",
+  "native_eeg_shapes": {
+    "x": [
+      8,
+      19,
+      200
+    ],
+    "channel_positions": [
+      8,
+      19,
+      3
+    ]
+  },
+  "token_shape": [
+    8,
+    38,
+    192
+  ],
+  "register_shape": [
+    8,
+    4,
+    192
+  ],
+  "register_adjacent_rms_difference": 0.5519738793373108,
+  "selected_windows": {
+    "count": 8,
+    "seconds_per_window": 1,
+    "eye_samples": 1909,
+    "valid_gaze_samples": 1887,
+    "windows_with_valid_diameter_in_both_columns": 8
+  },
+  "scope": "Single recording smoke test. Paired gaze and pupil summaries; no eye-to-brain model or accuracy evaluated."
+}
