@@ -1,0 +1,8618 @@
+{
+  "schema_version": 1,
+  "title": "StudyForrest | Does gaze improve prediction?",
+  "conditions": [
+    {
+      "id": "video",
+      "label": "Video only"
+    },
+    {
+      "id": "gaze",
+      "label": "Video + aligned gaze"
+    },
+    {
+      "id": "shifted",
+      "label": "Video + shifted gaze"
+    }
+  ],
+  "metric_label": "Held-out Pearson r",
+  "split_label": "13 participants | fit runs 1–6, held-out runs 7–8",
+  "notes": [
+    "Offline StudyForrest: measured BOLD, movie-frame features and scanner eye tracking.",
+    "Visual features: frame pHash, brightness, inter-frame change and cuts. All conditions use ridge regression.",
+    "Shifted gaze is 60 s earlier in the same run. Three models use identical scored TRs.",
+    "Asterisk: aligned beats both controls; paired sign-flip tests, BH q < .05."
+  ],
+  "atlas": "StudyForrest aggregate Shen atlas; approximate anatomical labels from Harvard–Oxford overlap",
+  "participants": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-06",
+    "sub-09",
+    "sub-10",
+    "sub-14",
+    "sub-15",
+    "sub-16",
+    "sub-17",
+    "sub-18",
+    "sub-19"
+  ],
+  "tested_parcels": 277,
+  "rois": [
+    {
+      "id": "53",
+      "label": "R Intracalcarine Cortex",
+      "mni": [
+        10.0,
+        -73.8,
+        9.6
+      ],
+      "atlas_overlap": 0.739,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.154922
+        },
+        "gaze": {
+          "r": 0.406364
+        },
+        "shifted": {
+          "r": 0.15752
+        }
+      },
+      "delta": {
+        "value": 0.251442,
+        "aligned_vs_shifted": 0.248844,
+        "ci_low": 0.217277,
+        "ci_high": 0.287177,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "165",
+      "label": "L Occipital Pole",
+      "mni": [
+        -3.9,
+        -94.1,
+        14.4
+      ],
+      "atlas_overlap": 0.822,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.160599
+        },
+        "gaze": {
+          "r": 0.396664
+        },
+        "shifted": {
+          "r": 0.153515
+        }
+      },
+      "delta": {
+        "value": 0.236065,
+        "aligned_vs_shifted": 0.243149,
+        "ci_low": 0.188661,
+        "ci_high": 0.285783,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "117",
+      "label": "R Lingual Gyrus",
+      "mni": [
+        14.0,
+        -59.6,
+        -4.9
+      ],
+      "atlas_overlap": 0.848,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.177333
+        },
+        "gaze": {
+          "r": 0.394429
+        },
+        "shifted": {
+          "r": 0.175623
+        }
+      },
+      "delta": {
+        "value": 0.217096,
+        "aligned_vs_shifted": 0.218806,
+        "ci_low": 0.187941,
+        "ci_high": 0.246135,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "168",
+      "label": "L Lingual Gyrus",
+      "mni": [
+        -6.2,
+        -82.6,
+        -1.8
+      ],
+      "atlas_overlap": 0.581,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.19353
+        },
+        "gaze": {
+          "r": 0.40722
+        },
+        "shifted": {
+          "r": 0.191452
+        }
+      },
+      "delta": {
+        "value": 0.21369,
+        "aligned_vs_shifted": 0.215768,
+        "ci_low": 0.195626,
+        "ci_high": 0.233949,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "14",
+      "label": "R Occipital Pole",
+      "mni": [
+        8.7,
+        -91.1,
+        9.7
+      ],
+      "atlas_overlap": 0.668,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.2203
+        },
+        "gaze": {
+          "r": 0.423972
+        },
+        "shifted": {
+          "r": 0.214093
+        }
+      },
+      "delta": {
+        "value": 0.203672,
+        "aligned_vs_shifted": 0.209879,
+        "ci_low": 0.163151,
+        "ci_high": 0.242978,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "12",
+      "label": "R Lingual Gyrus",
+      "mni": [
+        8.5,
+        -77.9,
+        -6.8
+      ],
+      "atlas_overlap": 0.844,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.241379
+        },
+        "gaze": {
+          "r": 0.441151
+        },
+        "shifted": {
+          "r": 0.241829
+        }
+      },
+      "delta": {
+        "value": 0.199772,
+        "aligned_vs_shifted": 0.199322,
+        "ci_low": 0.171395,
+        "ci_high": 0.22953,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "227",
+      "label": "L Lingual Gyrus",
+      "mni": [
+        -9.0,
+        -66.0,
+        4.2
+      ],
+      "atlas_overlap": 0.568,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.156656
+        },
+        "gaze": {
+          "r": 0.355876
+        },
+        "shifted": {
+          "r": 0.160868
+        }
+      },
+      "delta": {
+        "value": 0.19922,
+        "aligned_vs_shifted": 0.195008,
+        "ci_low": 0.160544,
+        "ci_high": 0.238895,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "270",
+      "label": "L Cuneal Cortex",
+      "mni": [
+        -3.9,
+        -78.0,
+        18.1
+      ],
+      "atlas_overlap": 0.402,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.113373
+        },
+        "gaze": {
+          "r": 0.293856
+        },
+        "shifted": {
+          "r": 0.117214
+        }
+      },
+      "delta": {
+        "value": 0.180483,
+        "aligned_vs_shifted": 0.176643,
+        "ci_low": 0.144982,
+        "ci_high": 0.217795,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "205",
+      "label": "L Occipital Fusiform Gyrus",
+      "mni": [
+        -24.2,
+        -65.9,
+        -10.5
+      ],
+      "atlas_overlap": 0.413,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.164897
+        },
+        "gaze": {
+          "r": 0.33446
+        },
+        "shifted": {
+          "r": 0.160348
+        }
+      },
+      "delta": {
+        "value": 0.169563,
+        "aligned_vs_shifted": 0.174112,
+        "ci_low": 0.143787,
+        "ci_high": 0.197981,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "108",
+      "label": "R Occipital Fusiform Gyrus",
+      "mni": [
+        23.6,
+        -71.3,
+        -8.9
+      ],
+      "atlas_overlap": 0.635,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.243747
+        },
+        "gaze": {
+          "r": 0.405995
+        },
+        "shifted": {
+          "r": 0.245569
+        }
+      },
+      "delta": {
+        "value": 0.162248,
+        "aligned_vs_shifted": 0.160426,
+        "ci_low": 0.140243,
+        "ci_high": 0.186283,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "84",
+      "label": "R Cuneal Cortex",
+      "mni": [
+        8.1,
+        -79.9,
+        26.7
+      ],
+      "atlas_overlap": 0.779,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.144135
+        },
+        "gaze": {
+          "r": 0.30159
+        },
+        "shifted": {
+          "r": 0.14291
+        }
+      },
+      "delta": {
+        "value": 0.157455,
+        "aligned_vs_shifted": 0.15868,
+        "ci_low": 0.118484,
+        "ci_high": 0.200041,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "185",
+      "label": "L Lateral Occipital Cortex, superior division",
+      "mni": [
+        -36.5,
+        -84.5,
+        11.9
+      ],
+      "atlas_overlap": 0.481,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.117419
+        },
+        "gaze": {
+          "r": 0.271236
+        },
+        "shifted": {
+          "r": 0.11659
+        }
+      },
+      "delta": {
+        "value": 0.153817,
+        "aligned_vs_shifted": 0.154646,
+        "ci_low": 0.13137,
+        "ci_high": 0.177092,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "120",
+      "label": "R Lateral Occipital Cortex, inferior division",
+      "mni": [
+        38.6,
+        -85.6,
+        3.9
+      ],
+      "atlas_overlap": 0.566,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.106532
+        },
+        "gaze": {
+          "r": 0.248265
+        },
+        "shifted": {
+          "r": 0.104718
+        }
+      },
+      "delta": {
+        "value": 0.141734,
+        "aligned_vs_shifted": 0.143547,
+        "ci_low": 0.114966,
+        "ci_high": 0.169545,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "231",
+      "label": "L VI",
+      "mni": [
+        -8.1,
+        -70.5,
+        -18.5
+      ],
+      "atlas_overlap": 0.591,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.110226
+        },
+        "gaze": {
+          "r": 0.249081
+        },
+        "shifted": {
+          "r": 0.109281
+        }
+      },
+      "delta": {
+        "value": 0.138855,
+        "aligned_vs_shifted": 0.1398,
+        "ci_low": 0.107249,
+        "ci_high": 0.173213,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "127",
+      "label": "R Intracalcarine Cortex",
+      "mni": [
+        25.7,
+        -59.4,
+        6.6
+      ],
+      "atlas_overlap": 0.18,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.079175
+        },
+        "gaze": {
+          "r": 0.21674
+        },
+        "shifted": {
+          "r": 0.079902
+        }
+      },
+      "delta": {
+        "value": 0.137565,
+        "aligned_vs_shifted": 0.136837,
+        "ci_low": 0.104459,
+        "ci_high": 0.17633,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "223",
+      "label": "L Occipital Pole",
+      "mni": [
+        -10.5,
+        -87.8,
+        33.9
+      ],
+      "atlas_overlap": 0.359,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.180242
+        },
+        "gaze": {
+          "r": 0.311463
+        },
+        "shifted": {
+          "r": 0.176415
+        }
+      },
+      "delta": {
+        "value": 0.131222,
+        "aligned_vs_shifted": 0.135048,
+        "ci_low": 0.105142,
+        "ci_high": 0.156252,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "106",
+      "label": "R Lateral Occipital Cortex, superior division",
+      "mni": [
+        27.1,
+        -84.4,
+        22.8
+      ],
+      "atlas_overlap": 0.617,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.189458
+        },
+        "gaze": {
+          "r": 0.316746
+        },
+        "shifted": {
+          "r": 0.185163
+        }
+      },
+      "delta": {
+        "value": 0.127288,
+        "aligned_vs_shifted": 0.131583,
+        "ci_low": 0.103152,
+        "ci_high": 0.152103,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "184",
+      "label": "L Occipital Pole",
+      "mni": [
+        -7.3,
+        -99.1,
+        -4.5
+      ],
+      "atlas_overlap": 0.923,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.158733
+        },
+        "gaze": {
+          "r": 0.285823
+        },
+        "shifted": {
+          "r": 0.153874
+        }
+      },
+      "delta": {
+        "value": 0.127089,
+        "aligned_vs_shifted": 0.131948,
+        "ci_low": 0.082759,
+        "ci_high": 0.180116,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "156",
+      "label": "L Intracalcarine Cortex",
+      "mni": [
+        -22.5,
+        -65.6,
+        7.7
+      ],
+      "atlas_overlap": 0.261,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.05813
+        },
+        "gaze": {
+          "r": 0.181604
+        },
+        "shifted": {
+          "r": 0.062393
+        }
+      },
+      "delta": {
+        "value": 0.123474,
+        "aligned_vs_shifted": 0.119211,
+        "ci_low": 0.090974,
+        "ci_high": 0.161121,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "97",
+      "label": "R Temporal Occipital Fusiform Cortex",
+      "mni": [
+        25.7,
+        -48.6,
+        -14.4
+      ],
+      "atlas_overlap": 0.465,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.153903
+        },
+        "gaze": {
+          "r": 0.275343
+        },
+        "shifted": {
+          "r": 0.149391
+        }
+      },
+      "delta": {
+        "value": 0.12144,
+        "aligned_vs_shifted": 0.125952,
+        "ci_low": 0.09814,
+        "ci_high": 0.148031,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "153",
+      "label": "L Occipital Pole",
+      "mni": [
+        -20.0,
+        -94.6,
+        13.5
+      ],
+      "atlas_overlap": 0.756,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.200145
+        },
+        "gaze": {
+          "r": 0.32157
+        },
+        "shifted": {
+          "r": 0.195234
+        }
+      },
+      "delta": {
+        "value": 0.121425,
+        "aligned_vs_shifted": 0.126336,
+        "ci_low": 0.103266,
+        "ci_high": 0.14058,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "214",
+      "label": "L Lateral Occipital Cortex, superior division",
+      "mni": [
+        -27.1,
+        -80.2,
+        33.2
+      ],
+      "atlas_overlap": 0.915,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.060196
+        },
+        "gaze": {
+          "r": 0.162124
+        },
+        "shifted": {
+          "r": 0.059678
+        }
+      },
+      "delta": {
+        "value": 0.101927,
+        "aligned_vs_shifted": 0.102446,
+        "ci_low": 0.078005,
+        "ci_high": 0.129051,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "36",
+      "label": "R Lateral Occipital Cortex, superior division",
+      "mni": [
+        19.2,
+        -82.3,
+        40.0
+      ],
+      "atlas_overlap": 0.636,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.155301
+        },
+        "gaze": {
+          "r": 0.25282
+        },
+        "shifted": {
+          "r": 0.153149
+        }
+      },
+      "delta": {
+        "value": 0.097519,
+        "aligned_vs_shifted": 0.099672,
+        "ci_low": 0.075428,
+        "ci_high": 0.120862,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "236",
+      "label": "L Occipital Fusiform Gyrus",
+      "mni": [
+        -18.7,
+        -86.2,
+        -15.9
+      ],
+      "atlas_overlap": 0.481,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.15259
+        },
+        "gaze": {
+          "r": 0.247461
+        },
+        "shifted": {
+          "r": 0.152352
+        }
+      },
+      "delta": {
+        "value": 0.094871,
+        "aligned_vs_shifted": 0.095109,
+        "ci_low": 0.068566,
+        "ci_high": 0.121329,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "80",
+      "label": "R Lateral Occipital Cortex, superior division",
+      "mni": [
+        20.8,
+        -60.3,
+        62.1
+      ],
+      "atlas_overlap": 0.719,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.028339
+        },
+        "gaze": {
+          "r": 0.119848
+        },
+        "shifted": {
+          "r": 0.027177
+        }
+      },
+      "delta": {
+        "value": 0.091509,
+        "aligned_vs_shifted": 0.092671,
+        "ci_low": 0.071764,
+        "ci_high": 0.113728,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "73",
+      "label": "R Crus I",
+      "mni": [
+        31.6,
+        -68.8,
+        -22.1
+      ],
+      "atlas_overlap": 0.409,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.156456
+        },
+        "gaze": {
+          "r": 0.247693
+        },
+        "shifted": {
+          "r": 0.156246
+        }
+      },
+      "delta": {
+        "value": 0.091238,
+        "aligned_vs_shifted": 0.091447,
+        "ci_low": 0.069915,
+        "ci_high": 0.112175,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "121",
+      "label": "R Occipital Pole",
+      "mni": [
+        24.7,
+        -96.8,
+        5.2
+      ],
+      "atlas_overlap": 0.924,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.117435
+        },
+        "gaze": {
+          "r": 0.206794
+        },
+        "shifted": {
+          "r": 0.115657
+        }
+      },
+      "delta": {
+        "value": 0.089359,
+        "aligned_vs_shifted": 0.091136,
+        "ci_low": 0.050387,
+        "ci_high": 0.126504,
+        "q": 0.003019,
+        "supported": true
+      }
+    },
+    {
+      "id": "247",
+      "label": "L Lateral Occipital Cortex, inferior division",
+      "mni": [
+        -39.3,
+        -76.7,
+        -10.4
+      ],
+      "atlas_overlap": 0.61,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.119918
+        },
+        "gaze": {
+          "r": 0.208064
+        },
+        "shifted": {
+          "r": 0.121741
+        }
+      },
+      "delta": {
+        "value": 0.088147,
+        "aligned_vs_shifted": 0.086323,
+        "ci_low": 0.064774,
+        "ci_high": 0.112237,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "39",
+      "label": "R Lateral Occipital Cortex, superior division",
+      "mni": [
+        42.1,
+        -75.6,
+        26.8
+      ],
+      "atlas_overlap": 0.998,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.098844
+        },
+        "gaze": {
+          "r": 0.185488
+        },
+        "shifted": {
+          "r": 0.094866
+        }
+      },
+      "delta": {
+        "value": 0.086644,
+        "aligned_vs_shifted": 0.090621,
+        "ci_low": 0.066002,
+        "ci_high": 0.108233,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "240",
+      "label": "L Lateral Occipital Cortex, superior division",
+      "mni": [
+        -21.4,
+        -60.0,
+        63.9
+      ],
+      "atlas_overlap": 0.496,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.010098
+        },
+        "gaze": {
+          "r": 0.094613
+        },
+        "shifted": {
+          "r": 0.008093
+        }
+      },
+      "delta": {
+        "value": 0.084515,
+        "aligned_vs_shifted": 0.08652,
+        "ci_low": 0.06054,
+        "ci_high": 0.109457,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "208",
+      "label": "L Lingual Gyrus",
+      "mni": [
+        -16.9,
+        -48.2,
+        -1.9
+      ],
+      "atlas_overlap": 0.502,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.116304
+        },
+        "gaze": {
+          "r": 0.198559
+        },
+        "shifted": {
+          "r": 0.111785
+        }
+      },
+      "delta": {
+        "value": 0.082255,
+        "aligned_vs_shifted": 0.086774,
+        "ci_low": 0.061887,
+        "ci_high": 0.106587,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "257",
+      "label": "L Occipital Pole",
+      "mni": [
+        -28.5,
+        -94.1,
+        -5.8
+      ],
+      "atlas_overlap": 0.68,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.026501
+        },
+        "gaze": {
+          "r": 0.107178
+        },
+        "shifted": {
+          "r": 0.030069
+        }
+      },
+      "delta": {
+        "value": 0.080677,
+        "aligned_vs_shifted": 0.077109,
+        "ci_low": 0.044153,
+        "ci_high": 0.120444,
+        "q": 0.002552,
+        "supported": true
+      }
+    },
+    {
+      "id": "29",
+      "label": "R Superior Parietal Lobule",
+      "mni": [
+        23.3,
+        -50.6,
+        68.4
+      ],
+      "atlas_overlap": 0.692,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.018532
+        },
+        "gaze": {
+          "r": 0.059388
+        },
+        "shifted": {
+          "r": -0.012998
+        }
+      },
+      "delta": {
+        "value": 0.07792,
+        "aligned_vs_shifted": 0.072386,
+        "ci_low": 0.05867,
+        "ci_high": 0.096331,
+        "q": 0.001439,
+        "supported": true
+      }
+    },
+    {
+      "id": "232",
+      "label": "L Lateral Occipital Cortex, superior division",
+      "mni": [
+        -15.1,
+        -74.7,
+        51.4
+      ],
+      "atlas_overlap": 0.898,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.049092
+        },
+        "gaze": {
+          "r": 0.126539
+        },
+        "shifted": {
+          "r": 0.042912
+        }
+      },
+      "delta": {
+        "value": 0.077447,
+        "aligned_vs_shifted": 0.083627,
+        "ci_low": 0.055069,
+        "ci_high": 0.101671,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "48",
+      "label": "R Precuneous Cortex",
+      "mni": [
+        12.0,
+        -57.2,
+        14.3
+      ],
+      "atlas_overlap": 0.71,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.103741
+        },
+        "gaze": {
+          "r": 0.181184
+        },
+        "shifted": {
+          "r": 0.102303
+        }
+      },
+      "delta": {
+        "value": 0.077442,
+        "aligned_vs_shifted": 0.078881,
+        "ci_low": 0.054978,
+        "ci_high": 0.100571,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "40",
+      "label": "R Lateral Occipital Cortex, superior division",
+      "mni": [
+        31.6,
+        -70.7,
+        40.6
+      ],
+      "atlas_overlap": 0.99,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.057452
+        },
+        "gaze": {
+          "r": 0.134365
+        },
+        "shifted": {
+          "r": 0.05985
+        }
+      },
+      "delta": {
+        "value": 0.076913,
+        "aligned_vs_shifted": 0.074515,
+        "ci_low": 0.055867,
+        "ci_high": 0.098361,
+        "q": 0.001439,
+        "supported": true
+      }
+    },
+    {
+      "id": "136",
+      "label": "R Lingual Gyrus",
+      "mni": [
+        14.9,
+        -42.7,
+        -1.4
+      ],
+      "atlas_overlap": 0.345,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.118541
+        },
+        "gaze": {
+          "r": 0.190669
+        },
+        "shifted": {
+          "r": 0.115484
+        }
+      },
+      "delta": {
+        "value": 0.072128,
+        "aligned_vs_shifted": 0.075185,
+        "ci_low": 0.05203,
+        "ci_high": 0.094951,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "60",
+      "label": "R Lateral Occipital Cortex, superior division",
+      "mni": [
+        21.4,
+        -70.7,
+        55.0
+      ],
+      "atlas_overlap": 0.923,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.056209
+        },
+        "gaze": {
+          "r": 0.12265
+        },
+        "shifted": {
+          "r": 0.054736
+        }
+      },
+      "delta": {
+        "value": 0.066441,
+        "aligned_vs_shifted": 0.067914,
+        "ci_low": 0.051169,
+        "ci_high": 0.081554,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "104",
+      "label": "R VI",
+      "mni": [
+        11.9,
+        -67.2,
+        -22.8
+      ],
+      "atlas_overlap": 0.578,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.069848
+        },
+        "gaze": {
+          "r": 0.135947
+        },
+        "shifted": {
+          "r": 0.069229
+        }
+      },
+      "delta": {
+        "value": 0.066099,
+        "aligned_vs_shifted": 0.066718,
+        "ci_low": 0.045228,
+        "ci_high": 0.087851,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "110",
+      "label": "R Crus I",
+      "mni": [
+        19.3,
+        -84.6,
+        -24.7
+      ],
+      "atlas_overlap": 0.57,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.094778
+        },
+        "gaze": {
+          "r": 0.158326
+        },
+        "shifted": {
+          "r": 0.089727
+        }
+      },
+      "delta": {
+        "value": 0.063547,
+        "aligned_vs_shifted": 0.068599,
+        "ci_low": 0.032182,
+        "ci_high": 0.099035,
+        "q": 0.004508,
+        "supported": true
+      }
+    },
+    {
+      "id": "8",
+      "label": "R Superior Parietal Lobule",
+      "mni": [
+        30.0,
+        -41.4,
+        51.8
+      ],
+      "atlas_overlap": 0.593,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.019947
+        },
+        "gaze": {
+          "r": 0.082643
+        },
+        "shifted": {
+          "r": 0.027066
+        }
+      },
+      "delta": {
+        "value": 0.062696,
+        "aligned_vs_shifted": 0.055577,
+        "ci_low": 0.050081,
+        "ci_high": 0.077468,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "202",
+      "label": "L Crus I",
+      "mni": [
+        -27.1,
+        -66.9,
+        -27.7
+      ],
+      "atlas_overlap": 0.491,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.09118
+        },
+        "gaze": {
+          "r": 0.153438
+        },
+        "shifted": {
+          "r": 0.091977
+        }
+      },
+      "delta": {
+        "value": 0.062258,
+        "aligned_vs_shifted": 0.061461,
+        "ci_low": 0.035655,
+        "ci_high": 0.088236,
+        "q": 0.002552,
+        "supported": true
+      }
+    },
+    {
+      "id": "222",
+      "label": "L Lateral Occipital Cortex, inferior division",
+      "mni": [
+        -47.0,
+        -69.9,
+        1.0
+      ],
+      "atlas_overlap": 0.877,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.09153
+        },
+        "gaze": {
+          "r": 0.153265
+        },
+        "shifted": {
+          "r": 0.089607
+        }
+      },
+      "delta": {
+        "value": 0.061735,
+        "aligned_vs_shifted": 0.063658,
+        "ci_low": 0.038723,
+        "ci_high": 0.088308,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "146",
+      "label": "L Precuneous Cortex",
+      "mni": [
+        -7.5,
+        -59.1,
+        58.0
+      ],
+      "atlas_overlap": 0.666,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.059556
+        },
+        "gaze": {
+          "r": 0.118505
+        },
+        "shifted": {
+          "r": 0.056728
+        }
+      },
+      "delta": {
+        "value": 0.058949,
+        "aligned_vs_shifted": 0.061777,
+        "ci_low": 0.039362,
+        "ci_high": 0.07859,
+        "q": 0.00207,
+        "supported": true
+      }
+    },
+    {
+      "id": "195",
+      "label": "L Supramarginal Gyrus, anterior division",
+      "mni": [
+        -58.6,
+        -30.3,
+        35.1
+      ],
+      "atlas_overlap": 0.839,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.003691
+        },
+        "gaze": {
+          "r": 0.054221
+        },
+        "shifted": {
+          "r": -0.003662
+        }
+      },
+      "delta": {
+        "value": 0.057913,
+        "aligned_vs_shifted": 0.057884,
+        "ci_low": 0.041937,
+        "ci_high": 0.073263,
+        "q": 0.001439,
+        "supported": true
+      }
+    },
+    {
+      "id": "235",
+      "label": "L Temporal Occipital Fusiform Cortex",
+      "mni": [
+        -42.1,
+        -53.9,
+        -17.4
+      ],
+      "atlas_overlap": 0.465,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.124265
+        },
+        "gaze": {
+          "r": 0.177538
+        },
+        "shifted": {
+          "r": 0.121642
+        }
+      },
+      "delta": {
+        "value": 0.053273,
+        "aligned_vs_shifted": 0.055896,
+        "ci_low": 0.033379,
+        "ci_high": 0.074676,
+        "q": 0.001439,
+        "supported": true
+      }
+    },
+    {
+      "id": "96",
+      "label": "R Occipital Pole",
+      "mni": [
+        22.3,
+        -92.2,
+        -10.2
+      ],
+      "atlas_overlap": 0.522,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.080567
+        },
+        "gaze": {
+          "r": 0.132406
+        },
+        "shifted": {
+          "r": 0.081717
+        }
+      },
+      "delta": {
+        "value": 0.051839,
+        "aligned_vs_shifted": 0.050689,
+        "ci_low": 0.022952,
+        "ci_high": 0.081737,
+        "q": 0.011985,
+        "supported": true
+      }
+    },
+    {
+      "id": "190",
+      "label": "L Precuneous Cortex",
+      "mni": [
+        -13.8,
+        -71.5,
+        30.0
+      ],
+      "atlas_overlap": 0.559,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.066996
+        },
+        "gaze": {
+          "r": 0.118343
+        },
+        "shifted": {
+          "r": 0.065331
+        }
+      },
+      "delta": {
+        "value": 0.051347,
+        "aligned_vs_shifted": 0.053012,
+        "ci_low": 0.035934,
+        "ci_high": 0.068288,
+        "q": 0.003019,
+        "supported": true
+      }
+    },
+    {
+      "id": "87",
+      "label": "R Temporal Occipital Fusiform Cortex",
+      "mni": [
+        44.4,
+        -56.0,
+        -17.1
+      ],
+      "atlas_overlap": 0.448,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.117732
+        },
+        "gaze": {
+          "r": 0.168638
+        },
+        "shifted": {
+          "r": 0.119927
+        }
+      },
+      "delta": {
+        "value": 0.050905,
+        "aligned_vs_shifted": 0.048711,
+        "ci_low": 0.031662,
+        "ci_high": 0.071233,
+        "q": 0.002552,
+        "supported": true
+      }
+    },
+    {
+      "id": "62",
+      "label": "R Superior Temporal Gyrus, posterior division",
+      "mni": [
+        52.2,
+        -31.7,
+        -1.3
+      ],
+      "atlas_overlap": 0.41,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.005977
+        },
+        "gaze": {
+          "r": 0.044413
+        },
+        "shifted": {
+          "r": -0.003943
+        }
+      },
+      "delta": {
+        "value": 0.05039,
+        "aligned_vs_shifted": 0.048356,
+        "ci_low": 0.027166,
+        "ci_high": 0.073477,
+        "q": 0.005636,
+        "supported": true
+      }
+    },
+    {
+      "id": "100",
+      "label": "R Supramarginal Gyrus, posterior division",
+      "mni": [
+        48.4,
+        -35.3,
+        52.7
+      ],
+      "atlas_overlap": 0.305,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.001974
+        },
+        "gaze": {
+          "r": 0.047658
+        },
+        "shifted": {
+          "r": 0.004031
+        }
+      },
+      "delta": {
+        "value": 0.049632,
+        "aligned_vs_shifted": 0.043627,
+        "ci_low": 0.033364,
+        "ci_high": 0.066931,
+        "q": 0.005283,
+        "supported": true
+      }
+    },
+    {
+      "id": "160",
+      "label": "L Superior Parietal Lobule",
+      "mni": [
+        -34.8,
+        -51.8,
+        52.1
+      ],
+      "atlas_overlap": 0.783,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.017946
+        },
+        "gaze": {
+          "r": 0.067295
+        },
+        "shifted": {
+          "r": 0.01727
+        }
+      },
+      "delta": {
+        "value": 0.049349,
+        "aligned_vs_shifted": 0.050025,
+        "ci_low": 0.031765,
+        "ci_high": 0.066704,
+        "q": 0.003498,
+        "supported": true
+      }
+    },
+    {
+      "id": "5",
+      "label": "R Supramarginal Gyrus, anterior division",
+      "mni": [
+        59.3,
+        -21.9,
+        32.0
+      ],
+      "atlas_overlap": 0.589,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.005429
+        },
+        "gaze": {
+          "r": 0.053718
+        },
+        "shifted": {
+          "r": 0.012781
+        }
+      },
+      "delta": {
+        "value": 0.048288,
+        "aligned_vs_shifted": 0.040936,
+        "ci_low": 0.029488,
+        "ci_high": 0.06994,
+        "q": 0.005636,
+        "supported": true
+      }
+    },
+    {
+      "id": "157",
+      "label": "L Superior Parietal Lobule",
+      "mni": [
+        -27.6,
+        -42.8,
+        57.4
+      ],
+      "atlas_overlap": 0.549,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.006206
+        },
+        "gaze": {
+          "r": 0.041284
+        },
+        "shifted": {
+          "r": -0.003246
+        }
+      },
+      "delta": {
+        "value": 0.04749,
+        "aligned_vs_shifted": 0.044529,
+        "ci_low": 0.034433,
+        "ci_high": 0.061317,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "275",
+      "label": "L Lateral Occipital Cortex, superior division",
+      "mni": [
+        -41.8,
+        -73.7,
+        23.5
+      ],
+      "atlas_overlap": 0.855,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.037639
+        },
+        "gaze": {
+          "r": 0.083712
+        },
+        "shifted": {
+          "r": 0.037933
+        }
+      },
+      "delta": {
+        "value": 0.046074,
+        "aligned_vs_shifted": 0.045779,
+        "ci_low": 0.024136,
+        "ci_high": 0.074526,
+        "q": 0.005283,
+        "supported": true
+      }
+    },
+    {
+      "id": "35",
+      "label": "R Middle Temporal Gyrus, temporooccipital part",
+      "mni": [
+        55.5,
+        -56.3,
+        -4.8
+      ],
+      "atlas_overlap": 0.415,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.023785
+        },
+        "gaze": {
+          "r": 0.069389
+        },
+        "shifted": {
+          "r": 0.024413
+        }
+      },
+      "delta": {
+        "value": 0.045604,
+        "aligned_vs_shifted": 0.044976,
+        "ci_low": 0.028413,
+        "ci_high": 0.061361,
+        "q": 0.006056,
+        "supported": true
+      }
+    },
+    {
+      "id": "41",
+      "label": "R Precuneous Cortex",
+      "mni": [
+        6.5,
+        -56.4,
+        56.0
+      ],
+      "atlas_overlap": 0.864,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.089838
+        },
+        "gaze": {
+          "r": 0.134832
+        },
+        "shifted": {
+          "r": 0.087663
+        }
+      },
+      "delta": {
+        "value": 0.044993,
+        "aligned_vs_shifted": 0.047169,
+        "ci_low": 0.024559,
+        "ci_high": 0.068019,
+        "q": 0.004989,
+        "supported": true
+      }
+    },
+    {
+      "id": "132",
+      "label": "R Precuneous Cortex",
+      "mni": [
+        17.3,
+        -65.6,
+        28.2
+      ],
+      "atlas_overlap": 0.586,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.085753
+        },
+        "gaze": {
+          "r": 0.130119
+        },
+        "shifted": {
+          "r": 0.08115
+        }
+      },
+      "delta": {
+        "value": 0.044366,
+        "aligned_vs_shifted": 0.048969,
+        "ci_low": 0.022047,
+        "ci_high": 0.067915,
+        "q": 0.005283,
+        "supported": true
+      }
+    },
+    {
+      "id": "23",
+      "label": "R Lateral Occipital Cortex, inferior division",
+      "mni": [
+        46.3,
+        -72.1,
+        5.3
+      ],
+      "atlas_overlap": 0.861,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.133031
+        },
+        "gaze": {
+          "r": 0.176769
+        },
+        "shifted": {
+          "r": 0.132957
+        }
+      },
+      "delta": {
+        "value": 0.043739,
+        "aligned_vs_shifted": 0.043812,
+        "ci_low": 0.017849,
+        "ci_high": 0.070183,
+        "q": 0.01612,
+        "supported": true
+      }
+    },
+    {
+      "id": "220",
+      "label": "L Vermis VIIIa",
+      "mni": [
+        -6.0,
+        -70.3,
+        -36.1
+      ],
+      "atlas_overlap": 0.196,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.02368
+        },
+        "gaze": {
+          "r": 0.066991
+        },
+        "shifted": {
+          "r": 0.024698
+        }
+      },
+      "delta": {
+        "value": 0.043311,
+        "aligned_vs_shifted": 0.042293,
+        "ci_low": 0.02596,
+        "ci_high": 0.063195,
+        "q": 0.00207,
+        "supported": true
+      }
+    },
+    {
+      "id": "85",
+      "label": "R Middle Frontal Gyrus",
+      "mni": [
+        29.4,
+        -1.4,
+        54.5
+      ],
+      "atlas_overlap": 0.254,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.024168
+        },
+        "gaze": {
+          "r": 0.066598
+        },
+        "shifted": {
+          "r": 0.026001
+        }
+      },
+      "delta": {
+        "value": 0.04243,
+        "aligned_vs_shifted": 0.040597,
+        "ci_low": 0.025665,
+        "ci_high": 0.05902,
+        "q": 0.006763,
+        "supported": true
+      }
+    },
+    {
+      "id": "113",
+      "label": "R VI",
+      "mni": [
+        28.6,
+        -34.7,
+        -27.5
+      ],
+      "atlas_overlap": 0.244,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.055818
+        },
+        "gaze": {
+          "r": 0.097165
+        },
+        "shifted": {
+          "r": 0.060143
+        }
+      },
+      "delta": {
+        "value": 0.041347,
+        "aligned_vs_shifted": 0.037022,
+        "ci_low": 0.020722,
+        "ci_high": 0.061707,
+        "q": 0.0259,
+        "supported": true
+      }
+    },
+    {
+      "id": "210",
+      "label": "L Superior Temporal Gyrus, posterior division",
+      "mni": [
+        -58.4,
+        -26.0,
+        -0.8
+      ],
+      "atlas_overlap": 0.576,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.005116
+        },
+        "gaze": {
+          "r": 0.034131
+        },
+        "shifted": {
+          "r": -0.000786
+        }
+      },
+      "delta": {
+        "value": 0.039247,
+        "aligned_vs_shifted": 0.034917,
+        "ci_low": 0.020582,
+        "ci_high": 0.058018,
+        "q": 0.011271,
+        "supported": true
+      }
+    },
+    {
+      "id": "166",
+      "label": "L Postcentral Gyrus",
+      "mni": [
+        -43.7,
+        -34.5,
+        47.2
+      ],
+      "atlas_overlap": 0.456,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.001337
+        },
+        "gaze": {
+          "r": 0.037269
+        },
+        "shifted": {
+          "r": 0.000715
+        }
+      },
+      "delta": {
+        "value": 0.038606,
+        "aligned_vs_shifted": 0.036554,
+        "ci_low": 0.026463,
+        "ci_high": 0.04975,
+        "q": 0.002552,
+        "supported": true
+      }
+    },
+    {
+      "id": "178",
+      "label": "L VI",
+      "mni": [
+        -20.7,
+        -53.2,
+        -20.5
+      ],
+      "atlas_overlap": 0.542,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.044742
+        },
+        "gaze": {
+          "r": 0.082926
+        },
+        "shifted": {
+          "r": 0.040645
+        }
+      },
+      "delta": {
+        "value": 0.038184,
+        "aligned_vs_shifted": 0.042281,
+        "ci_low": 0.020452,
+        "ci_high": 0.056008,
+        "q": 0.004508,
+        "supported": true
+      }
+    },
+    {
+      "id": "16",
+      "label": "R Precuneous Cortex",
+      "mni": [
+        6.7,
+        -71.2,
+        45.8
+      ],
+      "atlas_overlap": 0.889,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.083777
+        },
+        "gaze": {
+          "r": 0.121237
+        },
+        "shifted": {
+          "r": 0.079515
+        }
+      },
+      "delta": {
+        "value": 0.03746,
+        "aligned_vs_shifted": 0.041722,
+        "ci_low": 0.0155,
+        "ci_high": 0.058993,
+        "q": 0.02021,
+        "supported": true
+      }
+    },
+    {
+      "id": "249",
+      "label": "L Precuneous Cortex",
+      "mni": [
+        -3.8,
+        -71.0,
+        41.5
+      ],
+      "atlas_overlap": 0.973,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.074972
+        },
+        "gaze": {
+          "r": 0.110526
+        },
+        "shifted": {
+          "r": 0.071236
+        }
+      },
+      "delta": {
+        "value": 0.035554,
+        "aligned_vs_shifted": 0.039289,
+        "ci_low": 0.014584,
+        "ci_high": 0.058754,
+        "q": 0.021039,
+        "supported": true
+      }
+    },
+    {
+      "id": "150",
+      "label": "L Crus I",
+      "mni": [
+        -35.9,
+        -80.0,
+        -28.9
+      ],
+      "atlas_overlap": 0.879,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.059314
+        },
+        "gaze": {
+          "r": 0.094141
+        },
+        "shifted": {
+          "r": 0.059807
+        }
+      },
+      "delta": {
+        "value": 0.034827,
+        "aligned_vs_shifted": 0.034334,
+        "ci_low": 0.018041,
+        "ci_high": 0.054298,
+        "q": 0.011117,
+        "supported": true
+      }
+    },
+    {
+      "id": "102",
+      "label": "R Lateral Occipital Cortex, inferior division",
+      "mni": [
+        42.4,
+        -75.2,
+        -12.2
+      ],
+      "atlas_overlap": 0.782,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.145845
+        },
+        "gaze": {
+          "r": 0.180346
+        },
+        "shifted": {
+          "r": 0.147336
+        }
+      },
+      "delta": {
+        "value": 0.034501,
+        "aligned_vs_shifted": 0.03301,
+        "ci_low": 0.01787,
+        "ci_high": 0.051882,
+        "q": 0.015912,
+        "supported": true
+      }
+    },
+    {
+      "id": "242",
+      "label": "L Precentral Gyrus",
+      "mni": [
+        -28.6,
+        -10.8,
+        60.3
+      ],
+      "atlas_overlap": 0.707,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.018088
+        },
+        "gaze": {
+          "r": 0.016274
+        },
+        "shifted": {
+          "r": -0.018307
+        }
+      },
+      "delta": {
+        "value": 0.034362,
+        "aligned_vs_shifted": 0.034581,
+        "ci_low": 0.023037,
+        "ci_high": 0.046396,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "83",
+      "label": "R Superior Temporal Gyrus, anterior division",
+      "mni": [
+        59.5,
+        2.6,
+        -2.7
+      ],
+      "atlas_overlap": 0.242,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.009544
+        },
+        "gaze": {
+          "r": 0.043883
+        },
+        "shifted": {
+          "r": 0.013533
+        }
+      },
+      "delta": {
+        "value": 0.03434,
+        "aligned_vs_shifted": 0.03035,
+        "ci_low": 0.013042,
+        "ci_high": 0.060568,
+        "q": 0.060204,
+        "supported": false
+      }
+    },
+    {
+      "id": "125",
+      "label": "R Superior Parietal Lobule",
+      "mni": [
+        37.2,
+        -53.6,
+        49.1
+      ],
+      "atlas_overlap": 0.354,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.011856
+        },
+        "gaze": {
+          "r": 0.045903
+        },
+        "shifted": {
+          "r": 0.0104
+        }
+      },
+      "delta": {
+        "value": 0.034047,
+        "aligned_vs_shifted": 0.035503,
+        "ci_low": 0.016152,
+        "ci_high": 0.05313,
+        "q": 0.012106,
+        "supported": true
+      }
+    },
+    {
+      "id": "17",
+      "label": "R Supramarginal Gyrus, posterior division",
+      "mni": [
+        59.0,
+        -36.0,
+        31.1
+      ],
+      "atlas_overlap": 0.488,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.013349
+        },
+        "gaze": {
+          "r": 0.047251
+        },
+        "shifted": {
+          "r": 0.018601
+        }
+      },
+      "delta": {
+        "value": 0.033901,
+        "aligned_vs_shifted": 0.02865,
+        "ci_low": 0.017474,
+        "ci_high": 0.053009,
+        "q": 0.014259,
+        "supported": true
+      }
+    },
+    {
+      "id": "212",
+      "label": "L Middle Temporal Gyrus, temporooccipital part",
+      "mni": [
+        -59.8,
+        -42.9,
+        3.1
+      ],
+      "atlas_overlap": 0.292,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.025596
+        },
+        "gaze": {
+          "r": 0.059294
+        },
+        "shifted": {
+          "r": 0.031884
+        }
+      },
+      "delta": {
+        "value": 0.033698,
+        "aligned_vs_shifted": 0.02741,
+        "ci_low": 0.019448,
+        "ci_high": 0.050302,
+        "q": 0.003019,
+        "supported": true
+      }
+    },
+    {
+      "id": "234",
+      "label": "L Middle Temporal Gyrus, anterior division",
+      "mni": [
+        -58.6,
+        -9.0,
+        -16.0
+      ],
+      "atlas_overlap": 0.358,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.019874
+        },
+        "gaze": {
+          "r": 0.013094
+        },
+        "shifted": {
+          "r": -0.012451
+        }
+      },
+      "delta": {
+        "value": 0.032968,
+        "aligned_vs_shifted": 0.025545,
+        "ci_low": 0.015011,
+        "ci_high": 0.049808,
+        "q": 0.023633,
+        "supported": true
+      }
+    },
+    {
+      "id": "256",
+      "label": "L Crus II",
+      "mni": [
+        -11.5,
+        -84.3,
+        -31.4
+      ],
+      "atlas_overlap": 0.629,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.059346
+        },
+        "gaze": {
+          "r": 0.091878
+        },
+        "shifted": {
+          "r": 0.061768
+        }
+      },
+      "delta": {
+        "value": 0.032531,
+        "aligned_vs_shifted": 0.03011,
+        "ci_low": 0.016315,
+        "ci_high": 0.047389,
+        "q": 0.014259,
+        "supported": true
+      }
+    },
+    {
+      "id": "250",
+      "label": "L Lateral Occipital Cortex, superior division",
+      "mni": [
+        -27.9,
+        -62.7,
+        38.3
+      ],
+      "atlas_overlap": 0.605,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.014593
+        },
+        "gaze": {
+          "r": 0.046078
+        },
+        "shifted": {
+          "r": 0.013923
+        }
+      },
+      "delta": {
+        "value": 0.031484,
+        "aligned_vs_shifted": 0.032155,
+        "ci_low": 0.020415,
+        "ci_high": 0.042763,
+        "q": 0.001439,
+        "supported": true
+      }
+    },
+    {
+      "id": "57",
+      "label": "R Postcentral Gyrus",
+      "mni": [
+        42.2,
+        -29.0,
+        39.6
+      ],
+      "atlas_overlap": 0.329,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015463
+        },
+        "gaze": {
+          "r": 0.046918
+        },
+        "shifted": {
+          "r": 0.020788
+        }
+      },
+      "delta": {
+        "value": 0.031455,
+        "aligned_vs_shifted": 0.02613,
+        "ci_low": 0.017424,
+        "ci_high": 0.046415,
+        "q": 0.020365,
+        "supported": true
+      }
+    },
+    {
+      "id": "32",
+      "label": "R Postcentral Gyrus",
+      "mni": [
+        18.3,
+        -34.4,
+        71.5
+      ],
+      "atlas_overlap": 0.687,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.023808
+        },
+        "gaze": {
+          "r": 0.054472
+        },
+        "shifted": {
+          "r": 0.03419
+        }
+      },
+      "delta": {
+        "value": 0.030664,
+        "aligned_vs_shifted": 0.020283,
+        "ci_low": 0.011883,
+        "ci_high": 0.050817,
+        "q": 0.121906,
+        "supported": false
+      }
+    },
+    {
+      "id": "88",
+      "label": "R Frontal Pole",
+      "mni": [
+        38.4,
+        36.7,
+        27.4
+      ],
+      "atlas_overlap": 0.573,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.002713
+        },
+        "gaze": {
+          "r": 0.027946
+        },
+        "shifted": {
+          "r": -0.003017
+        }
+      },
+      "delta": {
+        "value": 0.030658,
+        "aligned_vs_shifted": 0.030963,
+        "ci_low": 0.014994,
+        "ci_high": 0.047741,
+        "q": 0.008096,
+        "supported": true
+      }
+    },
+    {
+      "id": "122",
+      "label": "R Middle Temporal Gyrus, temporooccipital part",
+      "mni": [
+        55.0,
+        -45.0,
+        8.3
+      ],
+      "atlas_overlap": 0.6,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.040006
+        },
+        "gaze": {
+          "r": 0.069619
+        },
+        "shifted": {
+          "r": 0.042013
+        }
+      },
+      "delta": {
+        "value": 0.029612,
+        "aligned_vs_shifted": 0.027605,
+        "ci_low": 0.010553,
+        "ci_high": 0.049079,
+        "q": 0.020896,
+        "supported": true
+      }
+    },
+    {
+      "id": "147",
+      "label": "L Middle Temporal Gyrus, temporooccipital part",
+      "mni": [
+        -56.0,
+        -58.5,
+        -8.2
+      ],
+      "atlas_overlap": 0.403,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.009767
+        },
+        "gaze": {
+          "r": 0.038933
+        },
+        "shifted": {
+          "r": 0.008601
+        }
+      },
+      "delta": {
+        "value": 0.029166,
+        "aligned_vs_shifted": 0.030332,
+        "ci_low": 0.014562,
+        "ci_high": 0.044037,
+        "q": 0.012106,
+        "supported": true
+      }
+    },
+    {
+      "id": "51",
+      "label": "R Middle Temporal Gyrus, posterior division",
+      "mni": [
+        59.2,
+        -15.4,
+        -9.4
+      ],
+      "atlas_overlap": 0.522,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.017418
+        },
+        "gaze": {
+          "r": 0.011688
+        },
+        "shifted": {
+          "r": -0.010678
+        }
+      },
+      "delta": {
+        "value": 0.029106,
+        "aligned_vs_shifted": 0.022366,
+        "ci_low": 0.012675,
+        "ci_high": 0.04652,
+        "q": 0.04283,
+        "supported": true
+      }
+    },
+    {
+      "id": "44",
+      "label": "R Superior Temporal Gyrus, posterior division",
+      "mni": [
+        64.5,
+        -29.3,
+        9.2
+      ],
+      "atlas_overlap": 0.565,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.022656
+        },
+        "gaze": {
+          "r": 0.006433
+        },
+        "shifted": {
+          "r": -0.020029
+        }
+      },
+      "delta": {
+        "value": 0.029089,
+        "aligned_vs_shifted": 0.026462,
+        "ci_low": 0.013299,
+        "ci_high": 0.047586,
+        "q": 0.023522,
+        "supported": true
+      }
+    },
+    {
+      "id": "198",
+      "label": "L Inferior Temporal Gyrus, anterior division",
+      "mni": [
+        -50.5,
+        -7.7,
+        -33.3
+      ],
+      "atlas_overlap": 0.328,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.016654
+        },
+        "gaze": {
+          "r": 0.010202
+        },
+        "shifted": {
+          "r": -0.013438
+        }
+      },
+      "delta": {
+        "value": 0.026855,
+        "aligned_vs_shifted": 0.023639,
+        "ci_low": 0.007281,
+        "ci_high": 0.045172,
+        "q": 0.057846,
+        "supported": false
+      }
+    },
+    {
+      "id": "229",
+      "label": "L Middle Temporal Gyrus, temporooccipital part",
+      "mni": [
+        -51.8,
+        -57.6,
+        10.8
+      ],
+      "atlas_overlap": 0.38,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.036408
+        },
+        "gaze": {
+          "r": 0.062901
+        },
+        "shifted": {
+          "r": 0.038261
+        }
+      },
+      "delta": {
+        "value": 0.026494,
+        "aligned_vs_shifted": 0.02464,
+        "ci_low": 0.012189,
+        "ci_high": 0.041918,
+        "q": 0.027258,
+        "supported": true
+      }
+    },
+    {
+      "id": "255",
+      "label": "L Postcentral Gyrus",
+      "mni": [
+        -11.7,
+        -42.9,
+        71.6
+      ],
+      "atlas_overlap": 0.71,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.023694
+        },
+        "gaze": {
+          "r": 0.049819
+        },
+        "shifted": {
+          "r": 0.027598
+        }
+      },
+      "delta": {
+        "value": 0.026125,
+        "aligned_vs_shifted": 0.02222,
+        "ci_low": 0.008735,
+        "ci_high": 0.045335,
+        "q": 0.075278,
+        "supported": false
+      }
+    },
+    {
+      "id": "140",
+      "label": "L Frontal Pole",
+      "mni": [
+        -39.1,
+        43.1,
+        27.5
+      ],
+      "atlas_overlap": 0.761,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.018901
+        },
+        "gaze": {
+          "r": 0.044665
+        },
+        "shifted": {
+          "r": 0.016771
+        }
+      },
+      "delta": {
+        "value": 0.025764,
+        "aligned_vs_shifted": 0.027894,
+        "ci_low": 0.011901,
+        "ci_high": 0.041426,
+        "q": 0.011271,
+        "supported": true
+      }
+    },
+    {
+      "id": "103",
+      "label": "R Inferior Frontal Gyrus, pars triangularis",
+      "mni": [
+        54.2,
+        28.2,
+        -0.9
+      ],
+      "atlas_overlap": 0.41,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.019237
+        },
+        "gaze": {
+          "r": 0.04484
+        },
+        "shifted": {
+          "r": 0.014076
+        }
+      },
+      "delta": {
+        "value": 0.025603,
+        "aligned_vs_shifted": 0.030765,
+        "ci_low": 0.007676,
+        "ci_high": 0.042634,
+        "q": 0.025983,
+        "supported": true
+      }
+    },
+    {
+      "id": "217",
+      "label": "L Parahippocampal Gyrus, posterior division",
+      "mni": [
+        -23.0,
+        -31.4,
+        -23.0
+      ],
+      "atlas_overlap": 0.307,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.00712
+        },
+        "gaze": {
+          "r": 0.031396
+        },
+        "shifted": {
+          "r": 0.011191
+        }
+      },
+      "delta": {
+        "value": 0.024275,
+        "aligned_vs_shifted": 0.020204,
+        "ci_low": 0.010455,
+        "ci_high": 0.038561,
+        "q": 0.0385,
+        "supported": true
+      }
+    },
+    {
+      "id": "45",
+      "label": "R Postcentral Gyrus",
+      "mni": [
+        7.4,
+        -44.3,
+        70.2
+      ],
+      "atlas_overlap": 0.423,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.044915
+        },
+        "gaze": {
+          "r": 0.069188
+        },
+        "shifted": {
+          "r": 0.053347
+        }
+      },
+      "delta": {
+        "value": 0.024273,
+        "aligned_vs_shifted": 0.015842,
+        "ci_low": 0.00338,
+        "ci_high": 0.045884,
+        "q": 0.20158,
+        "supported": false
+      }
+    },
+    {
+      "id": "252",
+      "label": "L VI",
+      "mni": [
+        -34.3,
+        -44.6,
+        -31.9
+      ],
+      "atlas_overlap": 0.638,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.059567
+        },
+        "gaze": {
+          "r": 0.083766
+        },
+        "shifted": {
+          "r": 0.059607
+        }
+      },
+      "delta": {
+        "value": 0.024199,
+        "aligned_vs_shifted": 0.024159,
+        "ci_low": 0.00335,
+        "ci_high": 0.046707,
+        "q": 0.082391,
+        "supported": false
+      }
+    },
+    {
+      "id": "7",
+      "label": "R Precentral Gyrus",
+      "mni": [
+        25.5,
+        -13.5,
+        65.7
+      ],
+      "atlas_overlap": 0.677,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.010495
+        },
+        "gaze": {
+          "r": 0.013643
+        },
+        "shifted": {
+          "r": -0.004373
+        }
+      },
+      "delta": {
+        "value": 0.024138,
+        "aligned_vs_shifted": 0.018016,
+        "ci_low": 0.013952,
+        "ci_high": 0.035017,
+        "q": 0.033813,
+        "supported": true
+      }
+    },
+    {
+      "id": "192",
+      "label": "L Lateral Occipital Cortex, superior division",
+      "mni": [
+        -47.5,
+        -62.3,
+        29.7
+      ],
+      "atlas_overlap": 0.599,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.003715
+        },
+        "gaze": {
+          "r": 0.027713
+        },
+        "shifted": {
+          "r": 0.002721
+        }
+      },
+      "delta": {
+        "value": 0.023998,
+        "aligned_vs_shifted": 0.024992,
+        "ci_low": 0.006115,
+        "ci_high": 0.043603,
+        "q": 0.053927,
+        "supported": false
+      }
+    },
+    {
+      "id": "66",
+      "label": "R Crus I",
+      "mni": [
+        47.2,
+        -50.0,
+        -43.2
+      ],
+      "atlas_overlap": 0.457,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015856
+        },
+        "gaze": {
+          "r": 0.039449
+        },
+        "shifted": {
+          "r": 0.013948
+        }
+      },
+      "delta": {
+        "value": 0.023594,
+        "aligned_vs_shifted": 0.025501,
+        "ci_low": 0.01098,
+        "ci_high": 0.039454,
+        "q": 0.006464,
+        "supported": true
+      }
+    },
+    {
+      "id": "172",
+      "label": "L Superior Frontal Gyrus",
+      "mni": [
+        -6.3,
+        7.7,
+        63.1
+      ],
+      "atlas_overlap": 0.467,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.027881
+        },
+        "gaze": {
+          "r": 0.051414
+        },
+        "shifted": {
+          "r": 0.028514
+        }
+      },
+      "delta": {
+        "value": 0.023533,
+        "aligned_vs_shifted": 0.0229,
+        "ci_low": 0.006697,
+        "ci_high": 0.040761,
+        "q": 0.04283,
+        "supported": true
+      }
+    },
+    {
+      "id": "56",
+      "label": "R Central Opercular Cortex",
+      "mni": [
+        58.1,
+        -12.4,
+        7.6
+      ],
+      "atlas_overlap": 0.388,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.005951
+        },
+        "gaze": {
+          "r": 0.017535
+        },
+        "shifted": {
+          "r": -0.006039
+        }
+      },
+      "delta": {
+        "value": 0.023486,
+        "aligned_vs_shifted": 0.023574,
+        "ci_low": 0.011113,
+        "ci_high": 0.037881,
+        "q": 0.011568,
+        "supported": true
+      }
+    },
+    {
+      "id": "162",
+      "label": "L Crus I",
+      "mni": [
+        -48.0,
+        -61.2,
+        -32.5
+      ],
+      "atlas_overlap": 0.84,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.059319
+        },
+        "gaze": {
+          "r": 0.082695
+        },
+        "shifted": {
+          "r": 0.064212
+        }
+      },
+      "delta": {
+        "value": 0.023376,
+        "aligned_vs_shifted": 0.018483,
+        "ci_low": 0.006806,
+        "ci_high": 0.041494,
+        "q": 0.086544,
+        "supported": false
+      }
+    },
+    {
+      "id": "86",
+      "label": "R Crus I",
+      "mni": [
+        45.6,
+        -70.6,
+        -32.7
+      ],
+      "atlas_overlap": 0.871,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.054928
+        },
+        "gaze": {
+          "r": 0.077418
+        },
+        "shifted": {
+          "r": 0.052257
+        }
+      },
+      "delta": {
+        "value": 0.02249,
+        "aligned_vs_shifted": 0.025161,
+        "ci_low": 0.005604,
+        "ci_high": 0.040571,
+        "q": 0.043926,
+        "supported": true
+      }
+    },
+    {
+      "id": "111",
+      "label": "R Inferior Frontal Gyrus, pars opercularis",
+      "mni": [
+        54.6,
+        15.3,
+        9.1
+      ],
+      "atlas_overlap": 0.598,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.012913
+        },
+        "gaze": {
+          "r": 0.035276
+        },
+        "shifted": {
+          "r": 0.01043
+        }
+      },
+      "delta": {
+        "value": 0.022363,
+        "aligned_vs_shifted": 0.024845,
+        "ci_low": 0.008903,
+        "ci_high": 0.038736,
+        "q": 0.015912,
+        "supported": true
+      }
+    },
+    {
+      "id": "34",
+      "label": "R Precentral Gyrus",
+      "mni": [
+        53.9,
+        -3.5,
+        35.5
+      ],
+      "atlas_overlap": 0.68,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.012521
+        },
+        "gaze": {
+          "r": 0.034872
+        },
+        "shifted": {
+          "r": 0.015971
+        }
+      },
+      "delta": {
+        "value": 0.022351,
+        "aligned_vs_shifted": 0.018901,
+        "ci_low": 0.010503,
+        "ci_high": 0.036585,
+        "q": 0.067118,
+        "supported": false
+      }
+    },
+    {
+      "id": "116",
+      "label": "R Precentral Gyrus",
+      "mni": [
+        40.4,
+        4.0,
+        32.8
+      ],
+      "atlas_overlap": 0.461,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.047659
+        },
+        "gaze": {
+          "r": 0.070006
+        },
+        "shifted": {
+          "r": 0.051878
+        }
+      },
+      "delta": {
+        "value": 0.022347,
+        "aligned_vs_shifted": 0.018128,
+        "ci_low": 0.009905,
+        "ci_high": 0.036106,
+        "q": 0.0634,
+        "supported": false
+      }
+    },
+    {
+      "id": "139",
+      "label": "R Precentral Gyrus",
+      "mni": [
+        43.6,
+        -8.0,
+        51.6
+      ],
+      "atlas_overlap": 0.857,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.022627
+        },
+        "gaze": {
+          "r": 0.044809
+        },
+        "shifted": {
+          "r": 0.029446
+        }
+      },
+      "delta": {
+        "value": 0.022181,
+        "aligned_vs_shifted": 0.015362,
+        "ci_low": 0.007928,
+        "ci_high": 0.037929,
+        "q": 0.046109,
+        "supported": true
+      }
+    },
+    {
+      "id": "218",
+      "label": "L Central Opercular Cortex",
+      "mni": [
+        -58.2,
+        -9.8,
+        6.1
+      ],
+      "atlas_overlap": 0.301,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.004451
+        },
+        "gaze": {
+          "r": 0.026427
+        },
+        "shifted": {
+          "r": 0.009025
+        }
+      },
+      "delta": {
+        "value": 0.021976,
+        "aligned_vs_shifted": 0.017401,
+        "ci_low": 0.009258,
+        "ci_high": 0.035947,
+        "q": 0.06081,
+        "supported": false
+      }
+    },
+    {
+      "id": "72",
+      "label": "R Middle Frontal Gyrus",
+      "mni": [
+        36.6,
+        27.1,
+        43.3
+      ],
+      "atlas_overlap": 0.898,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.024341
+        },
+        "gaze": {
+          "r": 0.046189
+        },
+        "shifted": {
+          "r": 0.025977
+        }
+      },
+      "delta": {
+        "value": 0.021848,
+        "aligned_vs_shifted": 0.020212,
+        "ci_low": 0.00829,
+        "ci_high": 0.035207,
+        "q": 0.022666,
+        "supported": true
+      }
+    },
+    {
+      "id": "191",
+      "label": "L Hippocampus",
+      "mni": [
+        -29.1,
+        -38.1,
+        -6.2
+      ],
+      "atlas_overlap": 0.226,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.028505
+        },
+        "gaze": {
+          "r": 0.050296
+        },
+        "shifted": {
+          "r": 0.023506
+        }
+      },
+      "delta": {
+        "value": 0.021791,
+        "aligned_vs_shifted": 0.02679,
+        "ci_low": 0.014524,
+        "ci_high": 0.02961,
+        "q": 0.001439,
+        "supported": true
+      }
+    },
+    {
+      "id": "9",
+      "label": "R Superior Frontal Gyrus",
+      "mni": [
+        25.4,
+        14.5,
+        49.2
+      ],
+      "atlas_overlap": 0.325,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.009817
+        },
+        "gaze": {
+          "r": 0.031296
+        },
+        "shifted": {
+          "r": 0.012138
+        }
+      },
+      "delta": {
+        "value": 0.021479,
+        "aligned_vs_shifted": 0.019158,
+        "ci_low": 0.005237,
+        "ci_high": 0.038707,
+        "q": 0.039781,
+        "supported": true
+      }
+    },
+    {
+      "id": "90",
+      "label": "R Inferior Temporal Gyrus, temporooccipital part",
+      "mni": [
+        56.4,
+        -46.6,
+        -22.5
+      ],
+      "atlas_overlap": 0.619,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.03901
+        },
+        "gaze": {
+          "r": 0.060305
+        },
+        "shifted": {
+          "r": 0.0419
+        }
+      },
+      "delta": {
+        "value": 0.021295,
+        "aligned_vs_shifted": 0.018405,
+        "ci_low": 0.008808,
+        "ci_high": 0.033722,
+        "q": 0.053514,
+        "supported": false
+      }
+    },
+    {
+      "id": "145",
+      "label": "L Inferior Frontal Gyrus, pars opercularis",
+      "mni": [
+        -53.6,
+        17.2,
+        13.4
+      ],
+      "atlas_overlap": 0.58,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.019513
+        },
+        "gaze": {
+          "r": 0.040659
+        },
+        "shifted": {
+          "r": 0.024861
+        }
+      },
+      "delta": {
+        "value": 0.021146,
+        "aligned_vs_shifted": 0.015799,
+        "ci_low": 0.008088,
+        "ci_high": 0.034361,
+        "q": 0.051468,
+        "supported": false
+      }
+    },
+    {
+      "id": "211",
+      "label": "L VIIIa",
+      "mni": [
+        -28.4,
+        -45.9,
+        -51.0
+      ],
+      "atlas_overlap": 0.461,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.007795
+        },
+        "gaze": {
+          "r": 0.028915
+        },
+        "shifted": {
+          "r": 0.009173
+        }
+      },
+      "delta": {
+        "value": 0.02112,
+        "aligned_vs_shifted": 0.019742,
+        "ci_low": 0.011656,
+        "ci_high": 0.030048,
+        "q": 0.006763,
+        "supported": true
+      }
+    },
+    {
+      "id": "187",
+      "label": "L Superior Frontal Gyrus",
+      "mni": [
+        -3.9,
+        26.7,
+        52.6
+      ],
+      "atlas_overlap": 0.777,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.013975
+        },
+        "gaze": {
+          "r": 0.035073
+        },
+        "shifted": {
+          "r": 0.014869
+        }
+      },
+      "delta": {
+        "value": 0.021097,
+        "aligned_vs_shifted": 0.020204,
+        "ci_low": -0.002332,
+        "ci_high": 0.044921,
+        "q": 0.124867,
+        "supported": false
+      }
+    },
+    {
+      "id": "94",
+      "label": "R Angular Gyrus",
+      "mni": [
+        50.7,
+        -48.5,
+        43.0
+      ],
+      "atlas_overlap": 0.559,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.009001
+        },
+        "gaze": {
+          "r": 0.030081
+        },
+        "shifted": {
+          "r": 0.006006
+        }
+      },
+      "delta": {
+        "value": 0.02108,
+        "aligned_vs_shifted": 0.024075,
+        "ci_low": 0.014199,
+        "ci_high": 0.02778,
+        "q": 0.001439,
+        "supported": true
+      }
+    },
+    {
+      "id": "143",
+      "label": "L Middle Frontal Gyrus",
+      "mni": [
+        -45.5,
+        26.9,
+        25.3
+      ],
+      "atlas_overlap": 0.587,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.014998
+        },
+        "gaze": {
+          "r": 0.035812
+        },
+        "shifted": {
+          "r": 0.016152
+        }
+      },
+      "delta": {
+        "value": 0.020815,
+        "aligned_vs_shifted": 0.01966,
+        "ci_low": 0.006295,
+        "ci_high": 0.036299,
+        "q": 0.04283,
+        "supported": true
+      }
+    },
+    {
+      "id": "91",
+      "label": "R Frontal Operculum Cortex",
+      "mni": [
+        37.2,
+        22.5,
+        4.9
+      ],
+      "atlas_overlap": 0.378,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.010223
+        },
+        "gaze": {
+          "r": 0.031016
+        },
+        "shifted": {
+          "r": 0.016812
+        }
+      },
+      "delta": {
+        "value": 0.020792,
+        "aligned_vs_shifted": 0.014204,
+        "ci_low": 0.00718,
+        "ci_high": 0.037815,
+        "q": 0.129008,
+        "supported": false
+      }
+    },
+    {
+      "id": "241",
+      "label": "L Angular Gyrus",
+      "mni": [
+        -55.4,
+        -51.1,
+        24.7
+      ],
+      "atlas_overlap": 0.463,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.020294
+        },
+        "gaze": {
+          "r": 0.040934
+        },
+        "shifted": {
+          "r": 0.019709
+        }
+      },
+      "delta": {
+        "value": 0.02064,
+        "aligned_vs_shifted": 0.021225,
+        "ci_low": 0.001354,
+        "ci_high": 0.040652,
+        "q": 0.067111,
+        "supported": false
+      }
+    },
+    {
+      "id": "197",
+      "label": "L Middle Frontal Gyrus",
+      "mni": [
+        -41.9,
+        1.9,
+        51.7
+      ],
+      "atlas_overlap": 0.546,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.025102
+        },
+        "gaze": {
+          "r": 0.04567
+        },
+        "shifted": {
+          "r": 0.026841
+        }
+      },
+      "delta": {
+        "value": 0.020568,
+        "aligned_vs_shifted": 0.018829,
+        "ci_low": 0.00802,
+        "ci_high": 0.034454,
+        "q": 0.011705,
+        "supported": true
+      }
+    },
+    {
+      "id": "221",
+      "label": "L Supramarginal Gyrus, posterior division",
+      "mni": [
+        -51.0,
+        -47.0,
+        42.8
+      ],
+      "atlas_overlap": 0.547,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.001781
+        },
+        "gaze": {
+          "r": 0.022313
+        },
+        "shifted": {
+          "r": -0.000968
+        }
+      },
+      "delta": {
+        "value": 0.020531,
+        "aligned_vs_shifted": 0.02328,
+        "ci_low": 0.011944,
+        "ci_high": 0.030808,
+        "q": 0.003498,
+        "supported": true
+      }
+    },
+    {
+      "id": "224",
+      "label": "L Precuneous Cortex",
+      "mni": [
+        -9.0,
+        -42.6,
+        51.3
+      ],
+      "atlas_overlap": 0.541,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.050915
+        },
+        "gaze": {
+          "r": 0.071318
+        },
+        "shifted": {
+          "r": 0.053876
+        }
+      },
+      "delta": {
+        "value": 0.020402,
+        "aligned_vs_shifted": 0.017441,
+        "ci_low": 0.010096,
+        "ci_high": 0.032501,
+        "q": 0.027121,
+        "supported": true
+      }
+    },
+    {
+      "id": "50",
+      "label": "R Postcentral Gyrus",
+      "mni": [
+        62.3,
+        -8.8,
+        22.3
+      ],
+      "atlas_overlap": 0.619,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.012314
+        },
+        "gaze": {
+          "r": 0.032501
+        },
+        "shifted": {
+          "r": 0.010441
+        }
+      },
+      "delta": {
+        "value": 0.020187,
+        "aligned_vs_shifted": 0.02206,
+        "ci_low": 0.005085,
+        "ci_high": 0.035253,
+        "q": 0.02719,
+        "supported": true
+      }
+    },
+    {
+      "id": "63",
+      "label": "R Middle Frontal Gyrus",
+      "mni": [
+        42.5,
+        9.4,
+        48.6
+      ],
+      "atlas_overlap": 0.873,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.028825
+        },
+        "gaze": {
+          "r": 0.048838
+        },
+        "shifted": {
+          "r": 0.029004
+        }
+      },
+      "delta": {
+        "value": 0.020013,
+        "aligned_vs_shifted": 0.019834,
+        "ci_low": 0.005105,
+        "ci_high": 0.034747,
+        "q": 0.043926,
+        "supported": true
+      }
+    },
+    {
+      "id": "82",
+      "label": "R Insular Cortex",
+      "mni": [
+        41.2,
+        7.1,
+        -0.1
+      ],
+      "atlas_overlap": 0.544,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.006355
+        },
+        "gaze": {
+          "r": 0.026296
+        },
+        "shifted": {
+          "r": 0.003629
+        }
+      },
+      "delta": {
+        "value": 0.019941,
+        "aligned_vs_shifted": 0.022667,
+        "ci_low": 0.004731,
+        "ci_high": 0.036731,
+        "q": 0.063333,
+        "supported": false
+      }
+    },
+    {
+      "id": "101",
+      "label": "R Frontal Pole",
+      "mni": [
+        23.4,
+        31.5,
+        35.4
+      ],
+      "atlas_overlap": 0.256,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.007696
+        },
+        "gaze": {
+          "r": 0.027592
+        },
+        "shifted": {
+          "r": 0.010909
+        }
+      },
+      "delta": {
+        "value": 0.019896,
+        "aligned_vs_shifted": 0.016683,
+        "ci_low": 0.002621,
+        "ci_high": 0.038137,
+        "q": 0.114515,
+        "supported": false
+      }
+    },
+    {
+      "id": "61",
+      "label": "R VI",
+      "mni": [
+        33.2,
+        -54.5,
+        -30.9
+      ],
+      "atlas_overlap": 0.523,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.042723
+        },
+        "gaze": {
+          "r": 0.062565
+        },
+        "shifted": {
+          "r": 0.044586
+        }
+      },
+      "delta": {
+        "value": 0.019842,
+        "aligned_vs_shifted": 0.017979,
+        "ci_low": 0.003143,
+        "ci_high": 0.038905,
+        "q": 0.127837,
+        "supported": false
+      }
+    },
+    {
+      "id": "245",
+      "label": "L Parietal Operculum Cortex",
+      "mni": [
+        -56.9,
+        -38.8,
+        22.5
+      ],
+      "atlas_overlap": 0.322,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.033884
+        },
+        "gaze": {
+          "r": 0.053693
+        },
+        "shifted": {
+          "r": 0.038392
+        }
+      },
+      "delta": {
+        "value": 0.019809,
+        "aligned_vs_shifted": 0.015301,
+        "ci_low": 0.009037,
+        "ci_high": 0.032201,
+        "q": 0.059589,
+        "supported": false
+      }
+    },
+    {
+      "id": "148",
+      "label": "L Postcentral Gyrus",
+      "mni": [
+        -39.9,
+        -26.1,
+        58.2
+      ],
+      "atlas_overlap": 0.732,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.019668
+        },
+        "gaze": {
+          "r": 0.039183
+        },
+        "shifted": {
+          "r": 0.01969
+        }
+      },
+      "delta": {
+        "value": 0.019516,
+        "aligned_vs_shifted": 0.019493,
+        "ci_low": 0.002751,
+        "ci_high": 0.037104,
+        "q": 0.065286,
+        "supported": false
+      }
+    },
+    {
+      "id": "109",
+      "label": "R Temporal Fusiform Cortex, posterior division",
+      "mni": [
+        41.8,
+        -31.5,
+        -23.6
+      ],
+      "atlas_overlap": 0.473,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.061632
+        },
+        "gaze": {
+          "r": 0.080827
+        },
+        "shifted": {
+          "r": 0.057799
+        }
+      },
+      "delta": {
+        "value": 0.019195,
+        "aligned_vs_shifted": 0.023029,
+        "ci_low": 0.003235,
+        "ci_high": 0.034088,
+        "q": 0.049654,
+        "supported": true
+      }
+    },
+    {
+      "id": "228",
+      "label": "L Superior Frontal Gyrus",
+      "mni": [
+        -16.1,
+        31.2,
+        52.7
+      ],
+      "atlas_overlap": 0.768,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.006793
+        },
+        "gaze": {
+          "r": 0.025512
+        },
+        "shifted": {
+          "r": 0.010368
+        }
+      },
+      "delta": {
+        "value": 0.018719,
+        "aligned_vs_shifted": 0.015143,
+        "ci_low": 0.007205,
+        "ci_high": 0.031004,
+        "q": 0.063695,
+        "supported": false
+      }
+    },
+    {
+      "id": "42",
+      "label": "R Hippocampus",
+      "mni": [
+        30.8,
+        -35.5,
+        -5.2
+      ],
+      "atlas_overlap": 0.296,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.051453
+        },
+        "gaze": {
+          "r": 0.070004
+        },
+        "shifted": {
+          "r": 0.050861
+        }
+      },
+      "delta": {
+        "value": 0.018552,
+        "aligned_vs_shifted": 0.019144,
+        "ci_low": 0.006481,
+        "ci_high": 0.034857,
+        "q": 0.011705,
+        "supported": true
+      }
+    },
+    {
+      "id": "164",
+      "label": "L Middle Frontal Gyrus",
+      "mni": [
+        -27.7,
+        35.6,
+        33.9
+      ],
+      "atlas_overlap": 0.406,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.022477
+        },
+        "gaze": {
+          "r": 0.04093
+        },
+        "shifted": {
+          "r": 0.030346
+        }
+      },
+      "delta": {
+        "value": 0.018454,
+        "aligned_vs_shifted": 0.010584,
+        "ci_low": 0.0008,
+        "ci_high": 0.039051,
+        "q": 0.248958,
+        "supported": false
+      }
+    },
+    {
+      "id": "20",
+      "label": "R Frontal Pole",
+      "mni": [
+        47.0,
+        37.7,
+        11.7
+      ],
+      "atlas_overlap": 0.637,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.007215
+        },
+        "gaze": {
+          "r": 0.025534
+        },
+        "shifted": {
+          "r": 0.004993
+        }
+      },
+      "delta": {
+        "value": 0.018318,
+        "aligned_vs_shifted": 0.020541,
+        "ci_low": 0.003648,
+        "ci_high": 0.035584,
+        "q": 0.044772,
+        "supported": true
+      }
+    },
+    {
+      "id": "179",
+      "label": "L Frontal Pole",
+      "mni": [
+        -44.8,
+        43.6,
+        -7.8
+      ],
+      "atlas_overlap": 0.883,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.013798
+        },
+        "gaze": {
+          "r": 0.004487
+        },
+        "shifted": {
+          "r": -0.011189
+        }
+      },
+      "delta": {
+        "value": 0.018285,
+        "aligned_vs_shifted": 0.015676,
+        "ci_low": 0.005834,
+        "ci_high": 0.032861,
+        "q": 0.092113,
+        "supported": false
+      }
+    },
+    {
+      "id": "259",
+      "label": "L Frontal Pole",
+      "mni": [
+        -26.7,
+        50.5,
+        19.8
+      ],
+      "atlas_overlap": 0.945,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.019726
+        },
+        "gaze": {
+          "r": 0.037787
+        },
+        "shifted": {
+          "r": 0.018845
+        }
+      },
+      "delta": {
+        "value": 0.018061,
+        "aligned_vs_shifted": 0.018943,
+        "ci_low": 0.002068,
+        "ci_high": 0.035767,
+        "q": 0.0634,
+        "supported": false
+      }
+    },
+    {
+      "id": "59",
+      "label": "R Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)",
+      "mni": [
+        5.5,
+        7.9,
+        59.3
+      ],
+      "atlas_overlap": 0.506,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.03929
+        },
+        "gaze": {
+          "r": 0.057202
+        },
+        "shifted": {
+          "r": 0.043201
+        }
+      },
+      "delta": {
+        "value": 0.017912,
+        "aligned_vs_shifted": 0.014001,
+        "ci_low": -0.00158,
+        "ci_high": 0.040243,
+        "q": 0.214761,
+        "supported": false
+      }
+    },
+    {
+      "id": "95",
+      "label": "R Angular Gyrus",
+      "mni": [
+        48.3,
+        -58.1,
+        14.6
+      ],
+      "atlas_overlap": 0.232,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.066778
+        },
+        "gaze": {
+          "r": 0.08463
+        },
+        "shifted": {
+          "r": 0.066729
+        }
+      },
+      "delta": {
+        "value": 0.017852,
+        "aligned_vs_shifted": 0.017902,
+        "ci_low": 0.000727,
+        "ci_high": 0.035083,
+        "q": 0.074837,
+        "supported": false
+      }
+    },
+    {
+      "id": "1",
+      "label": "R Precentral Gyrus",
+      "mni": [
+        55.9,
+        6.3,
+        20.9
+      ],
+      "atlas_overlap": 0.681,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.0263
+        },
+        "gaze": {
+          "r": 0.044023
+        },
+        "shifted": {
+          "r": 0.026741
+        }
+      },
+      "delta": {
+        "value": 0.017724,
+        "aligned_vs_shifted": 0.017282,
+        "ci_low": 0.003108,
+        "ci_high": 0.032781,
+        "q": 0.063299,
+        "supported": false
+      }
+    },
+    {
+      "id": "173",
+      "label": "L Cingulate Gyrus, anterior division",
+      "mni": [
+        -5.5,
+        11.9,
+        38.6
+      ],
+      "atlas_overlap": 0.48,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015171
+        },
+        "gaze": {
+          "r": 0.03288
+        },
+        "shifted": {
+          "r": 0.018953
+        }
+      },
+      "delta": {
+        "value": 0.017708,
+        "aligned_vs_shifted": 0.013927,
+        "ci_low": 0.00505,
+        "ci_high": 0.032491,
+        "q": 0.078496,
+        "supported": false
+      }
+    },
+    {
+      "id": "107",
+      "label": "R Middle Frontal Gyrus",
+      "mni": [
+        51.9,
+        22.8,
+        27.4
+      ],
+      "atlas_overlap": 0.504,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.056379
+        },
+        "gaze": {
+          "r": 0.074022
+        },
+        "shifted": {
+          "r": 0.053665
+        }
+      },
+      "delta": {
+        "value": 0.017643,
+        "aligned_vs_shifted": 0.020357,
+        "ci_low": 0.002164,
+        "ci_high": 0.033982,
+        "q": 0.07464,
+        "supported": false
+      }
+    },
+    {
+      "id": "276",
+      "label": "L Frontal Pole",
+      "mni": [
+        -41.4,
+        42.5,
+        10.9
+      ],
+      "atlas_overlap": 0.785,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.003585
+        },
+        "gaze": {
+          "r": 0.021104
+        },
+        "shifted": {
+          "r": 0.007049
+        }
+      },
+      "delta": {
+        "value": 0.017519,
+        "aligned_vs_shifted": 0.014055,
+        "ci_low": 0.00495,
+        "ci_high": 0.030168,
+        "q": 0.087351,
+        "supported": false
+      }
+    },
+    {
+      "id": "43",
+      "label": "R Frontal Orbital Cortex",
+      "mni": [
+        35.8,
+        19.5,
+        -11.8
+      ],
+      "atlas_overlap": 0.56,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.011601
+        },
+        "gaze": {
+          "r": 0.028982
+        },
+        "shifted": {
+          "r": 0.014283
+        }
+      },
+      "delta": {
+        "value": 0.01738,
+        "aligned_vs_shifted": 0.014699,
+        "ci_low": -0.000248,
+        "ci_high": 0.039093,
+        "q": 0.214642,
+        "supported": false
+      }
+    },
+    {
+      "id": "254",
+      "label": "L Postcentral Gyrus",
+      "mni": [
+        -50.6,
+        -20.5,
+        35.6
+      ],
+      "atlas_overlap": 0.746,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.004326
+        },
+        "gaze": {
+          "r": 0.021626
+        },
+        "shifted": {
+          "r": 0.00446
+        }
+      },
+      "delta": {
+        "value": 0.0173,
+        "aligned_vs_shifted": 0.017166,
+        "ci_low": 0.011287,
+        "ci_high": 0.024398,
+        "q": 0.000845,
+        "supported": true
+      }
+    },
+    {
+      "id": "186",
+      "label": "L Precuneous Cortex",
+      "mni": [
+        -7.3,
+        -51.9,
+        37.6
+      ],
+      "atlas_overlap": 0.631,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.028211
+        },
+        "gaze": {
+          "r": 0.045509
+        },
+        "shifted": {
+          "r": 0.022285
+        }
+      },
+      "delta": {
+        "value": 0.017298,
+        "aligned_vs_shifted": 0.023225,
+        "ci_low": 0.006826,
+        "ci_high": 0.029601,
+        "q": 0.009393,
+        "supported": true
+      }
+    },
+    {
+      "id": "171",
+      "label": "L Precuneous Cortex",
+      "mni": [
+        -8.4,
+        -58.4,
+        19.7
+      ],
+      "atlas_overlap": 0.778,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.035228
+        },
+        "gaze": {
+          "r": 0.052462
+        },
+        "shifted": {
+          "r": 0.03394
+        }
+      },
+      "delta": {
+        "value": 0.017234,
+        "aligned_vs_shifted": 0.018522,
+        "ci_low": 0.004327,
+        "ci_high": 0.030974,
+        "q": 0.052203,
+        "supported": false
+      }
+    },
+    {
+      "id": "177",
+      "label": "L Middle Frontal Gyrus",
+      "mni": [
+        -41.7,
+        9.2,
+        33.1
+      ],
+      "atlas_overlap": 0.455,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.016263
+        },
+        "gaze": {
+          "r": 0.032657
+        },
+        "shifted": {
+          "r": 0.021606
+        }
+      },
+      "delta": {
+        "value": 0.016394,
+        "aligned_vs_shifted": 0.011051,
+        "ci_low": 0.003444,
+        "ci_high": 0.030321,
+        "q": 0.105841,
+        "supported": false
+      }
+    },
+    {
+      "id": "154",
+      "label": "L Postcentral Gyrus",
+      "mni": [
+        -59.2,
+        -8.8,
+        28.5
+      ],
+      "atlas_overlap": 0.655,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.016134
+        },
+        "gaze": {
+          "r": 0.032437
+        },
+        "shifted": {
+          "r": 0.012158
+        }
+      },
+      "delta": {
+        "value": 0.016303,
+        "aligned_vs_shifted": 0.020279,
+        "ci_low": 0.004296,
+        "ci_high": 0.027782,
+        "q": 0.035504,
+        "supported": true
+      }
+    },
+    {
+      "id": "169",
+      "label": "L Frontal Orbital Cortex",
+      "mni": [
+        -33.0,
+        24.8,
+        2.5
+      ],
+      "atlas_overlap": 0.239,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.010653
+        },
+        "gaze": {
+          "r": 0.005312
+        },
+        "shifted": {
+          "r": -0.004126
+        }
+      },
+      "delta": {
+        "value": 0.015965,
+        "aligned_vs_shifted": 0.009438,
+        "ci_low": 0.003228,
+        "ci_high": 0.02908,
+        "q": 0.19765,
+        "supported": false
+      }
+    },
+    {
+      "id": "278",
+      "label": "L Precentral Gyrus",
+      "mni": [
+        -45.6,
+        -9.8,
+        43.6
+      ],
+      "atlas_overlap": 0.782,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.001563
+        },
+        "gaze": {
+          "r": 0.014329
+        },
+        "shifted": {
+          "r": 0.004511
+        }
+      },
+      "delta": {
+        "value": 0.015892,
+        "aligned_vs_shifted": 0.009817,
+        "ci_low": 0.008416,
+        "ci_high": 0.024378,
+        "q": 0.110181,
+        "supported": false
+      }
+    },
+    {
+      "id": "67",
+      "label": "R Frontal Pole",
+      "mni": [
+        32.8,
+        51.5,
+        11.9
+      ],
+      "atlas_overlap": 0.904,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.004763
+        },
+        "gaze": {
+          "r": 0.011029
+        },
+        "shifted": {
+          "r": -0.005081
+        }
+      },
+      "delta": {
+        "value": 0.015792,
+        "aligned_vs_shifted": 0.016111,
+        "ci_low": 0.003811,
+        "ci_high": 0.028689,
+        "q": 0.07464,
+        "supported": false
+      }
+    },
+    {
+      "id": "89",
+      "label": "R Temporal Pole",
+      "mni": [
+        53.5,
+        5.9,
+        -20.0
+      ],
+      "atlas_overlap": 0.455,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.002764
+        },
+        "gaze": {
+          "r": 0.012885
+        },
+        "shifted": {
+          "r": -0.001805
+        }
+      },
+      "delta": {
+        "value": 0.015648,
+        "aligned_vs_shifted": 0.014689,
+        "ci_low": -0.000349,
+        "ci_high": 0.03248,
+        "q": 0.131616,
+        "supported": false
+      }
+    },
+    {
+      "id": "251",
+      "label": "L Superior Frontal Gyrus",
+      "mni": [
+        -21.8,
+        24.0,
+        43.7
+      ],
+      "atlas_overlap": 0.472,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -3.8e-05
+        },
+        "gaze": {
+          "r": 0.01556
+        },
+        "shifted": {
+          "r": 0.00473
+        }
+      },
+      "delta": {
+        "value": 0.015598,
+        "aligned_vs_shifted": 0.010829,
+        "ci_low": 0.00287,
+        "ci_high": 0.030672,
+        "q": 0.153274,
+        "supported": false
+      }
+    },
+    {
+      "id": "248",
+      "label": "L Frontal Pole",
+      "mni": [
+        -9.8,
+        47.3,
+        41.1
+      ],
+      "atlas_overlap": 0.601,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.036896
+        },
+        "gaze": {
+          "r": 0.05235
+        },
+        "shifted": {
+          "r": 0.035857
+        }
+      },
+      "delta": {
+        "value": 0.015454,
+        "aligned_vs_shifted": 0.016493,
+        "ci_low": 0.0011,
+        "ci_high": 0.029771,
+        "q": 0.078496,
+        "supported": false
+      }
+    },
+    {
+      "id": "189",
+      "label": "L Frontal Orbital Cortex",
+      "mni": [
+        -44.7,
+        23.9,
+        -12.6
+      ],
+      "atlas_overlap": 0.612,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.011706
+        },
+        "gaze": {
+          "r": 0.003747
+        },
+        "shifted": {
+          "r": -0.006791
+        }
+      },
+      "delta": {
+        "value": 0.015453,
+        "aligned_vs_shifted": 0.010538,
+        "ci_low": -0.005218,
+        "ci_high": 0.037874,
+        "q": 0.292436,
+        "supported": false
+      }
+    },
+    {
+      "id": "268",
+      "label": "L Planum Temporale",
+      "mni": [
+        -59.7,
+        -24.1,
+        15.4
+      ],
+      "atlas_overlap": 0.279,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.008309
+        },
+        "gaze": {
+          "r": 0.023754
+        },
+        "shifted": {
+          "r": 0.017247
+        }
+      },
+      "delta": {
+        "value": 0.015444,
+        "aligned_vs_shifted": 0.006507,
+        "ci_low": 0.006681,
+        "ci_high": 0.025023,
+        "q": 0.173102,
+        "supported": false
+      }
+    },
+    {
+      "id": "27",
+      "label": "R Cingulate Gyrus, anterior division",
+      "mni": [
+        6.0,
+        11.4,
+        32.1
+      ],
+      "atlas_overlap": 0.639,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.014742
+        },
+        "gaze": {
+          "r": 0.029957
+        },
+        "shifted": {
+          "r": 0.015169
+        }
+      },
+      "delta": {
+        "value": 0.015215,
+        "aligned_vs_shifted": 0.014788,
+        "ci_low": 0.003543,
+        "ci_high": 0.027641,
+        "q": 0.054272,
+        "supported": false
+      }
+    },
+    {
+      "id": "183",
+      "label": "L Parietal Operculum Cortex",
+      "mni": [
+        -41.3,
+        -28.0,
+        13.9
+      ],
+      "atlas_overlap": 0.326,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -3e-06
+        },
+        "gaze": {
+          "r": 0.014915
+        },
+        "shifted": {
+          "r": 0.008274
+        }
+      },
+      "delta": {
+        "value": 0.014918,
+        "aligned_vs_shifted": 0.006641,
+        "ci_low": 0.006855,
+        "ci_high": 0.020845,
+        "q": 0.160464,
+        "supported": false
+      }
+    },
+    {
+      "id": "31",
+      "label": "R VIIIa",
+      "mni": [
+        31.5,
+        -45.8,
+        -51.6
+      ],
+      "atlas_overlap": 0.416,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015293
+        },
+        "gaze": {
+          "r": 0.030125
+        },
+        "shifted": {
+          "r": 0.01179
+        }
+      },
+      "delta": {
+        "value": 0.014832,
+        "aligned_vs_shifted": 0.018336,
+        "ci_low": 0.003744,
+        "ci_high": 0.025627,
+        "q": 0.051324,
+        "supported": false
+      }
+    },
+    {
+      "id": "68",
+      "label": "R I-IV",
+      "mni": [
+        6.4,
+        -52.3,
+        -11.5
+      ],
+      "atlas_overlap": 0.459,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.013939
+        },
+        "gaze": {
+          "r": 0.028667
+        },
+        "shifted": {
+          "r": 0.006474
+        }
+      },
+      "delta": {
+        "value": 0.014727,
+        "aligned_vs_shifted": 0.022193,
+        "ci_low": 0.003197,
+        "ci_high": 0.027679,
+        "q": 0.054272,
+        "supported": false
+      }
+    },
+    {
+      "id": "28",
+      "label": "R Postcentral Gyrus",
+      "mni": [
+        45.1,
+        -18.4,
+        45.2
+      ],
+      "atlas_overlap": 0.707,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.022386
+        },
+        "gaze": {
+          "r": 0.037066
+        },
+        "shifted": {
+          "r": 0.022896
+        }
+      },
+      "delta": {
+        "value": 0.014681,
+        "aligned_vs_shifted": 0.01417,
+        "ci_low": -0.001465,
+        "ci_high": 0.030889,
+        "q": 0.120475,
+        "supported": false
+      }
+    },
+    {
+      "id": "18",
+      "label": "R Parietal Operculum Cortex",
+      "mni": [
+        49.4,
+        -30.5,
+        17.5
+      ],
+      "atlas_overlap": 0.442,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015735
+        },
+        "gaze": {
+          "r": 0.030238
+        },
+        "shifted": {
+          "r": 0.01932
+        }
+      },
+      "delta": {
+        "value": 0.014504,
+        "aligned_vs_shifted": 0.010918,
+        "ci_low": 0.003975,
+        "ci_high": 0.027004,
+        "q": 0.145091,
+        "supported": false
+      }
+    },
+    {
+      "id": "130",
+      "label": "R Crus II",
+      "mni": [
+        9.8,
+        -81.6,
+        -36.6
+      ],
+      "atlas_overlap": 0.696,
+      "n": 12,
+      "metrics": {
+        "video": {
+          "r": 0.041019
+        },
+        "gaze": {
+          "r": 0.055519
+        },
+        "shifted": {
+          "r": 0.040225
+        }
+      },
+      "delta": {
+        "value": 0.0145,
+        "aligned_vs_shifted": 0.015293,
+        "ci_low": -0.003586,
+        "ci_high": 0.035556,
+        "q": 0.170452,
+        "supported": false
+      }
+    },
+    {
+      "id": "226",
+      "label": "L Middle Frontal Gyrus",
+      "mni": [
+        -39.1,
+        22.5,
+        46.1
+      ],
+      "atlas_overlap": 0.894,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.000295
+        },
+        "gaze": {
+          "r": 0.0139
+        },
+        "shifted": {
+          "r": 0.00186
+        }
+      },
+      "delta": {
+        "value": 0.014195,
+        "aligned_vs_shifted": 0.01204,
+        "ci_low": 0.003418,
+        "ci_high": 0.025642,
+        "q": 0.067118,
+        "supported": false
+      }
+    },
+    {
+      "id": "262",
+      "label": "L Postcentral Gyrus",
+      "mni": [
+        -22.2,
+        -27.9,
+        66.1
+      ],
+      "atlas_overlap": 0.45,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.016625
+        },
+        "gaze": {
+          "r": 0.02992
+        },
+        "shifted": {
+          "r": 0.024319
+        }
+      },
+      "delta": {
+        "value": 0.013295,
+        "aligned_vs_shifted": 0.005601,
+        "ci_low": -0.003998,
+        "ci_high": 0.03252,
+        "q": 0.385592,
+        "supported": false
+      }
+    },
+    {
+      "id": "131",
+      "label": "R Frontal Pole",
+      "mni": [
+        14.0,
+        61.5,
+        19.4
+      ],
+      "atlas_overlap": 0.964,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.005881
+        },
+        "gaze": {
+          "r": 0.019149
+        },
+        "shifted": {
+          "r": 0.003723
+        }
+      },
+      "delta": {
+        "value": 0.013267,
+        "aligned_vs_shifted": 0.015426,
+        "ci_low": 0.003253,
+        "ci_high": 0.025763,
+        "q": 0.045912,
+        "supported": true
+      }
+    },
+    {
+      "id": "10",
+      "label": "R Inferior Temporal Gyrus, posterior division",
+      "mni": [
+        57.7,
+        -11.2,
+        -28.5
+      ],
+      "atlas_overlap": 0.353,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.02166
+        },
+        "gaze": {
+          "r": -0.008436
+        },
+        "shifted": {
+          "r": -0.018141
+        }
+      },
+      "delta": {
+        "value": 0.013224,
+        "aligned_vs_shifted": 0.009705,
+        "ci_low": 0.002349,
+        "ci_high": 0.024133,
+        "q": 0.188604,
+        "supported": false
+      }
+    },
+    {
+      "id": "253",
+      "label": "L Precentral Gyrus",
+      "mni": [
+        -5.3,
+        -26.8,
+        65.1
+      ],
+      "atlas_overlap": 0.72,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.013639
+        },
+        "gaze": {
+          "r": 0.026575
+        },
+        "shifted": {
+          "r": 0.025488
+        }
+      },
+      "delta": {
+        "value": 0.012937,
+        "aligned_vs_shifted": 0.001087,
+        "ci_low": 0.001913,
+        "ci_high": 0.024897,
+        "q": 0.49085,
+        "supported": false
+      }
+    },
+    {
+      "id": "237",
+      "label": "L Temporal Pole",
+      "mni": [
+        -54.5,
+        3.8,
+        -1.3
+      ],
+      "atlas_overlap": 0.211,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.026182
+        },
+        "gaze": {
+          "r": 0.039094
+        },
+        "shifted": {
+          "r": 0.03326
+        }
+      },
+      "delta": {
+        "value": 0.012913,
+        "aligned_vs_shifted": 0.005834,
+        "ci_low": -0.005938,
+        "ci_high": 0.032865,
+        "q": 0.371047,
+        "supported": false
+      }
+    },
+    {
+      "id": "142",
+      "label": "L Crus II",
+      "mni": [
+        -25.8,
+        -78.0,
+        -41.0
+      ],
+      "atlas_overlap": 0.754,
+      "n": 12,
+      "metrics": {
+        "video": {
+          "r": 0.00302
+        },
+        "gaze": {
+          "r": 0.015695
+        },
+        "shifted": {
+          "r": -0.00337
+        }
+      },
+      "delta": {
+        "value": 0.012675,
+        "aligned_vs_shifted": 0.019065,
+        "ci_low": -0.002132,
+        "ci_high": 0.028014,
+        "q": 0.129008,
+        "supported": false
+      }
+    },
+    {
+      "id": "180",
+      "label": "L Paracingulate Gyrus",
+      "mni": [
+        -6.5,
+        30.6,
+        31.7
+      ],
+      "atlas_overlap": 0.719,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015551
+        },
+        "gaze": {
+          "r": 0.028207
+        },
+        "shifted": {
+          "r": 0.017995
+        }
+      },
+      "delta": {
+        "value": 0.012657,
+        "aligned_vs_shifted": 0.010213,
+        "ci_low": -0.004863,
+        "ci_high": 0.032206,
+        "q": 0.271888,
+        "supported": false
+      }
+    },
+    {
+      "id": "243",
+      "label": "L Temporal Fusiform Cortex, posterior division",
+      "mni": [
+        -44.7,
+        -36.4,
+        -23.4
+      ],
+      "atlas_overlap": 0.45,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.041869
+        },
+        "gaze": {
+          "r": 0.054424
+        },
+        "shifted": {
+          "r": 0.041048
+        }
+      },
+      "delta": {
+        "value": 0.012555,
+        "aligned_vs_shifted": 0.013376,
+        "ci_low": 0.00196,
+        "ci_high": 0.023323,
+        "q": 0.054272,
+        "supported": false
+      }
+    },
+    {
+      "id": "267",
+      "label": "L Frontal Pole",
+      "mni": [
+        -9.7,
+        59.8,
+        23.5
+      ],
+      "atlas_overlap": 0.846,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.010621
+        },
+        "gaze": {
+          "r": 0.023156
+        },
+        "shifted": {
+          "r": 0.011679
+        }
+      },
+      "delta": {
+        "value": 0.012535,
+        "aligned_vs_shifted": 0.011477,
+        "ci_low": 0.00219,
+        "ci_high": 0.023998,
+        "q": 0.114515,
+        "supported": false
+      }
+    },
+    {
+      "id": "2",
+      "label": "R Superior Frontal Gyrus",
+      "mni": [
+        14.7,
+        29.4,
+        55.0
+      ],
+      "atlas_overlap": 0.772,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.008371
+        },
+        "gaze": {
+          "r": 0.020829
+        },
+        "shifted": {
+          "r": 0.009727
+        }
+      },
+      "delta": {
+        "value": 0.012458,
+        "aligned_vs_shifted": 0.011102,
+        "ci_low": -0.002948,
+        "ci_high": 0.029657,
+        "q": 0.171999,
+        "supported": false
+      }
+    },
+    {
+      "id": "274",
+      "label": "L Frontal Pole",
+      "mni": [
+        -12.0,
+        60.9,
+        -12.4
+      ],
+      "atlas_overlap": 0.958,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.009059
+        },
+        "gaze": {
+          "r": 0.003385
+        },
+        "shifted": {
+          "r": -0.010653
+        }
+      },
+      "delta": {
+        "value": 0.012444,
+        "aligned_vs_shifted": 0.014038,
+        "ci_low": -0.002157,
+        "ci_high": 0.02551,
+        "q": 0.156991,
+        "supported": false
+      }
+    },
+    {
+      "id": "161",
+      "label": "L Cingulate Gyrus, anterior division",
+      "mni": [
+        -3.7,
+        28.7,
+        15.6
+      ],
+      "atlas_overlap": 0.787,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015081
+        },
+        "gaze": {
+          "r": 0.02737
+        },
+        "shifted": {
+          "r": 0.008201
+        }
+      },
+      "delta": {
+        "value": 0.012289,
+        "aligned_vs_shifted": 0.01917,
+        "ci_low": -0.002654,
+        "ci_high": 0.031117,
+        "q": 0.172177,
+        "supported": false
+      }
+    },
+    {
+      "id": "54",
+      "label": "R Cingulate Gyrus, anterior division",
+      "mni": [
+        8.1,
+        32.0,
+        18.1
+      ],
+      "atlas_overlap": 0.598,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.001551
+        },
+        "gaze": {
+          "r": 0.01372
+        },
+        "shifted": {
+          "r": -0.004847
+        }
+      },
+      "delta": {
+        "value": 0.012169,
+        "aligned_vs_shifted": 0.018567,
+        "ci_low": -0.002376,
+        "ci_high": 0.030898,
+        "q": 0.173627,
+        "supported": false
+      }
+    },
+    {
+      "id": "175",
+      "label": "L I-IV",
+      "mni": [
+        -4.6,
+        -51.7,
+        -10.8
+      ],
+      "atlas_overlap": 0.486,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.01706
+        },
+        "gaze": {
+          "r": 0.029122
+        },
+        "shifted": {
+          "r": 0.00635
+        }
+      },
+      "delta": {
+        "value": 0.012062,
+        "aligned_vs_shifted": 0.022772,
+        "ci_low": 0.000497,
+        "ci_high": 0.026335,
+        "q": 0.078496,
+        "supported": false
+      }
+    },
+    {
+      "id": "6",
+      "label": "R Frontal Pole",
+      "mni": [
+        30.2,
+        55.6,
+        -6.2
+      ],
+      "atlas_overlap": 0.888,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.008764
+        },
+        "gaze": {
+          "r": 0.003216
+        },
+        "shifted": {
+          "r": -0.011542
+        }
+      },
+      "delta": {
+        "value": 0.011979,
+        "aligned_vs_shifted": 0.014758,
+        "ci_low": -0.002388,
+        "ci_high": 0.029345,
+        "q": 0.145091,
+        "supported": false
+      }
+    },
+    {
+      "id": "123",
+      "label": "R Temporal Pole",
+      "mni": [
+        39.0,
+        18.2,
+        -32.3
+      ],
+      "atlas_overlap": 0.918,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015056
+        },
+        "gaze": {
+          "r": 0.026997
+        },
+        "shifted": {
+          "r": 0.020792
+        }
+      },
+      "delta": {
+        "value": 0.011941,
+        "aligned_vs_shifted": 0.006205,
+        "ci_low": -1.8e-05,
+        "ci_high": 0.024778,
+        "q": 0.318038,
+        "supported": false
+      }
+    },
+    {
+      "id": "200",
+      "label": "L Frontal Pole",
+      "mni": [
+        -16.7,
+        64.8,
+        4.9
+      ],
+      "atlas_overlap": 0.991,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.027895
+        },
+        "gaze": {
+          "r": 0.038782
+        },
+        "shifted": {
+          "r": 0.025162
+        }
+      },
+      "delta": {
+        "value": 0.010887,
+        "aligned_vs_shifted": 0.013621,
+        "ci_low": -0.001997,
+        "ci_high": 0.024272,
+        "q": 0.141345,
+        "supported": false
+      }
+    },
+    {
+      "id": "203",
+      "label": "L Superior Frontal Gyrus",
+      "mni": [
+        -24.2,
+        8.0,
+        55.7
+      ],
+      "atlas_overlap": 0.445,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.005489
+        },
+        "gaze": {
+          "r": 0.016086
+        },
+        "shifted": {
+          "r": 0.012258
+        }
+      },
+      "delta": {
+        "value": 0.010597,
+        "aligned_vs_shifted": 0.003827,
+        "ci_low": 0.001231,
+        "ci_high": 0.019862,
+        "q": 0.306898,
+        "supported": false
+      }
+    },
+    {
+      "id": "244",
+      "label": "L Temporal Pole",
+      "mni": [
+        -48.1,
+        4.7,
+        -17.8
+      ],
+      "atlas_overlap": 0.586,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.006729
+        },
+        "gaze": {
+          "r": 0.00386
+        },
+        "shifted": {
+          "r": -0.004643
+        }
+      },
+      "delta": {
+        "value": 0.01059,
+        "aligned_vs_shifted": 0.008503,
+        "ci_low": -0.003756,
+        "ci_high": 0.024349,
+        "q": 0.246431,
+        "supported": false
+      }
+    },
+    {
+      "id": "264",
+      "label": "L Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)",
+      "mni": [
+        -6.0,
+        -6.8,
+        49.4
+      ],
+      "atlas_overlap": 0.541,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.014566
+        },
+        "gaze": {
+          "r": 0.025111
+        },
+        "shifted": {
+          "r": 0.012625
+        }
+      },
+      "delta": {
+        "value": 0.010545,
+        "aligned_vs_shifted": 0.012486,
+        "ci_low": 0.001097,
+        "ci_high": 0.02054,
+        "q": 0.11195,
+        "supported": false
+      }
+    },
+    {
+      "id": "75",
+      "label": "R Angular Gyrus",
+      "mni": [
+        57.9,
+        -48.5,
+        23.3
+      ],
+      "atlas_overlap": 0.739,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.020297
+        },
+        "gaze": {
+          "r": 0.030678
+        },
+        "shifted": {
+          "r": 0.022485
+        }
+      },
+      "delta": {
+        "value": 0.010381,
+        "aligned_vs_shifted": 0.008194,
+        "ci_low": -0.006308,
+        "ci_high": 0.031055,
+        "q": 0.324704,
+        "supported": false
+      }
+    },
+    {
+      "id": "269",
+      "label": "L Central Opercular Cortex",
+      "mni": [
+        -37.3,
+        8.4,
+        9.8
+      ],
+      "atlas_overlap": 0.244,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.019041
+        },
+        "gaze": {
+          "r": -0.008743
+        },
+        "shifted": {
+          "r": -0.013551
+        }
+      },
+      "delta": {
+        "value": 0.010298,
+        "aligned_vs_shifted": 0.004809,
+        "ci_low": -0.001436,
+        "ci_high": 0.021596,
+        "q": 0.366922,
+        "supported": false
+      }
+    },
+    {
+      "id": "135",
+      "label": "R Cingulate Gyrus, posterior division",
+      "mni": [
+        6.6,
+        -42.0,
+        38.5
+      ],
+      "atlas_overlap": 0.605,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.017554
+        },
+        "gaze": {
+          "r": 0.027741
+        },
+        "shifted": {
+          "r": 0.019131
+        }
+      },
+      "delta": {
+        "value": 0.010187,
+        "aligned_vs_shifted": 0.00861,
+        "ci_low": -0.001944,
+        "ci_high": 0.022251,
+        "q": 0.173627,
+        "supported": false
+      }
+    },
+    {
+      "id": "215",
+      "label": "L Inferior Frontal Gyrus, pars triangularis",
+      "mni": [
+        -51.8,
+        31.8,
+        3.7
+      ],
+      "atlas_overlap": 0.661,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.008596
+        },
+        "gaze": {
+          "r": 0.018759
+        },
+        "shifted": {
+          "r": 0.01141
+        }
+      },
+      "delta": {
+        "value": 0.010162,
+        "aligned_vs_shifted": 0.007348,
+        "ci_low": -0.002829,
+        "ci_high": 0.023769,
+        "q": 0.23796,
+        "supported": false
+      }
+    },
+    {
+      "id": "4",
+      "label": "R Postcentral Gyrus",
+      "mni": [
+        34.4,
+        -27.8,
+        62.9
+      ],
+      "atlas_overlap": 0.65,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.042626
+        },
+        "gaze": {
+          "r": 0.052353
+        },
+        "shifted": {
+          "r": 0.04443
+        }
+      },
+      "delta": {
+        "value": 0.009727,
+        "aligned_vs_shifted": 0.007923,
+        "ci_low": -0.004761,
+        "ci_high": 0.025381,
+        "q": 0.246127,
+        "supported": false
+      }
+    },
+    {
+      "id": "55",
+      "label": "R Precentral Gyrus",
+      "mni": [
+        8.8,
+        -31.3,
+        48.9
+      ],
+      "atlas_overlap": 0.301,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.031878
+        },
+        "gaze": {
+          "r": 0.041475
+        },
+        "shifted": {
+          "r": 0.036593
+        }
+      },
+      "delta": {
+        "value": 0.009598,
+        "aligned_vs_shifted": 0.004883,
+        "ci_low": 0.00012,
+        "ci_high": 0.018451,
+        "q": 0.284853,
+        "supported": false
+      }
+    },
+    {
+      "id": "46",
+      "label": "R Frontal Pole",
+      "mni": [
+        14.6,
+        47.8,
+        40.1
+      ],
+      "atlas_overlap": 0.789,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.046157
+        },
+        "gaze": {
+          "r": 0.055722
+        },
+        "shifted": {
+          "r": 0.0463
+        }
+      },
+      "delta": {
+        "value": 0.009565,
+        "aligned_vs_shifted": 0.009422,
+        "ci_low": -0.006254,
+        "ci_high": 0.027134,
+        "q": 0.239392,
+        "supported": false
+      }
+    },
+    {
+      "id": "182",
+      "label": "L Paracingulate Gyrus",
+      "mni": [
+        -5.8,
+        44.8,
+        18.8
+      ],
+      "atlas_overlap": 0.718,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.032043
+        },
+        "gaze": {
+          "r": 0.04153
+        },
+        "shifted": {
+          "r": 0.02826
+        }
+      },
+      "delta": {
+        "value": 0.009487,
+        "aligned_vs_shifted": 0.01327,
+        "ci_low": -0.010573,
+        "ci_high": 0.029022,
+        "q": 0.271028,
+        "supported": false
+      }
+    },
+    {
+      "id": "134",
+      "label": "R Frontal Pole",
+      "mni": [
+        27.0,
+        38.1,
+        -17.3
+      ],
+      "atlas_overlap": 0.71,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.01232
+        },
+        "gaze": {
+          "r": -0.003316
+        },
+        "shifted": {
+          "r": -0.003567
+        }
+      },
+      "delta": {
+        "value": 0.009004,
+        "aligned_vs_shifted": 0.000251,
+        "ci_low": -0.007417,
+        "ci_high": 0.024502,
+        "q": 0.538187,
+        "supported": false
+      }
+    },
+    {
+      "id": "193",
+      "label": "L Frontal Pole",
+      "mni": [
+        -32.1,
+        53.8,
+        -2.0
+      ],
+      "atlas_overlap": 0.871,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.009488
+        },
+        "gaze": {
+          "r": 0.018401
+        },
+        "shifted": {
+          "r": 0.008049
+        }
+      },
+      "delta": {
+        "value": 0.008912,
+        "aligned_vs_shifted": 0.010352,
+        "ci_low": -0.003137,
+        "ci_high": 0.022551,
+        "q": 0.170452,
+        "supported": false
+      }
+    },
+    {
+      "id": "118",
+      "label": "R Thalamus",
+      "mni": [
+        15.9,
+        -31.5,
+        13.4
+      ],
+      "atlas_overlap": 0.4,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.003026
+        },
+        "gaze": {
+          "r": 0.005872
+        },
+        "shifted": {
+          "r": -0.004129
+        }
+      },
+      "delta": {
+        "value": 0.008898,
+        "aligned_vs_shifted": 0.010001,
+        "ci_low": -0.001371,
+        "ci_high": 0.022049,
+        "q": 0.132718,
+        "supported": false
+      }
+    },
+    {
+      "id": "196",
+      "label": "L IX",
+      "mni": [
+        -5.9,
+        -55.6,
+        -34.2
+      ],
+      "atlas_overlap": 0.257,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.000416
+        },
+        "gaze": {
+          "r": 0.009302
+        },
+        "shifted": {
+          "r": 0.002654
+        }
+      },
+      "delta": {
+        "value": 0.008886,
+        "aligned_vs_shifted": 0.006649,
+        "ci_low": 0.001974,
+        "ci_high": 0.01548,
+        "q": 0.306898,
+        "supported": false
+      }
+    },
+    {
+      "id": "115",
+      "label": "R Brain-Stem",
+      "mni": [
+        8.4,
+        -21.5,
+        -34.6
+      ],
+      "atlas_overlap": 0.921,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.000184
+        },
+        "gaze": {
+          "r": 0.008399
+        },
+        "shifted": {
+          "r": -0.001329
+        }
+      },
+      "delta": {
+        "value": 0.008582,
+        "aligned_vs_shifted": 0.009728,
+        "ci_low": -0.002987,
+        "ci_high": 0.021064,
+        "q": 0.171999,
+        "supported": false
+      }
+    },
+    {
+      "id": "11",
+      "label": "R Thalamus",
+      "mni": [
+        6.0,
+        -12.5,
+        5.2
+      ],
+      "atlas_overlap": 0.844,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.011124
+        },
+        "gaze": {
+          "r": 0.0197
+        },
+        "shifted": {
+          "r": 0.011857
+        }
+      },
+      "delta": {
+        "value": 0.008576,
+        "aligned_vs_shifted": 0.007843,
+        "ci_low": 5.9e-05,
+        "ci_high": 0.017782,
+        "q": 0.175301,
+        "supported": false
+      }
+    },
+    {
+      "id": "155",
+      "label": "L Thalamus",
+      "mni": [
+        -4.1,
+        -8.8,
+        5.6
+      ],
+      "atlas_overlap": 0.741,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.001593
+        },
+        "gaze": {
+          "r": 0.006828
+        },
+        "shifted": {
+          "r": -0.002665
+        }
+      },
+      "delta": {
+        "value": 0.008421,
+        "aligned_vs_shifted": 0.009493,
+        "ci_low": -1e-05,
+        "ci_high": 0.017528,
+        "q": 0.142768,
+        "supported": false
+      }
+    },
+    {
+      "id": "79",
+      "label": "R IX",
+      "mni": [
+        6.9,
+        -58.3,
+        -37.2
+      ],
+      "atlas_overlap": 0.298,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015838
+        },
+        "gaze": {
+          "r": 0.024049
+        },
+        "shifted": {
+          "r": 0.018247
+        }
+      },
+      "delta": {
+        "value": 0.008211,
+        "aligned_vs_shifted": 0.005801,
+        "ci_low": -0.00065,
+        "ci_high": 0.018769,
+        "q": 0.347596,
+        "supported": false
+      }
+    },
+    {
+      "id": "137",
+      "label": "R Frontal Pole",
+      "mni": [
+        25.2,
+        48.6,
+        27.3
+      ],
+      "atlas_overlap": 0.915,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.010863
+        },
+        "gaze": {
+          "r": 0.01892
+        },
+        "shifted": {
+          "r": 0.014423
+        }
+      },
+      "delta": {
+        "value": 0.008058,
+        "aligned_vs_shifted": 0.004497,
+        "ci_low": -0.006464,
+        "ci_high": 0.023877,
+        "q": 0.367854,
+        "supported": false
+      }
+    },
+    {
+      "id": "181",
+      "label": "L Temporal Pole",
+      "mni": [
+        -42.0,
+        13.7,
+        -32.7
+      ],
+      "atlas_overlap": 0.892,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.005408
+        },
+        "gaze": {
+          "r": 0.00261
+        },
+        "shifted": {
+          "r": -0.00363
+        }
+      },
+      "delta": {
+        "value": 0.008018,
+        "aligned_vs_shifted": 0.00624,
+        "ci_low": -0.006501,
+        "ci_high": 0.024409,
+        "q": 0.347596,
+        "supported": false
+      }
+    },
+    {
+      "id": "159",
+      "label": "L Crus II",
+      "mni": [
+        -45.8,
+        -49.9,
+        -46.1
+      ],
+      "atlas_overlap": 0.268,
+      "n": 12,
+      "metrics": {
+        "video": {
+          "r": -0.001921
+        },
+        "gaze": {
+          "r": 0.006059
+        },
+        "shifted": {
+          "r": -0.000476
+        }
+      },
+      "delta": {
+        "value": 0.00798,
+        "aligned_vs_shifted": 0.006535,
+        "ci_low": -0.00297,
+        "ci_high": 0.022282,
+        "q": 0.318038,
+        "supported": false
+      }
+    },
+    {
+      "id": "69",
+      "label": "R Paracingulate Gyrus",
+      "mni": [
+        7.0,
+        46.6,
+        24.3
+      ],
+      "atlas_overlap": 0.6,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.011025
+        },
+        "gaze": {
+          "r": 0.018994
+        },
+        "shifted": {
+          "r": 0.009287
+        }
+      },
+      "delta": {
+        "value": 0.007969,
+        "aligned_vs_shifted": 0.009707,
+        "ci_low": -0.000812,
+        "ci_high": 0.018099,
+        "q": 0.127837,
+        "supported": false
+      }
+    },
+    {
+      "id": "273",
+      "label": "L Caudate",
+      "mni": [
+        -13.0,
+        9.1,
+        11.8
+      ],
+      "atlas_overlap": 0.685,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.004622
+        },
+        "gaze": {
+          "r": 0.003078
+        },
+        "shifted": {
+          "r": 0.000782
+        }
+      },
+      "delta": {
+        "value": 0.007701,
+        "aligned_vs_shifted": 0.002297,
+        "ci_low": -0.002242,
+        "ci_high": 0.017993,
+        "q": 0.461233,
+        "supported": false
+      }
+    },
+    {
+      "id": "13",
+      "label": "R VIIIb",
+      "mni": [
+        12.7,
+        -52.0,
+        -53.1
+      ],
+      "atlas_overlap": 0.493,
+      "n": 11,
+      "metrics": {
+        "video": {
+          "r": 0.018814
+        },
+        "gaze": {
+          "r": 0.02643
+        },
+        "shifted": {
+          "r": 0.0113
+        }
+      },
+      "delta": {
+        "value": 0.007616,
+        "aligned_vs_shifted": 0.01513,
+        "ci_low": -0.000364,
+        "ci_high": 0.014867,
+        "q": 0.082391,
+        "supported": false
+      }
+    },
+    {
+      "id": "206",
+      "label": "L Precentral Gyrus",
+      "mni": [
+        -55.2,
+        3.3,
+        23.5
+      ],
+      "atlas_overlap": 0.788,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.015209
+        },
+        "gaze": {
+          "r": 0.022757
+        },
+        "shifted": {
+          "r": 0.016482
+        }
+      },
+      "delta": {
+        "value": 0.007548,
+        "aligned_vs_shifted": 0.006275,
+        "ci_low": -0.005855,
+        "ci_high": 0.020751,
+        "q": 0.234513,
+        "supported": false
+      }
+    },
+    {
+      "id": "129",
+      "label": "R Frontal Pole",
+      "mni": [
+        43.8,
+        45.8,
+        -6.2
+      ],
+      "atlas_overlap": 0.935,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.00818
+        },
+        "gaze": {
+          "r": -0.000638
+        },
+        "shifted": {
+          "r": -0.009013
+        }
+      },
+      "delta": {
+        "value": 0.007542,
+        "aligned_vs_shifted": 0.008376,
+        "ci_low": -0.004993,
+        "ci_high": 0.021003,
+        "q": 0.247613,
+        "supported": false
+      }
+    },
+    {
+      "id": "194",
+      "label": "L Lateral Occipital Cortex, superior division",
+      "mni": [
+        -39.0,
+        -64.5,
+        47.6
+      ],
+      "atlas_overlap": 0.794,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.021917
+        },
+        "gaze": {
+          "r": 0.029302
+        },
+        "shifted": {
+          "r": 0.018393
+        }
+      },
+      "delta": {
+        "value": 0.007385,
+        "aligned_vs_shifted": 0.010908,
+        "ci_low": -0.001166,
+        "ci_high": 0.016643,
+        "q": 0.132718,
+        "supported": false
+      }
+    },
+    {
+      "id": "213",
+      "label": "L Temporal Fusiform Cortex, posterior division",
+      "mni": [
+        -32.7,
+        -13.2,
+        -32.2
+      ],
+      "atlas_overlap": 0.307,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.026764
+        },
+        "gaze": {
+          "r": -0.019426
+        },
+        "shifted": {
+          "r": -0.021899
+        }
+      },
+      "delta": {
+        "value": 0.007339,
+        "aligned_vs_shifted": 0.002473,
+        "ci_low": 0.000125,
+        "ci_high": 0.014682,
+        "q": 0.385976,
+        "supported": false
+      }
+    },
+    {
+      "id": "216",
+      "label": "L Insular Cortex",
+      "mni": [
+        -36.8,
+        11.4,
+        -6.2
+      ],
+      "atlas_overlap": 0.746,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.006259
+        },
+        "gaze": {
+          "r": 0.000981
+        },
+        "shifted": {
+          "r": -0.004147
+        }
+      },
+      "delta": {
+        "value": 0.00724,
+        "aligned_vs_shifted": 0.005128,
+        "ci_low": -0.00544,
+        "ci_high": 0.021165,
+        "q": 0.350487,
+        "supported": false
+      }
+    },
+    {
+      "id": "124",
+      "label": "R Middle Frontal Gyrus",
+      "mni": [
+        36.6,
+        16.9,
+        28.8
+      ],
+      "atlas_overlap": 0.442,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.019862
+        },
+        "gaze": {
+          "r": 0.027004
+        },
+        "shifted": {
+          "r": 0.018919
+        }
+      },
+      "delta": {
+        "value": 0.007142,
+        "aligned_vs_shifted": 0.008086,
+        "ci_low": -0.001837,
+        "ci_high": 0.016362,
+        "q": 0.172739,
+        "supported": false
+      }
+    },
+    {
+      "id": "233",
+      "label": "L Thalamus",
+      "mni": [
+        -18.3,
+        -36.5,
+        13.0
+      ],
+      "atlas_overlap": 0.174,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.003684
+        },
+        "gaze": {
+          "r": 0.003357
+        },
+        "shifted": {
+          "r": -0.005193
+        }
+      },
+      "delta": {
+        "value": 0.007041,
+        "aligned_vs_shifted": 0.00855,
+        "ci_low": -0.003677,
+        "ci_high": 0.020972,
+        "q": 0.261967,
+        "supported": false
+      }
+    },
+    {
+      "id": "99",
+      "label": "R Insular Cortex",
+      "mni": [
+        42.9,
+        -9.0,
+        -4.9
+      ],
+      "atlas_overlap": 0.403,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.000604
+        },
+        "gaze": {
+          "r": 0.007408
+        },
+        "shifted": {
+          "r": 0.003524
+        }
+      },
+      "delta": {
+        "value": 0.006804,
+        "aligned_vs_shifted": 0.003884,
+        "ci_low": -0.004704,
+        "ci_high": 0.018206,
+        "q": 0.37509,
+        "supported": false
+      }
+    },
+    {
+      "id": "265",
+      "label": "L Temporal Pole",
+      "mni": [
+        -26.3,
+        7.4,
+        -38.6
+      ],
+      "atlas_overlap": 0.6,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.013292
+        },
+        "gaze": {
+          "r": -0.006602
+        },
+        "shifted": {
+          "r": -0.013323
+        }
+      },
+      "delta": {
+        "value": 0.00669,
+        "aligned_vs_shifted": 0.006722,
+        "ci_low": -0.007401,
+        "ci_high": 0.020478,
+        "q": 0.297525,
+        "supported": false
+      }
+    },
+    {
+      "id": "24",
+      "label": "R Lateral Occipital Cortex, superior division",
+      "mni": [
+        47.3,
+        -62.2,
+        34.9
+      ],
+      "atlas_overlap": 0.695,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.009352
+        },
+        "gaze": {
+          "r": 0.015956
+        },
+        "shifted": {
+          "r": 0.005327
+        }
+      },
+      "delta": {
+        "value": 0.006605,
+        "aligned_vs_shifted": 0.01063,
+        "ci_low": -0.008921,
+        "ci_high": 0.022577,
+        "q": 0.306898,
+        "supported": false
+      }
+    },
+    {
+      "id": "260",
+      "label": "L Thalamus",
+      "mni": [
+        -15.2,
+        -15.5,
+        19.8
+      ],
+      "atlas_overlap": 0.349,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.011439
+        },
+        "gaze": {
+          "r": -0.005035
+        },
+        "shifted": {
+          "r": -0.014289
+        }
+      },
+      "delta": {
+        "value": 0.006404,
+        "aligned_vs_shifted": 0.009254,
+        "ci_low": 0.00122,
+        "ci_high": 0.011439,
+        "q": 0.057765,
+        "supported": false
+      }
+    },
+    {
+      "id": "78",
+      "label": "R Frontal Orbital Cortex",
+      "mni": [
+        44.9,
+        28.9,
+        -16.8
+      ],
+      "atlas_overlap": 0.379,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.00931
+        },
+        "gaze": {
+          "r": -0.002918
+        },
+        "shifted": {
+          "r": -0.005681
+        }
+      },
+      "delta": {
+        "value": 0.006392,
+        "aligned_vs_shifted": 0.002763,
+        "ci_low": -0.008343,
+        "ci_high": 0.018206,
+        "q": 0.453382,
+        "supported": false
+      }
+    },
+    {
+      "id": "112",
+      "label": "R Temporal Fusiform Cortex, posterior division",
+      "mni": [
+        38.3,
+        -12.7,
+        -33.1
+      ],
+      "atlas_overlap": 0.336,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.005422
+        },
+        "gaze": {
+          "r": 0.000828
+        },
+        "shifted": {
+          "r": -0.006449
+        }
+      },
+      "delta": {
+        "value": 0.006251,
+        "aligned_vs_shifted": 0.007277,
+        "ci_low": -0.001194,
+        "ci_high": 0.014479,
+        "q": 0.239736,
+        "supported": false
+      }
+    },
+    {
+      "id": "33",
+      "label": "R Middle Temporal Gyrus, temporooccipital part",
+      "mni": [
+        64.6,
+        -39.2,
+        -7.1
+      ],
+      "atlas_overlap": 0.467,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.040295
+        },
+        "gaze": {
+          "r": 0.046316
+        },
+        "shifted": {
+          "r": 0.039754
+        }
+      },
+      "delta": {
+        "value": 0.006021,
+        "aligned_vs_shifted": 0.006561,
+        "ci_low": -0.00233,
+        "ci_high": 0.013356,
+        "q": 0.145091,
+        "supported": false
+      }
+    },
+    {
+      "id": "230",
+      "label": "L Precentral Gyrus",
+      "mni": [
+        -8.9,
+        -24.7,
+        45.7
+      ],
+      "atlas_overlap": 0.439,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.000652
+        },
+        "gaze": {
+          "r": 0.006578
+        },
+        "shifted": {
+          "r": 0.006435
+        }
+      },
+      "delta": {
+        "value": 0.005926,
+        "aligned_vs_shifted": 0.000143,
+        "ci_low": -0.00559,
+        "ci_high": 0.01633,
+        "q": 0.540613,
+        "supported": false
+      }
+    },
+    {
+      "id": "138",
+      "label": "R Paracingulate Gyrus",
+      "mni": [
+        6.3,
+        28.3,
+        39.9
+      ],
+      "atlas_overlap": 0.695,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.002023
+        },
+        "gaze": {
+          "r": 0.00794
+        },
+        "shifted": {
+          "r": 0.007193
+        }
+      },
+      "delta": {
+        "value": 0.005917,
+        "aligned_vs_shifted": 0.000747,
+        "ci_low": -0.007774,
+        "ci_high": 0.01894,
+        "q": 0.517469,
+        "supported": false
+      }
+    },
+    {
+      "id": "149",
+      "label": "L Putamen",
+      "mni": [
+        -24.4,
+        6.4,
+        -1.5
+      ],
+      "atlas_overlap": 0.727,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.000792
+        },
+        "gaze": {
+          "r": 0.006623
+        },
+        "shifted": {
+          "r": 0.010389
+        }
+      },
+      "delta": {
+        "value": 0.005831,
+        "aligned_vs_shifted": -0.003766,
+        "ci_low": -0.003954,
+        "ci_high": 0.015464,
+        "q": 0.749282,
+        "supported": false
+      }
+    },
+    {
+      "id": "277",
+      "label": "L Superior Frontal Gyrus",
+      "mni": [
+        -13.4,
+        -7.4,
+        70.2
+      ],
+      "atlas_overlap": 0.505,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.008938
+        },
+        "gaze": {
+          "r": -0.003178
+        },
+        "shifted": {
+          "r": -0.007253
+        }
+      },
+      "delta": {
+        "value": 0.005759,
+        "aligned_vs_shifted": 0.004075,
+        "ci_low": -0.004736,
+        "ci_high": 0.016155,
+        "q": 0.288598,
+        "supported": false
+      }
+    },
+    {
+      "id": "272",
+      "label": "L Brain-Stem",
+      "mni": [
+        -3.7,
+        -38.4,
+        -56.2
+      ],
+      "atlas_overlap": 0.984,
+      "n": 12,
+      "metrics": {
+        "video": {
+          "r": 0.01245
+        },
+        "gaze": {
+          "r": 0.018196
+        },
+        "shifted": {
+          "r": 0.018306
+        }
+      },
+      "delta": {
+        "value": 0.005746,
+        "aligned_vs_shifted": -0.00011,
+        "ci_low": 0.000201,
+        "ci_high": 0.010738,
+        "q": 0.55545,
+        "supported": false
+      }
+    },
+    {
+      "id": "263",
+      "label": "L Caudate",
+      "mni": [
+        -10.7,
+        20.8,
+        0.3
+      ],
+      "atlas_overlap": 0.311,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.002691
+        },
+        "gaze": {
+          "r": 0.008418
+        },
+        "shifted": {
+          "r": 0.01205
+        }
+      },
+      "delta": {
+        "value": 0.005727,
+        "aligned_vs_shifted": -0.003632,
+        "ci_low": -0.002669,
+        "ci_high": 0.015044,
+        "q": 0.770099,
+        "supported": false
+      }
+    },
+    {
+      "id": "246",
+      "label": "L Central Opercular Cortex",
+      "mni": [
+        -41.2,
+        -10.4,
+        11.7
+      ],
+      "atlas_overlap": 0.521,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.00045
+        },
+        "gaze": {
+          "r": 0.005991
+        },
+        "shifted": {
+          "r": 0.006741
+        }
+      },
+      "delta": {
+        "value": 0.005541,
+        "aligned_vs_shifted": -0.00075,
+        "ci_low": -0.003284,
+        "ci_high": 0.0143,
+        "q": 0.583086,
+        "supported": false
+      }
+    },
+    {
+      "id": "158",
+      "label": "L Brain-Stem",
+      "mni": [
+        -4.4,
+        -19.2,
+        -37.3
+      ],
+      "atlas_overlap": 0.827,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.004873
+        },
+        "gaze": {
+          "r": 0.000654
+        },
+        "shifted": {
+          "r": -0.005206
+        }
+      },
+      "delta": {
+        "value": 0.005527,
+        "aligned_vs_shifted": 0.00586,
+        "ci_low": -0.005286,
+        "ci_high": 0.016569,
+        "q": 0.284853,
+        "supported": false
+      }
+    },
+    {
+      "id": "92",
+      "label": "R Cingulate Gyrus, posterior division",
+      "mni": [
+        6.9,
+        -19.1,
+        30.8
+      ],
+      "atlas_overlap": 0.337,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.004971
+        },
+        "gaze": {
+          "r": 0.000479
+        },
+        "shifted": {
+          "r": -0.002236
+        }
+      },
+      "delta": {
+        "value": 0.00545,
+        "aligned_vs_shifted": 0.002715,
+        "ci_low": -0.00071,
+        "ci_high": 0.01213,
+        "q": 0.358943,
+        "supported": false
+      }
+    },
+    {
+      "id": "64",
+      "label": "R Superior Frontal Gyrus",
+      "mni": [
+        17.6,
+        4.7,
+        65.7
+      ],
+      "atlas_overlap": 0.867,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.02229
+        },
+        "gaze": {
+          "r": 0.027675
+        },
+        "shifted": {
+          "r": 0.021722
+        }
+      },
+      "delta": {
+        "value": 0.005385,
+        "aligned_vs_shifted": 0.005953,
+        "ci_low": -0.00504,
+        "ci_high": 0.016685,
+        "q": 0.296326,
+        "supported": false
+      }
+    },
+    {
+      "id": "258",
+      "label": "L Cingulate Gyrus, posterior division",
+      "mni": [
+        -4.7,
+        -35.6,
+        33.8
+      ],
+      "atlas_overlap": 0.776,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.000373
+        },
+        "gaze": {
+          "r": 0.005715
+        },
+        "shifted": {
+          "r": 0.004848
+        }
+      },
+      "delta": {
+        "value": 0.005342,
+        "aligned_vs_shifted": 0.000868,
+        "ci_low": -0.003892,
+        "ci_high": 0.015336,
+        "q": 0.494919,
+        "supported": false
+      }
+    },
+    {
+      "id": "49",
+      "label": "R Brain-Stem",
+      "mni": [
+        7.2,
+        -37.3,
+        -47.9
+      ],
+      "atlas_overlap": 0.901,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.006609
+        },
+        "gaze": {
+          "r": -0.001286
+        },
+        "shifted": {
+          "r": -0.007198
+        }
+      },
+      "delta": {
+        "value": 0.005322,
+        "aligned_vs_shifted": 0.005912,
+        "ci_low": -0.001571,
+        "ci_high": 0.012128,
+        "q": 0.213043,
+        "supported": false
+      }
+    },
+    {
+      "id": "93",
+      "label": "R Central Opercular Cortex",
+      "mni": [
+        41.8,
+        -5.3,
+        12.1
+      ],
+      "atlas_overlap": 0.571,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.008194
+        },
+        "gaze": {
+          "r": 0.013504
+        },
+        "shifted": {
+          "r": 0.007635
+        }
+      },
+      "delta": {
+        "value": 0.00531,
+        "aligned_vs_shifted": 0.005869,
+        "ci_low": -0.005206,
+        "ci_high": 0.017108,
+        "q": 0.324704,
+        "supported": false
+      }
+    },
+    {
+      "id": "207",
+      "label": "L Insular Cortex",
+      "mni": [
+        -37.1,
+        -9.9,
+        -3.9
+      ],
+      "atlas_overlap": 0.415,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.010011
+        },
+        "gaze": {
+          "r": 0.015259
+        },
+        "shifted": {
+          "r": 0.012909
+        }
+      },
+      "delta": {
+        "value": 0.005248,
+        "aligned_vs_shifted": 0.00235,
+        "ci_low": -0.004731,
+        "ci_high": 0.013581,
+        "q": 0.424337,
+        "supported": false
+      }
+    },
+    {
+      "id": "105",
+      "label": "R Precentral Gyrus",
+      "mni": [
+        7.1,
+        -16.0,
+        68.4
+      ],
+      "atlas_overlap": 0.528,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.019275
+        },
+        "gaze": {
+          "r": 0.024518
+        },
+        "shifted": {
+          "r": 0.024141
+        }
+      },
+      "delta": {
+        "value": 0.005243,
+        "aligned_vs_shifted": 0.000377,
+        "ci_low": -0.008709,
+        "ci_high": 0.020414,
+        "q": 0.536146,
+        "supported": false
+      }
+    },
+    {
+      "id": "15",
+      "label": "R Heschl's Gyrus (includes H1 and H2)",
+      "mni": [
+        39.3,
+        -22.0,
+        13.4
+      ],
+      "atlas_overlap": 0.212,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.009714
+        },
+        "gaze": {
+          "r": -0.004541
+        },
+        "shifted": {
+          "r": -0.008167
+        }
+      },
+      "delta": {
+        "value": 0.005172,
+        "aligned_vs_shifted": 0.003626,
+        "ci_low": -0.001898,
+        "ci_high": 0.011794,
+        "q": 0.28614,
+        "supported": false
+      }
+    },
+    {
+      "id": "81",
+      "label": "R Paracingulate Gyrus",
+      "mni": [
+        9.0,
+        47.4,
+        3.3
+      ],
+      "atlas_overlap": 0.486,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.038705
+        },
+        "gaze": {
+          "r": 0.043812
+        },
+        "shifted": {
+          "r": 0.033073
+        }
+      },
+      "delta": {
+        "value": 0.005107,
+        "aligned_vs_shifted": 0.010739,
+        "ci_low": -0.008464,
+        "ci_high": 0.020245,
+        "q": 0.346588,
+        "supported": false
+      }
+    },
+    {
+      "id": "71",
+      "label": "R Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)",
+      "mni": [
+        7.1,
+        -8.4,
+        47.1
+      ],
+      "atlas_overlap": 0.363,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.020604
+        },
+        "gaze": {
+          "r": 0.025582
+        },
+        "shifted": {
+          "r": 0.021849
+        }
+      },
+      "delta": {
+        "value": 0.004977,
+        "aligned_vs_shifted": 0.003733,
+        "ci_low": -0.00168,
+        "ci_high": 0.011995,
+        "q": 0.306898,
+        "supported": false
+      }
+    },
+    {
+      "id": "209",
+      "label": "L Frontal Pole",
+      "mni": [
+        -27.7,
+        40.0,
+        -15.0
+      ],
+      "atlas_overlap": 0.645,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.031162
+        },
+        "gaze": {
+          "r": -0.026239
+        },
+        "shifted": {
+          "r": -0.020764
+        }
+      },
+      "delta": {
+        "value": 0.004922,
+        "aligned_vs_shifted": -0.005476,
+        "ci_low": -0.001704,
+        "ci_high": 0.011322,
+        "q": 0.822795,
+        "supported": false
+      }
+    },
+    {
+      "id": "52",
+      "label": "R Caudate",
+      "mni": [
+        14.6,
+        1.8,
+        16.0
+      ],
+      "atlas_overlap": 0.472,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.025507
+        },
+        "gaze": {
+          "r": 0.030234
+        },
+        "shifted": {
+          "r": 0.030625
+        }
+      },
+      "delta": {
+        "value": 0.004727,
+        "aligned_vs_shifted": -0.000391,
+        "ci_low": -0.007258,
+        "ci_high": 0.017244,
+        "q": 0.570835,
+        "supported": false
+      }
+    },
+    {
+      "id": "114",
+      "label": "R Shen parcel 114",
+      "mni": [
+        8.9,
+        3.7,
+        -8.8
+      ],
+      "atlas_overlap": 0.115,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.010814
+        },
+        "gaze": {
+          "r": 0.015435
+        },
+        "shifted": {
+          "r": 0.009645
+        }
+      },
+      "delta": {
+        "value": 0.004622,
+        "aligned_vs_shifted": 0.00579,
+        "ci_low": -0.005467,
+        "ci_high": 0.015509,
+        "q": 0.306455,
+        "supported": false
+      }
+    },
+    {
+      "id": "163",
+      "label": "L Frontal Orbital Cortex",
+      "mni": [
+        -24.7,
+        20.7,
+        -20.9
+      ],
+      "atlas_overlap": 0.924,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.001485
+        },
+        "gaze": {
+          "r": 0.002864
+        },
+        "shifted": {
+          "r": 0.004007
+        }
+      },
+      "delta": {
+        "value": 0.004349,
+        "aligned_vs_shifted": -0.001143,
+        "ci_low": -0.003619,
+        "ci_high": 0.011824,
+        "q": 0.611363,
+        "supported": false
+      }
+    },
+    {
+      "id": "152",
+      "label": "L Cingulate Gyrus, posterior division",
+      "mni": [
+        -4.9,
+        -18.1,
+        30.3
+      ],
+      "atlas_overlap": 0.254,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.002122
+        },
+        "gaze": {
+          "r": 0.00218
+        },
+        "shifted": {
+          "r": 0.000404
+        }
+      },
+      "delta": {
+        "value": 0.004303,
+        "aligned_vs_shifted": 0.001776,
+        "ci_low": -0.002799,
+        "ci_high": 0.011544,
+        "q": 0.443998,
+        "supported": false
+      }
+    },
+    {
+      "id": "167",
+      "label": "L Thalamus",
+      "mni": [
+        -10.4,
+        -24.5,
+        -0.5
+      ],
+      "atlas_overlap": 0.662,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.0026
+        },
+        "gaze": {
+          "r": 0.006765
+        },
+        "shifted": {
+          "r": 0.000993
+        }
+      },
+      "delta": {
+        "value": 0.004165,
+        "aligned_vs_shifted": 0.005772,
+        "ci_low": -0.001266,
+        "ci_high": 0.009532,
+        "q": 0.153274,
+        "supported": false
+      }
+    },
+    {
+      "id": "133",
+      "label": "R Amygdala",
+      "mni": [
+        25.7,
+        0.8,
+        -23.4
+      ],
+      "atlas_overlap": 0.325,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.018685
+        },
+        "gaze": {
+          "r": 0.02268
+        },
+        "shifted": {
+          "r": 0.017144
+        }
+      },
+      "delta": {
+        "value": 0.003996,
+        "aligned_vs_shifted": 0.005536,
+        "ci_low": -0.006278,
+        "ci_high": 0.014512,
+        "q": 0.332316,
+        "supported": false
+      }
+    },
+    {
+      "id": "225",
+      "label": "L Paracingulate Gyrus",
+      "mni": [
+        -7.3,
+        52.0,
+        1.7
+      ],
+      "atlas_overlap": 0.527,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.055115
+        },
+        "gaze": {
+          "r": 0.059059
+        },
+        "shifted": {
+          "r": 0.047829
+        }
+      },
+      "delta": {
+        "value": 0.003944,
+        "aligned_vs_shifted": 0.01123,
+        "ci_low": -0.011669,
+        "ci_high": 0.022297,
+        "q": 0.42498,
+        "supported": false
+      }
+    },
+    {
+      "id": "37",
+      "label": "R Frontal Pole",
+      "mni": [
+        14.0,
+        64.6,
+        1.5
+      ],
+      "atlas_overlap": 0.897,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.029414
+        },
+        "gaze": {
+          "r": 0.033341
+        },
+        "shifted": {
+          "r": 0.023914
+        }
+      },
+      "delta": {
+        "value": 0.003927,
+        "aligned_vs_shifted": 0.009427,
+        "ci_low": -0.008277,
+        "ci_high": 0.016381,
+        "q": 0.353505,
+        "supported": false
+      }
+    },
+    {
+      "id": "188",
+      "label": "L Frontal Medial Cortex",
+      "mni": [
+        -8.5,
+        46.0,
+        -19.8
+      ],
+      "atlas_overlap": 0.457,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.010178
+        },
+        "gaze": {
+          "r": 0.01403
+        },
+        "shifted": {
+          "r": 0.00812
+        }
+      },
+      "delta": {
+        "value": 0.003852,
+        "aligned_vs_shifted": 0.005911,
+        "ci_low": -0.013168,
+        "ci_high": 0.024033,
+        "q": 0.429935,
+        "supported": false
+      }
+    },
+    {
+      "id": "74",
+      "label": "R Frontal Orbital Cortex",
+      "mni": [
+        18.9,
+        17.2,
+        -19.6
+      ],
+      "atlas_overlap": 0.693,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.025764
+        },
+        "gaze": {
+          "r": 0.029546
+        },
+        "shifted": {
+          "r": 0.022426
+        }
+      },
+      "delta": {
+        "value": 0.003782,
+        "aligned_vs_shifted": 0.00712,
+        "ci_low": -0.005442,
+        "ci_high": 0.011492,
+        "q": 0.29019,
+        "supported": false
+      }
+    },
+    {
+      "id": "70",
+      "label": "R Temporal Pole",
+      "mni": [
+        29.6,
+        5.2,
+        -41.5
+      ],
+      "atlas_overlap": 0.526,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.002055
+        },
+        "gaze": {
+          "r": 0.005819
+        },
+        "shifted": {
+          "r": 0.001154
+        }
+      },
+      "delta": {
+        "value": 0.003764,
+        "aligned_vs_shifted": 0.004665,
+        "ci_low": -0.008962,
+        "ci_high": 0.017863,
+        "q": 0.378502,
+        "supported": false
+      }
+    },
+    {
+      "id": "3",
+      "label": "R Frontal Pole",
+      "mni": [
+        12.7,
+        58.7,
+        -15.4
+      ],
+      "atlas_overlap": 0.913,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.012323
+        },
+        "gaze": {
+          "r": -0.00866
+        },
+        "shifted": {
+          "r": -0.015091
+        }
+      },
+      "delta": {
+        "value": 0.003663,
+        "aligned_vs_shifted": 0.006431,
+        "ci_low": -0.009414,
+        "ci_high": 0.01429,
+        "q": 0.368778,
+        "supported": false
+      }
+    },
+    {
+      "id": "21",
+      "label": "R Precuneous Cortex",
+      "mni": [
+        6.1,
+        -57.1,
+        32.6
+      ],
+      "atlas_overlap": 0.802,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.047042
+        },
+        "gaze": {
+          "r": 0.050491
+        },
+        "shifted": {
+          "r": 0.041172
+        }
+      },
+      "delta": {
+        "value": 0.003449,
+        "aligned_vs_shifted": 0.009319,
+        "ci_low": -0.005145,
+        "ci_high": 0.011511,
+        "q": 0.306455,
+        "supported": false
+      }
+    },
+    {
+      "id": "47",
+      "label": "R Cingulate Gyrus, posterior division",
+      "mni": [
+        5.8,
+        -42.7,
+        17.3
+      ],
+      "atlas_overlap": 0.551,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.01366
+        },
+        "gaze": {
+          "r": 0.016992
+        },
+        "shifted": {
+          "r": 0.015542
+        }
+      },
+      "delta": {
+        "value": 0.003332,
+        "aligned_vs_shifted": 0.00145,
+        "ci_low": -0.003694,
+        "ci_high": 0.010447,
+        "q": 0.460902,
+        "supported": false
+      }
+    },
+    {
+      "id": "151",
+      "label": "L Shen parcel 151",
+      "mni": [
+        -10.0,
+        6.8,
+        -11.2
+      ],
+      "atlas_overlap": 0.105,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.006482
+        },
+        "gaze": {
+          "r": -0.003569
+        },
+        "shifted": {
+          "r": -0.00496
+        }
+      },
+      "delta": {
+        "value": 0.002914,
+        "aligned_vs_shifted": 0.001392,
+        "ci_low": -0.005788,
+        "ci_high": 0.011239,
+        "q": 0.470327,
+        "supported": false
+      }
+    },
+    {
+      "id": "25",
+      "label": "R Caudate",
+      "mni": [
+        13.1,
+        20.0,
+        2.2
+      ],
+      "atlas_overlap": 0.373,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.0151
+        },
+        "gaze": {
+          "r": 0.017977
+        },
+        "shifted": {
+          "r": 0.022061
+        }
+      },
+      "delta": {
+        "value": 0.002877,
+        "aligned_vs_shifted": -0.004084,
+        "ci_low": -0.005249,
+        "ci_high": 0.011875,
+        "q": 0.748045,
+        "supported": false
+      }
+    },
+    {
+      "id": "22",
+      "label": "R Subcallosal Cortex",
+      "mni": [
+        8.7,
+        28.6,
+        -21.6
+      ],
+      "atlas_overlap": 0.372,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.011891
+        },
+        "gaze": {
+          "r": -0.009316
+        },
+        "shifted": {
+          "r": -0.012951
+        }
+      },
+      "delta": {
+        "value": 0.002576,
+        "aligned_vs_shifted": 0.003636,
+        "ci_low": -0.009751,
+        "ci_high": 0.013352,
+        "q": 0.424337,
+        "supported": false
+      }
+    },
+    {
+      "id": "238",
+      "label": "L Middle Temporal Gyrus, posterior division",
+      "mni": [
+        -59.7,
+        -27.3,
+        -18.7
+      ],
+      "atlas_overlap": 0.462,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.006567
+        },
+        "gaze": {
+          "r": -0.004106
+        },
+        "shifted": {
+          "r": -0.003505
+        }
+      },
+      "delta": {
+        "value": 0.002461,
+        "aligned_vs_shifted": -0.000601,
+        "ci_low": -0.010128,
+        "ci_high": 0.015893,
+        "q": 0.576276,
+        "supported": false
+      }
+    },
+    {
+      "id": "174",
+      "label": "L VIIIa",
+      "mni": [
+        -21.0,
+        -63.5,
+        -49.7
+      ],
+      "atlas_overlap": 0.415,
+      "n": 11,
+      "metrics": {
+        "video": {
+          "r": 0.048194
+        },
+        "gaze": {
+          "r": 0.050619
+        },
+        "shifted": {
+          "r": 0.039924
+        }
+      },
+      "delta": {
+        "value": 0.002425,
+        "aligned_vs_shifted": 0.010695,
+        "ci_low": -0.005789,
+        "ci_high": 0.014668,
+        "q": 0.511876,
+        "supported": false
+      }
+    },
+    {
+      "id": "199",
+      "label": "L Amygdala",
+      "mni": [
+        -23.3,
+        -2.0,
+        -21.5
+      ],
+      "atlas_overlap": 0.306,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.002187
+        },
+        "gaze": {
+          "r": 0.004552
+        },
+        "shifted": {
+          "r": 0.000878
+        }
+      },
+      "delta": {
+        "value": 0.002365,
+        "aligned_vs_shifted": 0.003674,
+        "ci_low": -0.010604,
+        "ci_high": 0.015252,
+        "q": 0.434131,
+        "supported": false
+      }
+    },
+    {
+      "id": "128",
+      "label": "R Putamen",
+      "mni": [
+        24.5,
+        8.4,
+        -2.2
+      ],
+      "atlas_overlap": 0.675,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.013384
+        },
+        "gaze": {
+          "r": 0.015621
+        },
+        "shifted": {
+          "r": 0.019218
+        }
+      },
+      "delta": {
+        "value": 0.002237,
+        "aligned_vs_shifted": -0.003597,
+        "ci_low": -0.009215,
+        "ci_high": 0.013021,
+        "q": 0.670571,
+        "supported": false
+      }
+    },
+    {
+      "id": "204",
+      "label": "L Cingulate Gyrus, posterior division",
+      "mni": [
+        -7.0,
+        -43.5,
+        16.4
+      ],
+      "atlas_overlap": 0.372,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.00335
+        },
+        "gaze": {
+          "r": -0.001118
+        },
+        "shifted": {
+          "r": -0.000574
+        }
+      },
+      "delta": {
+        "value": 0.002232,
+        "aligned_vs_shifted": -0.000544,
+        "ci_low": -0.006625,
+        "ci_high": 0.011348,
+        "q": 0.576276,
+        "supported": false
+      }
+    },
+    {
+      "id": "126",
+      "label": "R Crus II",
+      "mni": [
+        39.5,
+        -66.5,
+        -49.0
+      ],
+      "atlas_overlap": 0.447,
+      "n": 10,
+      "metrics": {
+        "video": {
+          "r": 0.000907
+        },
+        "gaze": {
+          "r": 0.003115
+        },
+        "shifted": {
+          "r": 0.008561
+        }
+      },
+      "delta": {
+        "value": 0.002208,
+        "aligned_vs_shifted": -0.005446,
+        "ci_low": -0.010564,
+        "ci_high": 0.014023,
+        "q": 0.70655,
+        "supported": false
+      }
+    },
+    {
+      "id": "30",
+      "label": "R I-IV",
+      "mni": [
+        11.3,
+        -42.1,
+        -24.6
+      ],
+      "atlas_overlap": 0.405,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.008947
+        },
+        "gaze": {
+          "r": -0.00676
+        },
+        "shifted": {
+          "r": -0.004402
+        }
+      },
+      "delta": {
+        "value": 0.002186,
+        "aligned_vs_shifted": -0.002358,
+        "ci_low": -0.008953,
+        "ci_high": 0.013734,
+        "q": 0.656566,
+        "supported": false
+      }
+    },
+    {
+      "id": "239",
+      "label": "L Brain-Stem",
+      "mni": [
+        -7.3,
+        -33.7,
+        -38.7
+      ],
+      "atlas_overlap": 0.911,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.005414
+        },
+        "gaze": {
+          "r": -0.003258
+        },
+        "shifted": {
+          "r": -0.002241
+        }
+      },
+      "delta": {
+        "value": 0.002156,
+        "aligned_vs_shifted": -0.001017,
+        "ci_low": -0.005222,
+        "ci_high": 0.010085,
+        "q": 0.584751,
+        "supported": false
+      }
+    },
+    {
+      "id": "58",
+      "label": "R Brain-Stem",
+      "mni": [
+        8.9,
+        -23.7,
+        -12.7
+      ],
+      "atlas_overlap": 0.433,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.008523
+        },
+        "gaze": {
+          "r": 0.010552
+        },
+        "shifted": {
+          "r": -0.003399
+        }
+      },
+      "delta": {
+        "value": 0.002029,
+        "aligned_vs_shifted": 0.01395,
+        "ci_low": -0.005935,
+        "ci_high": 0.010784,
+        "q": 0.391942,
+        "supported": false
+      }
+    },
+    {
+      "id": "38",
+      "label": "R Crus II",
+      "mni": [
+        27.0,
+        -77.9,
+        -39.3
+      ],
+      "atlas_overlap": 0.617,
+      "n": 12,
+      "metrics": {
+        "video": {
+          "r": 0.004431
+        },
+        "gaze": {
+          "r": 0.006459
+        },
+        "shifted": {
+          "r": -0.002518
+        }
+      },
+      "delta": {
+        "value": 0.002028,
+        "aligned_vs_shifted": 0.008977,
+        "ci_low": -0.00789,
+        "ci_high": 0.012255,
+        "q": 0.424337,
+        "supported": false
+      }
+    },
+    {
+      "id": "201",
+      "label": "L Inferior Temporal Gyrus, temporooccipital part",
+      "mni": [
+        -61.1,
+        -47.4,
+        -16.6
+      ],
+      "atlas_overlap": 0.341,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.012502
+        },
+        "gaze": {
+          "r": 0.014431
+        },
+        "shifted": {
+          "r": 0.016834
+        }
+      },
+      "delta": {
+        "value": 0.001928,
+        "aligned_vs_shifted": -0.002403,
+        "ci_low": -0.008852,
+        "ci_high": 0.01385,
+        "q": 0.651516,
+        "supported": false
+      }
+    },
+    {
+      "id": "141",
+      "label": "L IX",
+      "mni": [
+        -11.7,
+        -49.9,
+        -49.8
+      ],
+      "atlas_overlap": 0.468,
+      "n": 12,
+      "metrics": {
+        "video": {
+          "r": 0.009399
+        },
+        "gaze": {
+          "r": 0.011159
+        },
+        "shifted": {
+          "r": 0.004492
+        }
+      },
+      "delta": {
+        "value": 0.001761,
+        "aligned_vs_shifted": 0.006668,
+        "ci_low": -0.008925,
+        "ci_high": 0.013286,
+        "q": 0.450373,
+        "supported": false
+      }
+    },
+    {
+      "id": "98",
+      "label": "R Putamen",
+      "mni": [
+        30.3,
+        -6.3,
+        -6.1
+      ],
+      "atlas_overlap": 0.379,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.016908
+        },
+        "gaze": {
+          "r": 0.018529
+        },
+        "shifted": {
+          "r": 0.025073
+        }
+      },
+      "delta": {
+        "value": 0.001621,
+        "aligned_vs_shifted": -0.006544,
+        "ci_low": -0.011013,
+        "ci_high": 0.014184,
+        "q": 0.800949,
+        "supported": false
+      }
+    },
+    {
+      "id": "26",
+      "label": "R Temporal Pole",
+      "mni": [
+        48.2,
+        4.7,
+        -38.0
+      ],
+      "atlas_overlap": 0.408,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.028239
+        },
+        "gaze": {
+          "r": 0.029675
+        },
+        "shifted": {
+          "r": 0.022135
+        }
+      },
+      "delta": {
+        "value": 0.001436,
+        "aligned_vs_shifted": 0.00754,
+        "ci_low": -0.0079,
+        "ci_high": 0.011301,
+        "q": 0.450469,
+        "supported": false
+      }
+    },
+    {
+      "id": "219",
+      "label": "L Crus II",
+      "mni": [
+        -39.4,
+        -67.1,
+        -46.3
+      ],
+      "atlas_overlap": 0.545,
+      "n": 10,
+      "metrics": {
+        "video": {
+          "r": 0.027614
+        },
+        "gaze": {
+          "r": 0.028035
+        },
+        "shifted": {
+          "r": 0.027446
+        }
+      },
+      "delta": {
+        "value": 0.000421,
+        "aligned_vs_shifted": 0.000589,
+        "ci_low": -0.00817,
+        "ci_high": 0.007965,
+        "q": 0.51811,
+        "supported": false
+      }
+    },
+    {
+      "id": "261",
+      "label": "L I-IV",
+      "mni": [
+        -9.3,
+        -42.3,
+        -23.1
+      ],
+      "atlas_overlap": 0.5,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.006238
+        },
+        "gaze": {
+          "r": -0.005934
+        },
+        "shifted": {
+          "r": 0.001054
+        }
+      },
+      "delta": {
+        "value": 0.000305,
+        "aligned_vs_shifted": -0.006988,
+        "ci_low": -0.008602,
+        "ci_high": 0.009926,
+        "q": 0.875366,
+        "supported": false
+      }
+    },
+    {
+      "id": "176",
+      "label": "L Cingulate Gyrus, anterior division",
+      "mni": [
+        -4.8,
+        4.9,
+        25.4
+      ],
+      "atlas_overlap": 0.335,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.005255
+        },
+        "gaze": {
+          "r": 0.005412
+        },
+        "shifted": {
+          "r": 0.001058
+        }
+      },
+      "delta": {
+        "value": 0.000156,
+        "aligned_vs_shifted": 0.004354,
+        "ci_low": -0.006032,
+        "ci_high": 0.006017,
+        "q": 0.534362,
+        "supported": false
+      }
+    },
+    {
+      "id": "170",
+      "label": "L Subcallosal Cortex",
+      "mni": [
+        -7.0,
+        25.2,
+        -19.6
+      ],
+      "atlas_overlap": 0.522,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.017388
+        },
+        "gaze": {
+          "r": -0.017543
+        },
+        "shifted": {
+          "r": -0.011884
+        }
+      },
+      "delta": {
+        "value": -0.000155,
+        "aligned_vs_shifted": -0.005659,
+        "ci_low": -0.011467,
+        "ci_high": 0.011248,
+        "q": 0.798813,
+        "supported": false
+      }
+    },
+    {
+      "id": "144",
+      "label": "L Brain-Stem",
+      "mni": [
+        -5.0,
+        -23.0,
+        -16.1
+      ],
+      "atlas_overlap": 0.619,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.002006
+        },
+        "gaze": {
+          "r": 0.001603
+        },
+        "shifted": {
+          "r": -0.006386
+        }
+      },
+      "delta": {
+        "value": -0.000404,
+        "aligned_vs_shifted": 0.007989,
+        "ci_low": -0.009095,
+        "ci_high": 0.008911,
+        "q": 0.576276,
+        "supported": false
+      }
+    },
+    {
+      "id": "65",
+      "label": "R Frontal Medial Cortex",
+      "mni": [
+        6.9,
+        47.0,
+        -17.0
+      ],
+      "atlas_overlap": 0.676,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": -0.010442
+        },
+        "gaze": {
+          "r": -0.011053
+        },
+        "shifted": {
+          "r": -0.009129
+        }
+      },
+      "delta": {
+        "value": -0.000611,
+        "aligned_vs_shifted": -0.001923,
+        "ci_low": -0.014668,
+        "ci_high": 0.013172,
+        "q": 0.625485,
+        "supported": false
+      }
+    },
+    {
+      "id": "77",
+      "label": "R Hippocampus",
+      "mni": [
+        28.3,
+        -16.9,
+        -18.3
+      ],
+      "atlas_overlap": 0.466,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.03665
+        },
+        "gaze": {
+          "r": 0.035753
+        },
+        "shifted": {
+          "r": 0.035844
+        }
+      },
+      "delta": {
+        "value": -0.000897,
+        "aligned_vs_shifted": -9.1e-05,
+        "ci_low": -0.008387,
+        "ci_high": 0.007192,
+        "q": 0.615612,
+        "supported": false
+      }
+    },
+    {
+      "id": "271",
+      "label": "L Paracingulate Gyrus",
+      "mni": [
+        -5.4,
+        36.8,
+        -7.8
+      ],
+      "atlas_overlap": 0.295,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.008453
+        },
+        "gaze": {
+          "r": 0.007534
+        },
+        "shifted": {
+          "r": 0.011638
+        }
+      },
+      "delta": {
+        "value": -0.000918,
+        "aligned_vs_shifted": -0.004103,
+        "ci_low": -0.012826,
+        "ci_high": 0.009994,
+        "q": 0.778207,
+        "supported": false
+      }
+    },
+    {
+      "id": "119",
+      "label": "R Subcallosal Cortex",
+      "mni": [
+        5.9,
+        34.2,
+        -8.3
+      ],
+      "atlas_overlap": 0.257,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.000283
+        },
+        "gaze": {
+          "r": -0.000919
+        },
+        "shifted": {
+          "r": -0.002255
+        }
+      },
+      "delta": {
+        "value": -0.001202,
+        "aligned_vs_shifted": 0.001336,
+        "ci_low": -0.01426,
+        "ci_high": 0.012215,
+        "q": 0.592126,
+        "supported": false
+      }
+    },
+    {
+      "id": "266",
+      "label": "L Hippocampus",
+      "mni": [
+        -28.7,
+        -18.7,
+        -15.2
+      ],
+      "atlas_overlap": 0.526,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.01765
+        },
+        "gaze": {
+          "r": 0.016164
+        },
+        "shifted": {
+          "r": 0.015061
+        }
+      },
+      "delta": {
+        "value": -0.001486,
+        "aligned_vs_shifted": 0.001103,
+        "ci_low": -0.010826,
+        "ci_high": 0.007659,
+        "q": 0.645786,
+        "supported": false
+      }
+    },
+    {
+      "id": "19",
+      "label": "R Inferior Temporal Gyrus, posterior division",
+      "mni": [
+        61.8,
+        -27.3,
+        -20.5
+      ],
+      "atlas_overlap": 0.437,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.022528
+        },
+        "gaze": {
+          "r": 0.019978
+        },
+        "shifted": {
+          "r": 0.02463
+        }
+      },
+      "delta": {
+        "value": -0.00255,
+        "aligned_vs_shifted": -0.004652,
+        "ci_low": -0.011019,
+        "ci_high": 0.004861,
+        "q": 0.790096,
+        "supported": false
+      }
+    }
+  ],
+  "provenance": {
+    "sources": {
+      "gaze_and_events": "https://openneuro.org/datasets/ds000113",
+      "fmri": "https://github.com/psychoinformatics-de/studyforrest-data-aggregate/tree/9f0f805d39506f89aabbb51bee831799b1f37136",
+      "visual_frames": "https://github.com/psychoinformatics-de/studyforrest-data-confoundsannotation",
+      "visual_cuts": "https://github.com/psychoinformatics-de/studyforrest-data-phase2/tree/master/code/stimulus/movie",
+      "anatomical_annotation": "https://fsl.fmrib.ox.ac.uk/fsl/docs/other/datasets.html"
+    },
+    "response_lags_seconds": [
+      4,
+      6,
+      8
+    ],
+    "display_latency_seconds": 0.1,
+    "gaze_shift_seconds": -60,
+    "gaze_features": [
+      "x_median_norm",
+      "y_median_norm",
+      "x_std_norm",
+      "y_std_norm",
+      "gaze_speed_mean_px_s"
+    ],
+    "ridge_strengths": [
+      0.003,
+      0.03,
+      0.3,
+      3.0
+    ],
+    "train_runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "held_out_runs": [
+      7,
+      8
+    ],
+    "scored_trs_per_run": {
+      "sub-01": {
+        "1": 417,
+        "2": 195,
+        "3": 404,
+        "4": 454,
+        "5": 415,
+        "6": 396,
+        "7": 487,
+        "8": 304
+      },
+      "sub-02": {
+        "1": 417,
+        "2": 407,
+        "3": 404,
+        "4": 454,
+        "5": 416,
+        "6": 399,
+        "7": 472,
+        "8": 304
+      },
+      "sub-03": {
+        "1": 355,
+        "2": 368,
+        "3": 357,
+        "4": 421,
+        "5": 362,
+        "6": 361,
+        "7": 441,
+        "8": 304
+      },
+      "sub-04": {
+        "1": 313,
+        "2": 330,
+        "3": 323,
+        "4": 154,
+        "5": 340,
+        "6": 296,
+        "7": 284,
+        "8": 233
+      },
+      "sub-06": {
+        "1": 371,
+        "2": 373,
+        "3": 331,
+        "4": 433,
+        "5": 389,
+        "6": 271,
+        "7": 393,
+        "8": 294
+      },
+      "sub-09": {
+        "1": 417,
+        "2": 404,
+        "3": 404,
+        "4": 454,
+        "5": 375,
+        "6": 405,
+        "7": 508,
+        "8": 304
+      },
+      "sub-10": {
+        "1": 395,
+        "2": 342,
+        "3": 264,
+        "4": 438,
+        "5": 144,
+        "6": 310,
+        "7": 345,
+        "8": 233
+      },
+      "sub-14": {
+        "1": 417,
+        "2": 407,
+        "3": 404,
+        "4": 454,
+        "5": 428,
+        "6": 405,
+        "7": 508,
+        "8": 304
+      },
+      "sub-15": {
+        "1": 366,
+        "2": 318,
+        "3": 398,
+        "4": 446,
+        "5": 401,
+        "6": 393,
+        "7": 502,
+        "8": 304
+      },
+      "sub-16": {
+        "1": 417,
+        "2": 165,
+        "3": 392,
+        "4": 321,
+        "5": 428,
+        "6": 393,
+        "7": 508,
+        "8": 292
+      },
+      "sub-17": {
+        "1": 417,
+        "2": 407,
+        "3": 404,
+        "4": 454,
+        "5": 428,
+        "6": 405,
+        "7": 508,
+        "8": 304
+      },
+      "sub-18": {
+        "1": 417,
+        "2": 407,
+        "3": 398,
+        "4": 454,
+        "5": 428,
+        "6": 405,
+        "7": 508,
+        "8": 298
+      },
+      "sub-19": {
+        "1": 417,
+        "2": 407,
+        "3": 404,
+        "4": 454,
+        "5": 428,
+        "6": 405,
+        "7": 508,
+        "8": 304
+      }
+    },
+    "excluded_participants": {
+      "sub-05": {
+        "1": 0,
+        "2": 0,
+        "3": 7,
+        "4": 1,
+        "5": 6,
+        "6": 2,
+        "7": 0,
+        "8": 1
+      },
+      "sub-20": {
+        "1": 73,
+        "2": 194,
+        "3": 184,
+        "4": 148,
+        "5": 347,
+        "6": 289,
+        "7": 253,
+        "8": 201
+      }
+    },
+    "ridge_selected_by_participant": {
+      "sub-01": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-02": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-03": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-04": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-06": {
+        "video": 0.003,
+        "gaze": 3.0,
+        "shifted": 0.003
+      },
+      "sub-09": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-10": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-14": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-15": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-16": {
+        "video": 3.0,
+        "gaze": 0.3,
+        "shifted": 0.003
+      },
+      "sub-17": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-18": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      },
+      "sub-19": {
+        "video": 3.0,
+        "gaze": 3.0,
+        "shifted": 3.0
+      }
+    },
+    "scoring": "Pearson r averaged over held-out runs, then across paired participants. Exact one-sided paired sign flips per contrast, intersection-union p, BH correction over parcels. Intervals: descriptive paired 95% bootstrap."
+  }
+}

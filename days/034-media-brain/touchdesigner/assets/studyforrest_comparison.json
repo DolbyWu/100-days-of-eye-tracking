@@ -1,0 +1,35 @@
+{
+  "rois": [
+    {
+      "id": "53",
+      "label": "R Intracalcarine Cortex",
+      "mni": [
+        10.0,
+        -73.8,
+        9.6
+      ],
+      "atlas_overlap": 0.739,
+      "n": 13,
+      "metrics": {
+        "video": {
+          "r": 0.154922
+        },
+        "gaze": {
+          "r": 0.406364
+        },
+        "shifted": {
+          "r": 0.15752
+        }
+      },
+      "delta": {
+        "value": 0.251442,
+        "aligned_vs_shifted": 0.248844,
+        "ci_low": 0.217277,
+        "ci_high": 0.287177,
+        "q": 0.000845,
+        "supported": true
+      }
+    }
+  ],
+  "report": "../../research/studyforrest/studyforrest_comparison.json"
+}

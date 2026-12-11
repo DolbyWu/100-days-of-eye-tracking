@@ -1,0 +1,43 @@
+{
+  "dataset": "NKI NATVIEW nm000254",
+  "task": "monkey1",
+  "source_url": "https://zenodo.org/records/4623809/files/Movie1.avi?download=1",
+  "source_license": "CC BY 4.0",
+  "original_media_md5": "efeab24caba9a245fe9ab58ace71e801",
+  "stimulus_sha256": "c000e2cefd9131035ffd1d69c0ad3bbf94ddb4aead5f5d924bf74c7ecd704cfd",
+  "stimulus_excerpt_seconds": [
+    0,
+    150
+  ],
+  "lossless_input_frame_size": [
+    720,
+    480
+  ],
+  "lossless_input_frame_rate": "30000/1001",
+  "model": "facebook/tribev2",
+  "model_hub_revision": "f894e783020944dcd96e5568550afe2aa9743f9f",
+  "video_features": "facebook/vjepa2-vitg-fpc64-256",
+  "video_hub_revision": "875c192b7b704b87d1e1d99345769632dd5f739a",
+  "configuration": "Official frozen TRIBE v2 checkpoint, video branch only. The NATVIEW Monkey1 AVI contains no audio track.",
+  "frame_count": 16,
+  "encoder_window_seconds": 4.0,
+  "encoder_warmup": "First clip repeats frame zero before movie onset.",
+  "actual_video_embedding_rate_hz": 0.5,
+  "brain_input_video_feature_rate_hz": 2.0,
+  "brain_device": "CPU float32",
+  "brain_context_seconds": 100,
+  "brain_attention_is_causal": false,
+  "streaming_status": "Offline track; linear interpolation uses the next embedding endpoint and the released brain checkpoint uses noncausal attention.",
+  "video_device": "MPS autocast float16",
+  "deviation_from_release": "Reduction from 64 to 16 frames per trailing 4 s window, actual embeddings each 2 s rather than each 0.5 s; linear dense interpolation at feature level, nearest edge. Unused V-JEPA predictor head skipped. Brain checkpoint and stock layer grouping untouched.",
+  "timestamp_reference": "Original Movie1.avi playback time, first frame at t=0. Official stimulus event start assigned to playback t=0.",
+  "bold_target_offset_seconds": 5.0,
+  "fsaverage5_vertex_order": "10242 left then 10242 right",
+  "shape": [
+    150,
+    20484
+  ],
+  "native_predictions_sha256": "8122833906d96f37cac443e735ac1eaf3fbe769d37754403a5940429f0ae5dc7",
+  "adjacent_change_rms": 0.03330039232969284,
+  "elapsed_head_seconds": 2.9406229997985065
+}

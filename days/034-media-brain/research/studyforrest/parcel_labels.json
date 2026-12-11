@@ -1,0 +1,2504 @@
+{
+  "1": {
+    "label": "R Precentral Gyrus",
+    "mni": [
+      55.9,
+      6.3,
+      20.9
+    ],
+    "atlas_overlap": 0.681
+  },
+  "2": {
+    "label": "R Superior Frontal Gyrus",
+    "mni": [
+      14.7,
+      29.4,
+      55.0
+    ],
+    "atlas_overlap": 0.772
+  },
+  "3": {
+    "label": "R Frontal Pole",
+    "mni": [
+      12.7,
+      58.7,
+      -15.4
+    ],
+    "atlas_overlap": 0.913
+  },
+  "4": {
+    "label": "R Postcentral Gyrus",
+    "mni": [
+      34.4,
+      -27.8,
+      62.9
+    ],
+    "atlas_overlap": 0.65
+  },
+  "5": {
+    "label": "R Supramarginal Gyrus, anterior division",
+    "mni": [
+      59.3,
+      -21.9,
+      32.0
+    ],
+    "atlas_overlap": 0.589
+  },
+  "6": {
+    "label": "R Frontal Pole",
+    "mni": [
+      30.2,
+      55.6,
+      -6.2
+    ],
+    "atlas_overlap": 0.888
+  },
+  "7": {
+    "label": "R Precentral Gyrus",
+    "mni": [
+      25.5,
+      -13.5,
+      65.7
+    ],
+    "atlas_overlap": 0.677
+  },
+  "8": {
+    "label": "R Superior Parietal Lobule",
+    "mni": [
+      30.0,
+      -41.4,
+      51.8
+    ],
+    "atlas_overlap": 0.593
+  },
+  "9": {
+    "label": "R Superior Frontal Gyrus",
+    "mni": [
+      25.4,
+      14.5,
+      49.2
+    ],
+    "atlas_overlap": 0.325
+  },
+  "10": {
+    "label": "R Inferior Temporal Gyrus, posterior division",
+    "mni": [
+      57.7,
+      -11.2,
+      -28.5
+    ],
+    "atlas_overlap": 0.353
+  },
+  "11": {
+    "label": "R Thalamus",
+    "mni": [
+      6.0,
+      -12.5,
+      5.2
+    ],
+    "atlas_overlap": 0.844
+  },
+  "12": {
+    "label": "R Lingual Gyrus",
+    "mni": [
+      8.5,
+      -77.9,
+      -6.8
+    ],
+    "atlas_overlap": 0.844
+  },
+  "13": {
+    "label": "R VIIIb",
+    "mni": [
+      12.7,
+      -52.0,
+      -53.1
+    ],
+    "atlas_overlap": 0.493
+  },
+  "14": {
+    "label": "R Occipital Pole",
+    "mni": [
+      8.7,
+      -91.1,
+      9.7
+    ],
+    "atlas_overlap": 0.668
+  },
+  "15": {
+    "label": "R Heschl's Gyrus (includes H1 and H2)",
+    "mni": [
+      39.3,
+      -22.0,
+      13.4
+    ],
+    "atlas_overlap": 0.212
+  },
+  "16": {
+    "label": "R Precuneous Cortex",
+    "mni": [
+      6.7,
+      -71.2,
+      45.8
+    ],
+    "atlas_overlap": 0.889
+  },
+  "17": {
+    "label": "R Supramarginal Gyrus, posterior division",
+    "mni": [
+      59.0,
+      -36.0,
+      31.1
+    ],
+    "atlas_overlap": 0.488
+  },
+  "18": {
+    "label": "R Parietal Operculum Cortex",
+    "mni": [
+      49.4,
+      -30.5,
+      17.5
+    ],
+    "atlas_overlap": 0.442
+  },
+  "19": {
+    "label": "R Inferior Temporal Gyrus, posterior division",
+    "mni": [
+      61.8,
+      -27.3,
+      -20.5
+    ],
+    "atlas_overlap": 0.437
+  },
+  "20": {
+    "label": "R Frontal Pole",
+    "mni": [
+      47.0,
+      37.7,
+      11.7
+    ],
+    "atlas_overlap": 0.637
+  },
+  "21": {
+    "label": "R Precuneous Cortex",
+    "mni": [
+      6.1,
+      -57.1,
+      32.6
+    ],
+    "atlas_overlap": 0.802
+  },
+  "22": {
+    "label": "R Subcallosal Cortex",
+    "mni": [
+      8.7,
+      28.6,
+      -21.6
+    ],
+    "atlas_overlap": 0.372
+  },
+  "23": {
+    "label": "R Lateral Occipital Cortex, inferior division",
+    "mni": [
+      46.3,
+      -72.1,
+      5.3
+    ],
+    "atlas_overlap": 0.861
+  },
+  "24": {
+    "label": "R Lateral Occipital Cortex, superior division",
+    "mni": [
+      47.3,
+      -62.2,
+      34.9
+    ],
+    "atlas_overlap": 0.695
+  },
+  "25": {
+    "label": "R Caudate",
+    "mni": [
+      13.1,
+      20.0,
+      2.2
+    ],
+    "atlas_overlap": 0.373
+  },
+  "26": {
+    "label": "R Temporal Pole",
+    "mni": [
+      48.2,
+      4.7,
+      -38.0
+    ],
+    "atlas_overlap": 0.408
+  },
+  "27": {
+    "label": "R Cingulate Gyrus, anterior division",
+    "mni": [
+      6.0,
+      11.4,
+      32.1
+    ],
+    "atlas_overlap": 0.639
+  },
+  "28": {
+    "label": "R Postcentral Gyrus",
+    "mni": [
+      45.1,
+      -18.4,
+      45.2
+    ],
+    "atlas_overlap": 0.707
+  },
+  "29": {
+    "label": "R Superior Parietal Lobule",
+    "mni": [
+      23.3,
+      -50.6,
+      68.4
+    ],
+    "atlas_overlap": 0.692
+  },
+  "30": {
+    "label": "R I-IV",
+    "mni": [
+      11.3,
+      -42.1,
+      -24.6
+    ],
+    "atlas_overlap": 0.405
+  },
+  "31": {
+    "label": "R VIIIa",
+    "mni": [
+      31.5,
+      -45.8,
+      -51.6
+    ],
+    "atlas_overlap": 0.416
+  },
+  "32": {
+    "label": "R Postcentral Gyrus",
+    "mni": [
+      18.3,
+      -34.4,
+      71.5
+    ],
+    "atlas_overlap": 0.687
+  },
+  "33": {
+    "label": "R Middle Temporal Gyrus, temporooccipital part",
+    "mni": [
+      64.6,
+      -39.2,
+      -7.1
+    ],
+    "atlas_overlap": 0.467
+  },
+  "34": {
+    "label": "R Precentral Gyrus",
+    "mni": [
+      53.9,
+      -3.5,
+      35.5
+    ],
+    "atlas_overlap": 0.68
+  },
+  "35": {
+    "label": "R Middle Temporal Gyrus, temporooccipital part",
+    "mni": [
+      55.5,
+      -56.3,
+      -4.8
+    ],
+    "atlas_overlap": 0.415
+  },
+  "36": {
+    "label": "R Lateral Occipital Cortex, superior division",
+    "mni": [
+      19.2,
+      -82.3,
+      40.0
+    ],
+    "atlas_overlap": 0.636
+  },
+  "37": {
+    "label": "R Frontal Pole",
+    "mni": [
+      14.0,
+      64.6,
+      1.5
+    ],
+    "atlas_overlap": 0.897
+  },
+  "38": {
+    "label": "R Crus II",
+    "mni": [
+      27.0,
+      -77.9,
+      -39.3
+    ],
+    "atlas_overlap": 0.617
+  },
+  "39": {
+    "label": "R Lateral Occipital Cortex, superior division",
+    "mni": [
+      42.1,
+      -75.6,
+      26.8
+    ],
+    "atlas_overlap": 0.998
+  },
+  "40": {
+    "label": "R Lateral Occipital Cortex, superior division",
+    "mni": [
+      31.6,
+      -70.7,
+      40.6
+    ],
+    "atlas_overlap": 0.99
+  },
+  "41": {
+    "label": "R Precuneous Cortex",
+    "mni": [
+      6.5,
+      -56.4,
+      56.0
+    ],
+    "atlas_overlap": 0.864
+  },
+  "42": {
+    "label": "R Hippocampus",
+    "mni": [
+      30.8,
+      -35.5,
+      -5.2
+    ],
+    "atlas_overlap": 0.296
+  },
+  "43": {
+    "label": "R Frontal Orbital Cortex",
+    "mni": [
+      35.8,
+      19.5,
+      -11.8
+    ],
+    "atlas_overlap": 0.56
+  },
+  "44": {
+    "label": "R Superior Temporal Gyrus, posterior division",
+    "mni": [
+      64.5,
+      -29.3,
+      9.2
+    ],
+    "atlas_overlap": 0.565
+  },
+  "45": {
+    "label": "R Postcentral Gyrus",
+    "mni": [
+      7.4,
+      -44.3,
+      70.2
+    ],
+    "atlas_overlap": 0.423
+  },
+  "46": {
+    "label": "R Frontal Pole",
+    "mni": [
+      14.6,
+      47.8,
+      40.1
+    ],
+    "atlas_overlap": 0.789
+  },
+  "47": {
+    "label": "R Cingulate Gyrus, posterior division",
+    "mni": [
+      5.8,
+      -42.7,
+      17.3
+    ],
+    "atlas_overlap": 0.551
+  },
+  "48": {
+    "label": "R Precuneous Cortex",
+    "mni": [
+      12.0,
+      -57.2,
+      14.3
+    ],
+    "atlas_overlap": 0.71
+  },
+  "49": {
+    "label": "R Brain-Stem",
+    "mni": [
+      7.2,
+      -37.3,
+      -47.9
+    ],
+    "atlas_overlap": 0.901
+  },
+  "50": {
+    "label": "R Postcentral Gyrus",
+    "mni": [
+      62.3,
+      -8.8,
+      22.3
+    ],
+    "atlas_overlap": 0.619
+  },
+  "51": {
+    "label": "R Middle Temporal Gyrus, posterior division",
+    "mni": [
+      59.2,
+      -15.4,
+      -9.4
+    ],
+    "atlas_overlap": 0.522
+  },
+  "52": {
+    "label": "R Caudate",
+    "mni": [
+      14.6,
+      1.8,
+      16.0
+    ],
+    "atlas_overlap": 0.472
+  },
+  "53": {
+    "label": "R Intracalcarine Cortex",
+    "mni": [
+      10.0,
+      -73.8,
+      9.6
+    ],
+    "atlas_overlap": 0.739
+  },
+  "54": {
+    "label": "R Cingulate Gyrus, anterior division",
+    "mni": [
+      8.1,
+      32.0,
+      18.1
+    ],
+    "atlas_overlap": 0.598
+  },
+  "55": {
+    "label": "R Precentral Gyrus",
+    "mni": [
+      8.8,
+      -31.3,
+      48.9
+    ],
+    "atlas_overlap": 0.301
+  },
+  "56": {
+    "label": "R Central Opercular Cortex",
+    "mni": [
+      58.1,
+      -12.4,
+      7.6
+    ],
+    "atlas_overlap": 0.388
+  },
+  "57": {
+    "label": "R Postcentral Gyrus",
+    "mni": [
+      42.2,
+      -29.0,
+      39.6
+    ],
+    "atlas_overlap": 0.329
+  },
+  "58": {
+    "label": "R Brain-Stem",
+    "mni": [
+      8.9,
+      -23.7,
+      -12.7
+    ],
+    "atlas_overlap": 0.433
+  },
+  "59": {
+    "label": "R Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)",
+    "mni": [
+      5.5,
+      7.9,
+      59.3
+    ],
+    "atlas_overlap": 0.506
+  },
+  "60": {
+    "label": "R Lateral Occipital Cortex, superior division",
+    "mni": [
+      21.4,
+      -70.7,
+      55.0
+    ],
+    "atlas_overlap": 0.923
+  },
+  "61": {
+    "label": "R VI",
+    "mni": [
+      33.2,
+      -54.5,
+      -30.9
+    ],
+    "atlas_overlap": 0.523
+  },
+  "62": {
+    "label": "R Superior Temporal Gyrus, posterior division",
+    "mni": [
+      52.2,
+      -31.7,
+      -1.3
+    ],
+    "atlas_overlap": 0.41
+  },
+  "63": {
+    "label": "R Middle Frontal Gyrus",
+    "mni": [
+      42.5,
+      9.4,
+      48.6
+    ],
+    "atlas_overlap": 0.873
+  },
+  "64": {
+    "label": "R Superior Frontal Gyrus",
+    "mni": [
+      17.6,
+      4.7,
+      65.7
+    ],
+    "atlas_overlap": 0.867
+  },
+  "65": {
+    "label": "R Frontal Medial Cortex",
+    "mni": [
+      6.9,
+      47.0,
+      -17.0
+    ],
+    "atlas_overlap": 0.676
+  },
+  "66": {
+    "label": "R Crus I",
+    "mni": [
+      47.2,
+      -50.0,
+      -43.2
+    ],
+    "atlas_overlap": 0.457
+  },
+  "67": {
+    "label": "R Frontal Pole",
+    "mni": [
+      32.8,
+      51.5,
+      11.9
+    ],
+    "atlas_overlap": 0.904
+  },
+  "68": {
+    "label": "R I-IV",
+    "mni": [
+      6.4,
+      -52.3,
+      -11.5
+    ],
+    "atlas_overlap": 0.459
+  },
+  "69": {
+    "label": "R Paracingulate Gyrus",
+    "mni": [
+      7.0,
+      46.6,
+      24.3
+    ],
+    "atlas_overlap": 0.6
+  },
+  "70": {
+    "label": "R Temporal Pole",
+    "mni": [
+      29.6,
+      5.2,
+      -41.5
+    ],
+    "atlas_overlap": 0.526
+  },
+  "71": {
+    "label": "R Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)",
+    "mni": [
+      7.1,
+      -8.4,
+      47.1
+    ],
+    "atlas_overlap": 0.363
+  },
+  "72": {
+    "label": "R Middle Frontal Gyrus",
+    "mni": [
+      36.6,
+      27.1,
+      43.3
+    ],
+    "atlas_overlap": 0.898
+  },
+  "73": {
+    "label": "R Crus I",
+    "mni": [
+      31.6,
+      -68.8,
+      -22.1
+    ],
+    "atlas_overlap": 0.409
+  },
+  "74": {
+    "label": "R Frontal Orbital Cortex",
+    "mni": [
+      18.9,
+      17.2,
+      -19.6
+    ],
+    "atlas_overlap": 0.693
+  },
+  "75": {
+    "label": "R Angular Gyrus",
+    "mni": [
+      57.9,
+      -48.5,
+      23.3
+    ],
+    "atlas_overlap": 0.739
+  },
+  "76": {
+    "label": "R VIIIa",
+    "mni": [
+      20.5,
+      -66.2,
+      -51.5
+    ],
+    "atlas_overlap": 0.487
+  },
+  "77": {
+    "label": "R Hippocampus",
+    "mni": [
+      28.3,
+      -16.9,
+      -18.3
+    ],
+    "atlas_overlap": 0.466
+  },
+  "78": {
+    "label": "R Frontal Orbital Cortex",
+    "mni": [
+      44.9,
+      28.9,
+      -16.8
+    ],
+    "atlas_overlap": 0.379
+  },
+  "79": {
+    "label": "R IX",
+    "mni": [
+      6.9,
+      -58.3,
+      -37.2
+    ],
+    "atlas_overlap": 0.298
+  },
+  "80": {
+    "label": "R Lateral Occipital Cortex, superior division",
+    "mni": [
+      20.8,
+      -60.3,
+      62.1
+    ],
+    "atlas_overlap": 0.719
+  },
+  "81": {
+    "label": "R Paracingulate Gyrus",
+    "mni": [
+      9.0,
+      47.4,
+      3.3
+    ],
+    "atlas_overlap": 0.486
+  },
+  "82": {
+    "label": "R Insular Cortex",
+    "mni": [
+      41.2,
+      7.1,
+      -0.1
+    ],
+    "atlas_overlap": 0.544
+  },
+  "83": {
+    "label": "R Superior Temporal Gyrus, anterior division",
+    "mni": [
+      59.5,
+      2.6,
+      -2.7
+    ],
+    "atlas_overlap": 0.242
+  },
+  "84": {
+    "label": "R Cuneal Cortex",
+    "mni": [
+      8.1,
+      -79.9,
+      26.7
+    ],
+    "atlas_overlap": 0.779
+  },
+  "85": {
+    "label": "R Middle Frontal Gyrus",
+    "mni": [
+      29.4,
+      -1.4,
+      54.5
+    ],
+    "atlas_overlap": 0.254
+  },
+  "86": {
+    "label": "R Crus I",
+    "mni": [
+      45.6,
+      -70.6,
+      -32.7
+    ],
+    "atlas_overlap": 0.871
+  },
+  "87": {
+    "label": "R Temporal Occipital Fusiform Cortex",
+    "mni": [
+      44.4,
+      -56.0,
+      -17.1
+    ],
+    "atlas_overlap": 0.448
+  },
+  "88": {
+    "label": "R Frontal Pole",
+    "mni": [
+      38.4,
+      36.7,
+      27.4
+    ],
+    "atlas_overlap": 0.573
+  },
+  "89": {
+    "label": "R Temporal Pole",
+    "mni": [
+      53.5,
+      5.9,
+      -20.0
+    ],
+    "atlas_overlap": 0.455
+  },
+  "90": {
+    "label": "R Inferior Temporal Gyrus, temporooccipital part",
+    "mni": [
+      56.4,
+      -46.6,
+      -22.5
+    ],
+    "atlas_overlap": 0.619
+  },
+  "91": {
+    "label": "R Frontal Operculum Cortex",
+    "mni": [
+      37.2,
+      22.5,
+      4.9
+    ],
+    "atlas_overlap": 0.378
+  },
+  "92": {
+    "label": "R Cingulate Gyrus, posterior division",
+    "mni": [
+      6.9,
+      -19.1,
+      30.8
+    ],
+    "atlas_overlap": 0.337
+  },
+  "93": {
+    "label": "R Central Opercular Cortex",
+    "mni": [
+      41.8,
+      -5.3,
+      12.1
+    ],
+    "atlas_overlap": 0.571
+  },
+  "94": {
+    "label": "R Angular Gyrus",
+    "mni": [
+      50.7,
+      -48.5,
+      43.0
+    ],
+    "atlas_overlap": 0.559
+  },
+  "95": {
+    "label": "R Angular Gyrus",
+    "mni": [
+      48.3,
+      -58.1,
+      14.6
+    ],
+    "atlas_overlap": 0.232
+  },
+  "96": {
+    "label": "R Occipital Pole",
+    "mni": [
+      22.3,
+      -92.2,
+      -10.2
+    ],
+    "atlas_overlap": 0.522
+  },
+  "97": {
+    "label": "R Temporal Occipital Fusiform Cortex",
+    "mni": [
+      25.7,
+      -48.6,
+      -14.4
+    ],
+    "atlas_overlap": 0.465
+  },
+  "98": {
+    "label": "R Putamen",
+    "mni": [
+      30.3,
+      -6.3,
+      -6.1
+    ],
+    "atlas_overlap": 0.379
+  },
+  "99": {
+    "label": "R Insular Cortex",
+    "mni": [
+      42.9,
+      -9.0,
+      -4.9
+    ],
+    "atlas_overlap": 0.403
+  },
+  "100": {
+    "label": "R Supramarginal Gyrus, posterior division",
+    "mni": [
+      48.4,
+      -35.3,
+      52.7
+    ],
+    "atlas_overlap": 0.305
+  },
+  "101": {
+    "label": "R Frontal Pole",
+    "mni": [
+      23.4,
+      31.5,
+      35.4
+    ],
+    "atlas_overlap": 0.256
+  },
+  "102": {
+    "label": "R Lateral Occipital Cortex, inferior division",
+    "mni": [
+      42.4,
+      -75.2,
+      -12.2
+    ],
+    "atlas_overlap": 0.782
+  },
+  "103": {
+    "label": "R Inferior Frontal Gyrus, pars triangularis",
+    "mni": [
+      54.2,
+      28.2,
+      -0.9
+    ],
+    "atlas_overlap": 0.41
+  },
+  "104": {
+    "label": "R VI",
+    "mni": [
+      11.9,
+      -67.2,
+      -22.8
+    ],
+    "atlas_overlap": 0.578
+  },
+  "105": {
+    "label": "R Precentral Gyrus",
+    "mni": [
+      7.1,
+      -16.0,
+      68.4
+    ],
+    "atlas_overlap": 0.528
+  },
+  "106": {
+    "label": "R Lateral Occipital Cortex, superior division",
+    "mni": [
+      27.1,
+      -84.4,
+      22.8
+    ],
+    "atlas_overlap": 0.617
+  },
+  "107": {
+    "label": "R Middle Frontal Gyrus",
+    "mni": [
+      51.9,
+      22.8,
+      27.4
+    ],
+    "atlas_overlap": 0.504
+  },
+  "108": {
+    "label": "R Occipital Fusiform Gyrus",
+    "mni": [
+      23.6,
+      -71.3,
+      -8.9
+    ],
+    "atlas_overlap": 0.635
+  },
+  "109": {
+    "label": "R Temporal Fusiform Cortex, posterior division",
+    "mni": [
+      41.8,
+      -31.5,
+      -23.6
+    ],
+    "atlas_overlap": 0.473
+  },
+  "110": {
+    "label": "R Crus I",
+    "mni": [
+      19.3,
+      -84.6,
+      -24.7
+    ],
+    "atlas_overlap": 0.57
+  },
+  "111": {
+    "label": "R Inferior Frontal Gyrus, pars opercularis",
+    "mni": [
+      54.6,
+      15.3,
+      9.1
+    ],
+    "atlas_overlap": 0.598
+  },
+  "112": {
+    "label": "R Temporal Fusiform Cortex, posterior division",
+    "mni": [
+      38.3,
+      -12.7,
+      -33.1
+    ],
+    "atlas_overlap": 0.336
+  },
+  "113": {
+    "label": "R VI",
+    "mni": [
+      28.6,
+      -34.7,
+      -27.5
+    ],
+    "atlas_overlap": 0.244
+  },
+  "114": {
+    "label": "R Shen parcel 114",
+    "mni": [
+      8.9,
+      3.7,
+      -8.8
+    ],
+    "atlas_overlap": 0.115
+  },
+  "115": {
+    "label": "R Brain-Stem",
+    "mni": [
+      8.4,
+      -21.5,
+      -34.6
+    ],
+    "atlas_overlap": 0.921
+  },
+  "116": {
+    "label": "R Precentral Gyrus",
+    "mni": [
+      40.4,
+      4.0,
+      32.8
+    ],
+    "atlas_overlap": 0.461
+  },
+  "117": {
+    "label": "R Lingual Gyrus",
+    "mni": [
+      14.0,
+      -59.6,
+      -4.9
+    ],
+    "atlas_overlap": 0.848
+  },
+  "118": {
+    "label": "R Thalamus",
+    "mni": [
+      15.9,
+      -31.5,
+      13.4
+    ],
+    "atlas_overlap": 0.4
+  },
+  "119": {
+    "label": "R Subcallosal Cortex",
+    "mni": [
+      5.9,
+      34.2,
+      -8.3
+    ],
+    "atlas_overlap": 0.257
+  },
+  "120": {
+    "label": "R Lateral Occipital Cortex, inferior division",
+    "mni": [
+      38.6,
+      -85.6,
+      3.9
+    ],
+    "atlas_overlap": 0.566
+  },
+  "121": {
+    "label": "R Occipital Pole",
+    "mni": [
+      24.7,
+      -96.8,
+      5.2
+    ],
+    "atlas_overlap": 0.924
+  },
+  "122": {
+    "label": "R Middle Temporal Gyrus, temporooccipital part",
+    "mni": [
+      55.0,
+      -45.0,
+      8.3
+    ],
+    "atlas_overlap": 0.6
+  },
+  "123": {
+    "label": "R Temporal Pole",
+    "mni": [
+      39.0,
+      18.2,
+      -32.3
+    ],
+    "atlas_overlap": 0.918
+  },
+  "124": {
+    "label": "R Middle Frontal Gyrus",
+    "mni": [
+      36.6,
+      16.9,
+      28.8
+    ],
+    "atlas_overlap": 0.442
+  },
+  "125": {
+    "label": "R Superior Parietal Lobule",
+    "mni": [
+      37.2,
+      -53.6,
+      49.1
+    ],
+    "atlas_overlap": 0.354
+  },
+  "126": {
+    "label": "R Crus II",
+    "mni": [
+      39.5,
+      -66.5,
+      -49.0
+    ],
+    "atlas_overlap": 0.447
+  },
+  "127": {
+    "label": "R Intracalcarine Cortex",
+    "mni": [
+      25.7,
+      -59.4,
+      6.6
+    ],
+    "atlas_overlap": 0.18
+  },
+  "128": {
+    "label": "R Putamen",
+    "mni": [
+      24.5,
+      8.4,
+      -2.2
+    ],
+    "atlas_overlap": 0.675
+  },
+  "129": {
+    "label": "R Frontal Pole",
+    "mni": [
+      43.8,
+      45.8,
+      -6.2
+    ],
+    "atlas_overlap": 0.935
+  },
+  "130": {
+    "label": "R Crus II",
+    "mni": [
+      9.8,
+      -81.6,
+      -36.6
+    ],
+    "atlas_overlap": 0.696
+  },
+  "131": {
+    "label": "R Frontal Pole",
+    "mni": [
+      14.0,
+      61.5,
+      19.4
+    ],
+    "atlas_overlap": 0.964
+  },
+  "132": {
+    "label": "R Precuneous Cortex",
+    "mni": [
+      17.3,
+      -65.6,
+      28.2
+    ],
+    "atlas_overlap": 0.586
+  },
+  "133": {
+    "label": "R Amygdala",
+    "mni": [
+      25.7,
+      0.8,
+      -23.4
+    ],
+    "atlas_overlap": 0.325
+  },
+  "134": {
+    "label": "R Frontal Pole",
+    "mni": [
+      27.0,
+      38.1,
+      -17.3
+    ],
+    "atlas_overlap": 0.71
+  },
+  "135": {
+    "label": "R Cingulate Gyrus, posterior division",
+    "mni": [
+      6.6,
+      -42.0,
+      38.5
+    ],
+    "atlas_overlap": 0.605
+  },
+  "136": {
+    "label": "R Lingual Gyrus",
+    "mni": [
+      14.9,
+      -42.7,
+      -1.4
+    ],
+    "atlas_overlap": 0.345
+  },
+  "137": {
+    "label": "R Frontal Pole",
+    "mni": [
+      25.2,
+      48.6,
+      27.3
+    ],
+    "atlas_overlap": 0.915
+  },
+  "138": {
+    "label": "R Paracingulate Gyrus",
+    "mni": [
+      6.3,
+      28.3,
+      39.9
+    ],
+    "atlas_overlap": 0.695
+  },
+  "139": {
+    "label": "R Precentral Gyrus",
+    "mni": [
+      43.6,
+      -8.0,
+      51.6
+    ],
+    "atlas_overlap": 0.857
+  },
+  "140": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -39.1,
+      43.1,
+      27.5
+    ],
+    "atlas_overlap": 0.761
+  },
+  "141": {
+    "label": "L IX",
+    "mni": [
+      -11.7,
+      -49.9,
+      -49.8
+    ],
+    "atlas_overlap": 0.468
+  },
+  "142": {
+    "label": "L Crus II",
+    "mni": [
+      -25.8,
+      -78.0,
+      -41.0
+    ],
+    "atlas_overlap": 0.754
+  },
+  "143": {
+    "label": "L Middle Frontal Gyrus",
+    "mni": [
+      -45.5,
+      26.9,
+      25.3
+    ],
+    "atlas_overlap": 0.587
+  },
+  "144": {
+    "label": "L Brain-Stem",
+    "mni": [
+      -5.0,
+      -23.0,
+      -16.1
+    ],
+    "atlas_overlap": 0.619
+  },
+  "145": {
+    "label": "L Inferior Frontal Gyrus, pars opercularis",
+    "mni": [
+      -53.6,
+      17.2,
+      13.4
+    ],
+    "atlas_overlap": 0.58
+  },
+  "146": {
+    "label": "L Precuneous Cortex",
+    "mni": [
+      -7.5,
+      -59.1,
+      58.0
+    ],
+    "atlas_overlap": 0.666
+  },
+  "147": {
+    "label": "L Middle Temporal Gyrus, temporooccipital part",
+    "mni": [
+      -56.0,
+      -58.5,
+      -8.2
+    ],
+    "atlas_overlap": 0.403
+  },
+  "148": {
+    "label": "L Postcentral Gyrus",
+    "mni": [
+      -39.9,
+      -26.1,
+      58.2
+    ],
+    "atlas_overlap": 0.732
+  },
+  "149": {
+    "label": "L Putamen",
+    "mni": [
+      -24.4,
+      6.4,
+      -1.5
+    ],
+    "atlas_overlap": 0.727
+  },
+  "150": {
+    "label": "L Crus I",
+    "mni": [
+      -35.9,
+      -80.0,
+      -28.9
+    ],
+    "atlas_overlap": 0.879
+  },
+  "151": {
+    "label": "L Shen parcel 151",
+    "mni": [
+      -10.0,
+      6.8,
+      -11.2
+    ],
+    "atlas_overlap": 0.105
+  },
+  "152": {
+    "label": "L Cingulate Gyrus, posterior division",
+    "mni": [
+      -4.9,
+      -18.1,
+      30.3
+    ],
+    "atlas_overlap": 0.254
+  },
+  "153": {
+    "label": "L Occipital Pole",
+    "mni": [
+      -20.0,
+      -94.6,
+      13.5
+    ],
+    "atlas_overlap": 0.756
+  },
+  "154": {
+    "label": "L Postcentral Gyrus",
+    "mni": [
+      -59.2,
+      -8.8,
+      28.5
+    ],
+    "atlas_overlap": 0.655
+  },
+  "155": {
+    "label": "L Thalamus",
+    "mni": [
+      -4.1,
+      -8.8,
+      5.6
+    ],
+    "atlas_overlap": 0.741
+  },
+  "156": {
+    "label": "L Intracalcarine Cortex",
+    "mni": [
+      -22.5,
+      -65.6,
+      7.7
+    ],
+    "atlas_overlap": 0.261
+  },
+  "157": {
+    "label": "L Superior Parietal Lobule",
+    "mni": [
+      -27.6,
+      -42.8,
+      57.4
+    ],
+    "atlas_overlap": 0.549
+  },
+  "158": {
+    "label": "L Brain-Stem",
+    "mni": [
+      -4.4,
+      -19.2,
+      -37.3
+    ],
+    "atlas_overlap": 0.827
+  },
+  "159": {
+    "label": "L Crus II",
+    "mni": [
+      -45.8,
+      -49.9,
+      -46.1
+    ],
+    "atlas_overlap": 0.268
+  },
+  "160": {
+    "label": "L Superior Parietal Lobule",
+    "mni": [
+      -34.8,
+      -51.8,
+      52.1
+    ],
+    "atlas_overlap": 0.783
+  },
+  "161": {
+    "label": "L Cingulate Gyrus, anterior division",
+    "mni": [
+      -3.7,
+      28.7,
+      15.6
+    ],
+    "atlas_overlap": 0.787
+  },
+  "162": {
+    "label": "L Crus I",
+    "mni": [
+      -48.0,
+      -61.2,
+      -32.5
+    ],
+    "atlas_overlap": 0.84
+  },
+  "163": {
+    "label": "L Frontal Orbital Cortex",
+    "mni": [
+      -24.7,
+      20.7,
+      -20.9
+    ],
+    "atlas_overlap": 0.924
+  },
+  "164": {
+    "label": "L Middle Frontal Gyrus",
+    "mni": [
+      -27.7,
+      35.6,
+      33.9
+    ],
+    "atlas_overlap": 0.406
+  },
+  "165": {
+    "label": "L Occipital Pole",
+    "mni": [
+      -3.9,
+      -94.1,
+      14.4
+    ],
+    "atlas_overlap": 0.822
+  },
+  "166": {
+    "label": "L Postcentral Gyrus",
+    "mni": [
+      -43.7,
+      -34.5,
+      47.2
+    ],
+    "atlas_overlap": 0.456
+  },
+  "167": {
+    "label": "L Thalamus",
+    "mni": [
+      -10.4,
+      -24.5,
+      -0.5
+    ],
+    "atlas_overlap": 0.662
+  },
+  "168": {
+    "label": "L Lingual Gyrus",
+    "mni": [
+      -6.2,
+      -82.6,
+      -1.8
+    ],
+    "atlas_overlap": 0.581
+  },
+  "169": {
+    "label": "L Frontal Orbital Cortex",
+    "mni": [
+      -33.0,
+      24.8,
+      2.5
+    ],
+    "atlas_overlap": 0.239
+  },
+  "170": {
+    "label": "L Subcallosal Cortex",
+    "mni": [
+      -7.0,
+      25.2,
+      -19.6
+    ],
+    "atlas_overlap": 0.522
+  },
+  "171": {
+    "label": "L Precuneous Cortex",
+    "mni": [
+      -8.4,
+      -58.4,
+      19.7
+    ],
+    "atlas_overlap": 0.778
+  },
+  "172": {
+    "label": "L Superior Frontal Gyrus",
+    "mni": [
+      -6.3,
+      7.7,
+      63.1
+    ],
+    "atlas_overlap": 0.467
+  },
+  "173": {
+    "label": "L Cingulate Gyrus, anterior division",
+    "mni": [
+      -5.5,
+      11.9,
+      38.6
+    ],
+    "atlas_overlap": 0.48
+  },
+  "174": {
+    "label": "L VIIIa",
+    "mni": [
+      -21.0,
+      -63.5,
+      -49.7
+    ],
+    "atlas_overlap": 0.415
+  },
+  "175": {
+    "label": "L I-IV",
+    "mni": [
+      -4.6,
+      -51.7,
+      -10.8
+    ],
+    "atlas_overlap": 0.486
+  },
+  "176": {
+    "label": "L Cingulate Gyrus, anterior division",
+    "mni": [
+      -4.8,
+      4.9,
+      25.4
+    ],
+    "atlas_overlap": 0.335
+  },
+  "177": {
+    "label": "L Middle Frontal Gyrus",
+    "mni": [
+      -41.7,
+      9.2,
+      33.1
+    ],
+    "atlas_overlap": 0.455
+  },
+  "178": {
+    "label": "L VI",
+    "mni": [
+      -20.7,
+      -53.2,
+      -20.5
+    ],
+    "atlas_overlap": 0.542
+  },
+  "179": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -44.8,
+      43.6,
+      -7.8
+    ],
+    "atlas_overlap": 0.883
+  },
+  "180": {
+    "label": "L Paracingulate Gyrus",
+    "mni": [
+      -6.5,
+      30.6,
+      31.7
+    ],
+    "atlas_overlap": 0.719
+  },
+  "181": {
+    "label": "L Temporal Pole",
+    "mni": [
+      -42.0,
+      13.7,
+      -32.7
+    ],
+    "atlas_overlap": 0.892
+  },
+  "182": {
+    "label": "L Paracingulate Gyrus",
+    "mni": [
+      -5.8,
+      44.8,
+      18.8
+    ],
+    "atlas_overlap": 0.718
+  },
+  "183": {
+    "label": "L Parietal Operculum Cortex",
+    "mni": [
+      -41.3,
+      -28.0,
+      13.9
+    ],
+    "atlas_overlap": 0.326
+  },
+  "184": {
+    "label": "L Occipital Pole",
+    "mni": [
+      -7.3,
+      -99.1,
+      -4.5
+    ],
+    "atlas_overlap": 0.923
+  },
+  "185": {
+    "label": "L Lateral Occipital Cortex, superior division",
+    "mni": [
+      -36.5,
+      -84.5,
+      11.9
+    ],
+    "atlas_overlap": 0.481
+  },
+  "186": {
+    "label": "L Precuneous Cortex",
+    "mni": [
+      -7.3,
+      -51.9,
+      37.6
+    ],
+    "atlas_overlap": 0.631
+  },
+  "187": {
+    "label": "L Superior Frontal Gyrus",
+    "mni": [
+      -3.9,
+      26.7,
+      52.6
+    ],
+    "atlas_overlap": 0.777
+  },
+  "188": {
+    "label": "L Frontal Medial Cortex",
+    "mni": [
+      -8.5,
+      46.0,
+      -19.8
+    ],
+    "atlas_overlap": 0.457
+  },
+  "189": {
+    "label": "L Frontal Orbital Cortex",
+    "mni": [
+      -44.7,
+      23.9,
+      -12.6
+    ],
+    "atlas_overlap": 0.612
+  },
+  "190": {
+    "label": "L Precuneous Cortex",
+    "mni": [
+      -13.8,
+      -71.5,
+      30.0
+    ],
+    "atlas_overlap": 0.559
+  },
+  "191": {
+    "label": "L Hippocampus",
+    "mni": [
+      -29.1,
+      -38.1,
+      -6.2
+    ],
+    "atlas_overlap": 0.226
+  },
+  "192": {
+    "label": "L Lateral Occipital Cortex, superior division",
+    "mni": [
+      -47.5,
+      -62.3,
+      29.7
+    ],
+    "atlas_overlap": 0.599
+  },
+  "193": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -32.1,
+      53.8,
+      -2.0
+    ],
+    "atlas_overlap": 0.871
+  },
+  "194": {
+    "label": "L Lateral Occipital Cortex, superior division",
+    "mni": [
+      -39.0,
+      -64.5,
+      47.6
+    ],
+    "atlas_overlap": 0.794
+  },
+  "195": {
+    "label": "L Supramarginal Gyrus, anterior division",
+    "mni": [
+      -58.6,
+      -30.3,
+      35.1
+    ],
+    "atlas_overlap": 0.839
+  },
+  "196": {
+    "label": "L IX",
+    "mni": [
+      -5.9,
+      -55.6,
+      -34.2
+    ],
+    "atlas_overlap": 0.257
+  },
+  "197": {
+    "label": "L Middle Frontal Gyrus",
+    "mni": [
+      -41.9,
+      1.9,
+      51.7
+    ],
+    "atlas_overlap": 0.546
+  },
+  "198": {
+    "label": "L Inferior Temporal Gyrus, anterior division",
+    "mni": [
+      -50.5,
+      -7.7,
+      -33.3
+    ],
+    "atlas_overlap": 0.328
+  },
+  "199": {
+    "label": "L Amygdala",
+    "mni": [
+      -23.3,
+      -2.0,
+      -21.5
+    ],
+    "atlas_overlap": 0.306
+  },
+  "200": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -16.7,
+      64.8,
+      4.9
+    ],
+    "atlas_overlap": 0.991
+  },
+  "201": {
+    "label": "L Inferior Temporal Gyrus, temporooccipital part",
+    "mni": [
+      -61.1,
+      -47.4,
+      -16.6
+    ],
+    "atlas_overlap": 0.341
+  },
+  "202": {
+    "label": "L Crus I",
+    "mni": [
+      -27.1,
+      -66.9,
+      -27.7
+    ],
+    "atlas_overlap": 0.491
+  },
+  "203": {
+    "label": "L Superior Frontal Gyrus",
+    "mni": [
+      -24.2,
+      8.0,
+      55.7
+    ],
+    "atlas_overlap": 0.445
+  },
+  "204": {
+    "label": "L Cingulate Gyrus, posterior division",
+    "mni": [
+      -7.0,
+      -43.5,
+      16.4
+    ],
+    "atlas_overlap": 0.372
+  },
+  "205": {
+    "label": "L Occipital Fusiform Gyrus",
+    "mni": [
+      -24.2,
+      -65.9,
+      -10.5
+    ],
+    "atlas_overlap": 0.413
+  },
+  "206": {
+    "label": "L Precentral Gyrus",
+    "mni": [
+      -55.2,
+      3.3,
+      23.5
+    ],
+    "atlas_overlap": 0.788
+  },
+  "207": {
+    "label": "L Insular Cortex",
+    "mni": [
+      -37.1,
+      -9.9,
+      -3.9
+    ],
+    "atlas_overlap": 0.415
+  },
+  "208": {
+    "label": "L Lingual Gyrus",
+    "mni": [
+      -16.9,
+      -48.2,
+      -1.9
+    ],
+    "atlas_overlap": 0.502
+  },
+  "209": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -27.7,
+      40.0,
+      -15.0
+    ],
+    "atlas_overlap": 0.645
+  },
+  "210": {
+    "label": "L Superior Temporal Gyrus, posterior division",
+    "mni": [
+      -58.4,
+      -26.0,
+      -0.8
+    ],
+    "atlas_overlap": 0.576
+  },
+  "211": {
+    "label": "L VIIIa",
+    "mni": [
+      -28.4,
+      -45.9,
+      -51.0
+    ],
+    "atlas_overlap": 0.461
+  },
+  "212": {
+    "label": "L Middle Temporal Gyrus, temporooccipital part",
+    "mni": [
+      -59.8,
+      -42.9,
+      3.1
+    ],
+    "atlas_overlap": 0.292
+  },
+  "213": {
+    "label": "L Temporal Fusiform Cortex, posterior division",
+    "mni": [
+      -32.7,
+      -13.2,
+      -32.2
+    ],
+    "atlas_overlap": 0.307
+  },
+  "214": {
+    "label": "L Lateral Occipital Cortex, superior division",
+    "mni": [
+      -27.1,
+      -80.2,
+      33.2
+    ],
+    "atlas_overlap": 0.915
+  },
+  "215": {
+    "label": "L Inferior Frontal Gyrus, pars triangularis",
+    "mni": [
+      -51.8,
+      31.8,
+      3.7
+    ],
+    "atlas_overlap": 0.661
+  },
+  "216": {
+    "label": "L Insular Cortex",
+    "mni": [
+      -36.8,
+      11.4,
+      -6.2
+    ],
+    "atlas_overlap": 0.746
+  },
+  "217": {
+    "label": "L Parahippocampal Gyrus, posterior division",
+    "mni": [
+      -23.0,
+      -31.4,
+      -23.0
+    ],
+    "atlas_overlap": 0.307
+  },
+  "218": {
+    "label": "L Central Opercular Cortex",
+    "mni": [
+      -58.2,
+      -9.8,
+      6.1
+    ],
+    "atlas_overlap": 0.301
+  },
+  "219": {
+    "label": "L Crus II",
+    "mni": [
+      -39.4,
+      -67.1,
+      -46.3
+    ],
+    "atlas_overlap": 0.545
+  },
+  "220": {
+    "label": "L Vermis VIIIa",
+    "mni": [
+      -6.0,
+      -70.3,
+      -36.1
+    ],
+    "atlas_overlap": 0.196
+  },
+  "221": {
+    "label": "L Supramarginal Gyrus, posterior division",
+    "mni": [
+      -51.0,
+      -47.0,
+      42.8
+    ],
+    "atlas_overlap": 0.547
+  },
+  "222": {
+    "label": "L Lateral Occipital Cortex, inferior division",
+    "mni": [
+      -47.0,
+      -69.9,
+      1.0
+    ],
+    "atlas_overlap": 0.877
+  },
+  "223": {
+    "label": "L Occipital Pole",
+    "mni": [
+      -10.5,
+      -87.8,
+      33.9
+    ],
+    "atlas_overlap": 0.359
+  },
+  "224": {
+    "label": "L Precuneous Cortex",
+    "mni": [
+      -9.0,
+      -42.6,
+      51.3
+    ],
+    "atlas_overlap": 0.541
+  },
+  "225": {
+    "label": "L Paracingulate Gyrus",
+    "mni": [
+      -7.3,
+      52.0,
+      1.7
+    ],
+    "atlas_overlap": 0.527
+  },
+  "226": {
+    "label": "L Middle Frontal Gyrus",
+    "mni": [
+      -39.1,
+      22.5,
+      46.1
+    ],
+    "atlas_overlap": 0.894
+  },
+  "227": {
+    "label": "L Lingual Gyrus",
+    "mni": [
+      -9.0,
+      -66.0,
+      4.2
+    ],
+    "atlas_overlap": 0.568
+  },
+  "228": {
+    "label": "L Superior Frontal Gyrus",
+    "mni": [
+      -16.1,
+      31.2,
+      52.7
+    ],
+    "atlas_overlap": 0.768
+  },
+  "229": {
+    "label": "L Middle Temporal Gyrus, temporooccipital part",
+    "mni": [
+      -51.8,
+      -57.6,
+      10.8
+    ],
+    "atlas_overlap": 0.38
+  },
+  "230": {
+    "label": "L Precentral Gyrus",
+    "mni": [
+      -8.9,
+      -24.7,
+      45.7
+    ],
+    "atlas_overlap": 0.439
+  },
+  "231": {
+    "label": "L VI",
+    "mni": [
+      -8.1,
+      -70.5,
+      -18.5
+    ],
+    "atlas_overlap": 0.591
+  },
+  "232": {
+    "label": "L Lateral Occipital Cortex, superior division",
+    "mni": [
+      -15.1,
+      -74.7,
+      51.4
+    ],
+    "atlas_overlap": 0.898
+  },
+  "233": {
+    "label": "L Thalamus",
+    "mni": [
+      -18.3,
+      -36.5,
+      13.0
+    ],
+    "atlas_overlap": 0.174
+  },
+  "234": {
+    "label": "L Middle Temporal Gyrus, anterior division",
+    "mni": [
+      -58.6,
+      -9.0,
+      -16.0
+    ],
+    "atlas_overlap": 0.358
+  },
+  "235": {
+    "label": "L Temporal Occipital Fusiform Cortex",
+    "mni": [
+      -42.1,
+      -53.9,
+      -17.4
+    ],
+    "atlas_overlap": 0.465
+  },
+  "236": {
+    "label": "L Occipital Fusiform Gyrus",
+    "mni": [
+      -18.7,
+      -86.2,
+      -15.9
+    ],
+    "atlas_overlap": 0.481
+  },
+  "237": {
+    "label": "L Temporal Pole",
+    "mni": [
+      -54.5,
+      3.8,
+      -1.3
+    ],
+    "atlas_overlap": 0.211
+  },
+  "238": {
+    "label": "L Middle Temporal Gyrus, posterior division",
+    "mni": [
+      -59.7,
+      -27.3,
+      -18.7
+    ],
+    "atlas_overlap": 0.462
+  },
+  "239": {
+    "label": "L Brain-Stem",
+    "mni": [
+      -7.3,
+      -33.7,
+      -38.7
+    ],
+    "atlas_overlap": 0.911
+  },
+  "240": {
+    "label": "L Lateral Occipital Cortex, superior division",
+    "mni": [
+      -21.4,
+      -60.0,
+      63.9
+    ],
+    "atlas_overlap": 0.496
+  },
+  "241": {
+    "label": "L Angular Gyrus",
+    "mni": [
+      -55.4,
+      -51.1,
+      24.7
+    ],
+    "atlas_overlap": 0.463
+  },
+  "242": {
+    "label": "L Precentral Gyrus",
+    "mni": [
+      -28.6,
+      -10.8,
+      60.3
+    ],
+    "atlas_overlap": 0.707
+  },
+  "243": {
+    "label": "L Temporal Fusiform Cortex, posterior division",
+    "mni": [
+      -44.7,
+      -36.4,
+      -23.4
+    ],
+    "atlas_overlap": 0.45
+  },
+  "244": {
+    "label": "L Temporal Pole",
+    "mni": [
+      -48.1,
+      4.7,
+      -17.8
+    ],
+    "atlas_overlap": 0.586
+  },
+  "245": {
+    "label": "L Parietal Operculum Cortex",
+    "mni": [
+      -56.9,
+      -38.8,
+      22.5
+    ],
+    "atlas_overlap": 0.322
+  },
+  "246": {
+    "label": "L Central Opercular Cortex",
+    "mni": [
+      -41.2,
+      -10.4,
+      11.7
+    ],
+    "atlas_overlap": 0.521
+  },
+  "247": {
+    "label": "L Lateral Occipital Cortex, inferior division",
+    "mni": [
+      -39.3,
+      -76.7,
+      -10.4
+    ],
+    "atlas_overlap": 0.61
+  },
+  "248": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -9.8,
+      47.3,
+      41.1
+    ],
+    "atlas_overlap": 0.601
+  },
+  "249": {
+    "label": "L Precuneous Cortex",
+    "mni": [
+      -3.8,
+      -71.0,
+      41.5
+    ],
+    "atlas_overlap": 0.973
+  },
+  "250": {
+    "label": "L Lateral Occipital Cortex, superior division",
+    "mni": [
+      -27.9,
+      -62.7,
+      38.3
+    ],
+    "atlas_overlap": 0.605
+  },
+  "251": {
+    "label": "L Superior Frontal Gyrus",
+    "mni": [
+      -21.8,
+      24.0,
+      43.7
+    ],
+    "atlas_overlap": 0.472
+  },
+  "252": {
+    "label": "L VI",
+    "mni": [
+      -34.3,
+      -44.6,
+      -31.9
+    ],
+    "atlas_overlap": 0.638
+  },
+  "253": {
+    "label": "L Precentral Gyrus",
+    "mni": [
+      -5.3,
+      -26.8,
+      65.1
+    ],
+    "atlas_overlap": 0.72
+  },
+  "254": {
+    "label": "L Postcentral Gyrus",
+    "mni": [
+      -50.6,
+      -20.5,
+      35.6
+    ],
+    "atlas_overlap": 0.746
+  },
+  "255": {
+    "label": "L Postcentral Gyrus",
+    "mni": [
+      -11.7,
+      -42.9,
+      71.6
+    ],
+    "atlas_overlap": 0.71
+  },
+  "256": {
+    "label": "L Crus II",
+    "mni": [
+      -11.5,
+      -84.3,
+      -31.4
+    ],
+    "atlas_overlap": 0.629
+  },
+  "257": {
+    "label": "L Occipital Pole",
+    "mni": [
+      -28.5,
+      -94.1,
+      -5.8
+    ],
+    "atlas_overlap": 0.68
+  },
+  "258": {
+    "label": "L Cingulate Gyrus, posterior division",
+    "mni": [
+      -4.7,
+      -35.6,
+      33.8
+    ],
+    "atlas_overlap": 0.776
+  },
+  "259": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -26.7,
+      50.5,
+      19.8
+    ],
+    "atlas_overlap": 0.945
+  },
+  "260": {
+    "label": "L Thalamus",
+    "mni": [
+      -15.2,
+      -15.5,
+      19.8
+    ],
+    "atlas_overlap": 0.349
+  },
+  "261": {
+    "label": "L I-IV",
+    "mni": [
+      -9.3,
+      -42.3,
+      -23.1
+    ],
+    "atlas_overlap": 0.5
+  },
+  "262": {
+    "label": "L Postcentral Gyrus",
+    "mni": [
+      -22.2,
+      -27.9,
+      66.1
+    ],
+    "atlas_overlap": 0.45
+  },
+  "263": {
+    "label": "L Caudate",
+    "mni": [
+      -10.7,
+      20.8,
+      0.3
+    ],
+    "atlas_overlap": 0.311
+  },
+  "264": {
+    "label": "L Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)",
+    "mni": [
+      -6.0,
+      -6.8,
+      49.4
+    ],
+    "atlas_overlap": 0.541
+  },
+  "265": {
+    "label": "L Temporal Pole",
+    "mni": [
+      -26.3,
+      7.4,
+      -38.6
+    ],
+    "atlas_overlap": 0.6
+  },
+  "266": {
+    "label": "L Hippocampus",
+    "mni": [
+      -28.7,
+      -18.7,
+      -15.2
+    ],
+    "atlas_overlap": 0.526
+  },
+  "267": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -9.7,
+      59.8,
+      23.5
+    ],
+    "atlas_overlap": 0.846
+  },
+  "268": {
+    "label": "L Planum Temporale",
+    "mni": [
+      -59.7,
+      -24.1,
+      15.4
+    ],
+    "atlas_overlap": 0.279
+  },
+  "269": {
+    "label": "L Central Opercular Cortex",
+    "mni": [
+      -37.3,
+      8.4,
+      9.8
+    ],
+    "atlas_overlap": 0.244
+  },
+  "270": {
+    "label": "L Cuneal Cortex",
+    "mni": [
+      -3.9,
+      -78.0,
+      18.1
+    ],
+    "atlas_overlap": 0.402
+  },
+  "271": {
+    "label": "L Paracingulate Gyrus",
+    "mni": [
+      -5.4,
+      36.8,
+      -7.8
+    ],
+    "atlas_overlap": 0.295
+  },
+  "272": {
+    "label": "L Brain-Stem",
+    "mni": [
+      -3.7,
+      -38.4,
+      -56.2
+    ],
+    "atlas_overlap": 0.984
+  },
+  "273": {
+    "label": "L Caudate",
+    "mni": [
+      -13.0,
+      9.1,
+      11.8
+    ],
+    "atlas_overlap": 0.685
+  },
+  "274": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -12.0,
+      60.9,
+      -12.4
+    ],
+    "atlas_overlap": 0.958
+  },
+  "275": {
+    "label": "L Lateral Occipital Cortex, superior division",
+    "mni": [
+      -41.8,
+      -73.7,
+      23.5
+    ],
+    "atlas_overlap": 0.855
+  },
+  "276": {
+    "label": "L Frontal Pole",
+    "mni": [
+      -41.4,
+      42.5,
+      10.9
+    ],
+    "atlas_overlap": 0.785
+  },
+  "277": {
+    "label": "L Superior Frontal Gyrus",
+    "mni": [
+      -13.4,
+      -7.4,
+      70.2
+    ],
+    "atlas_overlap": 0.505
+  },
+  "278": {
+    "label": "L Precentral Gyrus",
+    "mni": [
+      -45.6,
+      -9.8,
+      43.6
+    ],
+    "atlas_overlap": 0.782
+  }
+}

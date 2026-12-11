@@ -1,0 +1,20 @@
+{
+  "title": "Movie1 excerpt, Russ Leopold nonhuman primate movies",
+  "authors": [
+    "Brian E. Russ",
+    "David A. Leopold"
+  ],
+  "source_url": "https://zenodo.org/records/4623809",
+  "source_doi": "10.5281/zenodo.4623809",
+  "source_license": "CC BY 4.0",
+  "source_file": "Movie1.avi",
+  "source_file_md5": "efeab24caba9a245fe9ab58ace71e801",
+  "display_media_sha256": "512996e8494ebc38ac89d996d8899115509e70701ad45f4f7386e11f9248376b",
+  "display_transform": "First 24 seconds, deinterlaced one output frame per source frame, resized from anamorphic DV to 640 by 480 square pixels, and encoded as H.264. Playback timestamps start at the same source origin.",
+  "predictions": "../../research/natview/monkey1_0-150_tribe_pilot.npz",
+  "prediction_window_seconds": [
+    0,
+    24
+  ],
+  "matching": "The video-only TRIBE v2 pilot ran offline on the original AVI excerpt. The player shows the prediction associated with each playback time of the transcoded excerpt."
+}

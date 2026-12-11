@@ -1,0 +1,17 @@
+{
+  "source": "NATVIEW official sub-01 / monkey1 / run-01 non-GSR sm0 fMRI derivative and CBIG Schaefer 2mm 100/7 atlas",
+  "participant": "sub-01",
+  "run": 1,
+  "rows_matching_named_numeric_atlas_index": 100,
+  "n_parcels": 100,
+  "matching_time_series_pearson_r_min_med_max": [
+    0.9767554744450059,
+    0.9954175630436863,
+    0.9989253230209391
+  ],
+  "sha256": {
+    "sample_bold.tsv": "d1b2be87e39fd49c5e984a0b57664ef45cb4a2f20d837ec3768f42421c77a601",
+    "sub01_run1_filter_sm0_3mm.nii.gz": "0c67bbaf7d4bec45a937131ec3e059ed87612d141bc6582bba9a860ba8af6642",
+    "schaefer_vol2.nii.gz": "101cb2e643531826e5d52d35751f3cf7134c394b08b8ce0affa259a224350f67"
+  }
+}

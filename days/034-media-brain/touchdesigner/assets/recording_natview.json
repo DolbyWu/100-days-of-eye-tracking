@@ -1,0 +1,25 @@
+{
+  "primary": {
+    "endpoint": "Mean of the Schaefer visual-network parcel held-out Pearson correlations",
+    "pearson_r": {
+      "raw_tribe": 0.1752940732505218,
+      "calibrated_tribe": 0.12988146534204714,
+      "tribe_aligned_gaze": 0.12993475566238002,
+      "tribe_shifted_gaze": 0.07648333000905921
+    },
+    "aligned_vs_calibrated_r_delta": 5.3290320332882724e-05,
+    "aligned_vs_shifted_r_delta": 0.05345142565332081,
+    "aligned_vs_calibrated_bootstrap_ci95": [
+      -0.08078478525348783,
+      0.07371116632177682
+    ],
+    "aligned_vs_shifted_bootstrap_ci95": [
+      -0.04888450971381285,
+      0.15020656341331376
+    ],
+    "paired_both_controls_p": 0.4957168094396853,
+    "parcel_count": 17
+  },
+  "n_participants": 20,
+  "report": "../../research/natview/monkey1-heldout.json"
+}

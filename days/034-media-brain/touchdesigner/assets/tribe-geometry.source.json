@@ -1,0 +1,43 @@
+{
+  "template": "FreeSurfer fsaverage5, native pial surfaces, millimeter coordinates",
+  "atlas": "Desikan–Killiany aparc from the FreeSurfer fsaverage distribution",
+  "license": "../../licenses/FreeSurfer.txt",
+  "upstream_license": "https://surfer.nmr.mgh.harvard.edu/registration.html",
+  "template_documentation": "https://surfer.nmr.mgh.harvard.edu/fswiki/FsAverage",
+  "atlas_publication": "https://doi.org/10.1016/j.neuroimage.2006.01.021",
+  "nilearn_revision": "0073a0803abb74520942793e79641b5b2f06cf6b",
+  "nilearn_sources": {
+    "pial_left.gii.gz": {
+      "url": "https://raw.githubusercontent.com/nilearn/nilearn/0073a0803abb74520942793e79641b5b2f06cf6b/nilearn/datasets/data/fsaverage5/pial_left.gii.gz",
+      "sha256": "1e76fe43ac194c15fd272643f7ae7995621e2a496b3102b2d6175f0f8e6d7fc8"
+    },
+    "pial_right.gii.gz": {
+      "url": "https://raw.githubusercontent.com/nilearn/nilearn/0073a0803abb74520942793e79641b5b2f06cf6b/nilearn/datasets/data/fsaverage5/pial_right.gii.gz",
+      "sha256": "fdfae008bc10acf7cba82737ea5db9a7298948c41884a2d3330a785783a60a91"
+    },
+    "sphere_left.gii.gz": {
+      "url": "https://raw.githubusercontent.com/nilearn/nilearn/0073a0803abb74520942793e79641b5b2f06cf6b/nilearn/datasets/data/fsaverage5/sphere_left.gii.gz",
+      "sha256": "1047fe84e0055f40896afaba320edcc791e84f459daadc4b0002850baf8e79f3"
+    },
+    "sphere_right.gii.gz": {
+      "url": "https://raw.githubusercontent.com/nilearn/nilearn/0073a0803abb74520942793e79641b5b2f06cf6b/nilearn/datasets/data/fsaverage5/sphere_right.gii.gz",
+      "sha256": "08899ce6022b739ceb4e5f925e947a79041fc505007c46ace3454ad02587ea6b"
+    }
+  },
+  "high_resolution_source": "FreeSurfer fsaverage shipped in the public MNE sample dataset",
+  "high_resolution_files": {
+    "surf/lh.sphere": "fddcf0eeecc6e0f62142164f7c0ac24fda1f0be8cb653d3f037970184c5ba98f",
+    "label/lh.aparc.annot": "39b1acde9a32b4227631eb51cbcd8dff84e2138c57bf9f96d74026f2c17f1480",
+    "surf/rh.sphere": "fddcf0eeecc6e0f62142164f7c0ac24fda1f0be8cb653d3f037970184c5ba98f",
+    "label/rh.aparc.annot": "6a326aed325d313e6e0d10f67630efcd8d3b8343c50d3e108e005f626614badb"
+  },
+  "high_resolution_source_url": "https://mne.tools/stable/documentation/datasets.html#sample",
+  "modifications": "Pial geometry repackaged as float32 XYZ and int32 face indices with original ordering. The first 10,242 fsaverage sphere vertices exactly match the fsaverage5 sphere. Each pial face receives its majority aparc vertex label; all-different faces remain unassigned.",
+  "vertices_per_hemisphere": 10242,
+  "faces_per_hemisphere": 20480,
+  "model_output_order": "Native fsaverage5 vertices, left hemisphere then right.",
+  "output_sha256": {
+    "tribe-geometry.npz": "8c8619fa6d45267f89ff3e143e6cd15e9a4f6d8c523977ef4c3281e7436ea391",
+    "tribe-aparc.npz": "62a13918f93ae67539560e9e259075ed827d45a06619c70a421dfcc8effbb6a2"
+  }
+}

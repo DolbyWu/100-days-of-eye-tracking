@@ -1,0 +1,46 @@
+{
+  "source": "music-study.wav",
+  "duration_seconds": 12.0,
+  "audio_sha256": "f8b3e7d62c3dc04187e5541d8842bce31a25dbd93efa3fce2e62eecbd38c0e6c",
+  "model": "facebook/tribev2",
+  "configuration": "audio only, CPU, speech transcription skipped",
+  "signal": "Average-subject fsaverage5 cortical fMRI prediction (model units)",
+  "bold_target_offset_seconds": 5.0,
+  "axis_order": "time x fsaverage5 vertices, left 10242 then right 10242",
+  "timing": "Playback time is the start of the returned stimulus segment. The model was trained on fMRI targets offset by +5 s; a separate target timestamp is retained.",
+  "array_shape": [
+    12,
+    20484
+  ],
+  "playback_times_seconds": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0
+  ],
+  "weights": {
+    "tribe": {
+      "repository": "facebook/tribev2",
+      "revision": "f894e783020944dcd96e5568550afe2aa9743f9f",
+      "filename": "best.ckpt",
+      "sha256": "9c79ffff6b642b7b0c71d558c935fb3fa33f2788bfb509feead94fafbba2f321"
+    },
+    "audio": {
+      "repository": "facebook/w2v-bert-2.0",
+      "revision": "da985ba0987f70aaeb84a80f2851cfac8c697a7b",
+      "filename": "model.safetensors",
+      "sha256": "eb890c9660ed6e3414b6812e27257b8ce5454365d5490d3ad581ea60b93be043"
+    }
+  },
+  "audio_preprocessing": "Official NeuralSet Wav2VecBert repeats the trained inference pathway: stereo averaged to mono, resampled from 44,100 to 16,000 Hz, waveform normalized, feature layers extracted.",
+  "windowing": "Official 100-TR inference segment with padding. Retained only the 12 stimulus-aligned TRs whose starts fall inside playback duration.",
+  "predictions_sha256": "2224a595faae5a892923640b9c6d0c2d29c803ac2226e1df288db4279eac4700"
+}
