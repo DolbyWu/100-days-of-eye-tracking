@@ -30,10 +30,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 031 | The Invisible Reflex | [Open Day 031](days/031-the-invisible-reflex/) | [Watch video](https://youtu.be/MK35ZdpS2gw) · [Unity setup](days/031-the-invisible-reflex/#run-in-unity) |
 | 033 | Gaze into Tiny | [Open Day 033](days/033-gaze-into-tiny/) | [TouchDesigner setup](days/033-gaze-into-tiny/#run-on-a-mac) |
 | 034 | Media & Brain | [Open Day 034](days/034-media-brain/) | [TouchDesigner setup](days/034-media-brain/#run-on-a-mac) |
+| 035 | Triple Echo | [Open Day 035](days/035-triple-echo/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/035-triple-echo/) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 034 · Media & Brain
+## Latest — Day 035 · Triple Echo
+
+[![Recorded gaze over the original scene and nine overlapping silhouettes](days/035-triple-echo/cover.jpg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/035-triple-echo/)
+
+Follow the same gaze trace across a scene and three sets of generated silhouettes. [Play Day 035](https://dolbywu.github.io/100-days-of-eye-tracking/days/035-triple-echo/) · [Experiment notes](days/035-triple-echo/)
+
+## Day 034 · Media & Brain
 
 [![Day 034 TouchDesigner dashboard with synchronized video, eye measurements and a cortical prediction](days/034-media-brain/touchdesigner/preview.png)](days/034-media-brain/)
 
