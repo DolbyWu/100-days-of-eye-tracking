@@ -1,0 +1,2 @@
+KEMAR HRTF measurements by Bill Gardner and Keith Martin, MIT Media Laboratory, 1994. https://sound.media.mit.edu/resources/KEMAR/compact.zip
+Selected near-ear responses at approximately 60 degrees azimuth, elevations -40 to +70 degrees, mirrored for left/right, normalized and interpolated at runtime.

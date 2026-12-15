@@ -31,10 +31,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 033 | Gaze into Tiny | [Open Day 033](days/033-gaze-into-tiny/) | [TouchDesigner setup](days/033-gaze-into-tiny/#run-on-a-mac) |
 | 034 | Media & Brain | [Open Day 034](days/034-media-brain/) | [TouchDesigner setup](days/034-media-brain/#run-on-a-mac) |
 | 035 | Triple Echo | [Open Day 035](days/035-triple-echo/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/035-triple-echo/) |
+| 036 | The Hearing Brain | [Open Day 036](days/036-hearing-brain/) | [TouchDesigner setup](days/036-hearing-brain/#run-on-a-mac) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 035 · Triple Echo
+## Latest — Day 036 · The Hearing Brain
+
+[![Left and right auditory pathways inside a mirrored skull](days/036-hearing-brain/cover.png)](days/036-hearing-brain/)
+
+Raise one hand to open its audio channel. Move closer to get louder, then use both hands to explore the skull. [Open Day 036](days/036-hearing-brain/) · [Record with stereo sound](days/036-hearing-brain/#record-video-with-stereo-audio)
+
+## Day 035 · Triple Echo
 
 [![Recorded gaze over the original scene and nine overlapping silhouettes](days/035-triple-echo/cover.jpg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/035-triple-echo/)
 
