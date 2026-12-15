@@ -1,0 +1,180 @@
+{
+  "frontal": {
+    "offset": [
+      0,
+      0.43,
+      0.43
+    ],
+    "triangles": 7776,
+    "objects": [
+      "Frontal bone"
+    ]
+  },
+  "occipital": {
+    "offset": [
+      0,
+      -0.1,
+      -0.74
+    ],
+    "triangles": 7531,
+    "objects": [
+      "Occipital bone"
+    ]
+  },
+  "base": {
+    "offset": [
+      0,
+      -0.42,
+      -0.32
+    ],
+    "triangles": 11523,
+    "objects": [
+      "Ethmoid bone",
+      "Sphenoid bone"
+    ]
+  },
+  "nose": {
+    "offset": [
+      0,
+      0.02,
+      0.63
+    ],
+    "triangles": 1606,
+    "objects": [
+      "Nasal bone.l",
+      "Nasal bone.r",
+      "Vomer"
+    ]
+  },
+  "mandible": {
+    "offset": [
+      0,
+      -0.73,
+      0.19
+    ],
+    "triangles": 42610,
+    "objects": [
+      "Mandible",
+      "Lower canine.l",
+      "Lower canine.r",
+      "Lower first molar tooth.l",
+      "Lower first molar tooth.r",
+      "Lower first premolar.l",
+      "Lower first premolar.r",
+      "Lower lateral incisor.l",
+      "Lower lateral incisor.r",
+      "Lower medial incisor.l",
+      "Lower medial incisor.r",
+      "Lower second molar tooth.l",
+      "Lower second molar tooth.r",
+      "Lower second premolar.l",
+      "Lower second premolar.r"
+    ]
+  },
+  "parietal_l": {
+    "offset": [
+      0.52,
+      0.52,
+      -0.12
+    ],
+    "triangles": 6886,
+    "objects": [
+      "Parietal bone.l"
+    ]
+  },
+  "temporal_l": {
+    "offset": [
+      0.68,
+      -0.13,
+      -0.27
+    ],
+    "triangles": 14094,
+    "objects": [
+      "Temporal bone.l"
+    ]
+  },
+  "cheek_l": {
+    "offset": [
+      0.62,
+      0.03,
+      0.33
+    ],
+    "triangles": 1916,
+    "objects": [
+      "Zygomatic bone.l",
+      "Lacrimal bone.l"
+    ]
+  },
+  "maxilla_l": {
+    "offset": [
+      0.38,
+      -0.4,
+      0.44
+    ],
+    "triangles": 17808,
+    "objects": [
+      "Maxilla.l",
+      "Palatine bone.l",
+      "Upper canine.l",
+      "Upper first molar tooth.l",
+      "Upper first premolar.l",
+      "Upper lateral incisor.l",
+      "Upper medial incisor.l",
+      "Upper second molar tooth.l",
+      "Upper second premolar.l"
+    ]
+  },
+  "parietal_r": {
+    "offset": [
+      -0.52,
+      0.52,
+      -0.12
+    ],
+    "triangles": 6780,
+    "objects": [
+      "Parietal bone.r"
+    ]
+  },
+  "temporal_r": {
+    "offset": [
+      -0.68,
+      -0.13,
+      -0.27
+    ],
+    "triangles": 14094,
+    "objects": [
+      "Temporal bone.r"
+    ]
+  },
+  "cheek_r": {
+    "offset": [
+      -0.62,
+      0.03,
+      0.33
+    ],
+    "triangles": 1916,
+    "objects": [
+      "Zygomatic bone.r",
+      "Lacrimal bone.r"
+    ]
+  },
+  "maxilla_r": {
+    "offset": [
+      -0.38,
+      -0.4,
+      0.44
+    ],
+    "triangles": 17808,
+    "objects": [
+      "Maxilla.r",
+      "Palatine bone.r",
+      "Upper canine.r",
+      "Upper first molar tooth.r",
+      "Upper first premolar.r",
+      "Upper lateral incisor.r",
+      "Upper medial incisor.r",
+      "Upper second molar tooth.r",
+      "Upper second premolar.r"
+    ]
+  }
+}

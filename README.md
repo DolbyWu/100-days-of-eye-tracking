@@ -32,10 +32,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 034 | Media & Brain | [Open Day 034](days/034-media-brain/) | [TouchDesigner setup](days/034-media-brain/#run-on-a-mac) |
 | 035 | Triple Echo | [Open Day 035](days/035-triple-echo/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/035-triple-echo/) |
 | 036 | The Hearing Brain | [Open Day 036](days/036-hearing-brain/) | [TouchDesigner setup](days/036-hearing-brain/#run-on-a-mac) |
+| 037 | Spatial Hearing | [Open Day 037](days/037-spatial-hearing/) | [Stereo demo](days/037-spatial-hearing/media/demo.mp4) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 036 · The Hearing Brain
+## Latest — Day 037 · Spatial Hearing
+
+[![Spatial hearing in TouchDesigner](days/037-spatial-hearing/cover.png)](days/037-spatial-hearing/)
+
+Move a fingertip to place a sound, then double blink to capture its colored auditory pathways. [Open Day 037](days/037-spatial-hearing/) · [Stereo demo](days/037-spatial-hearing/media/demo.mp4)
+
+## Day 036 · The Hearing Brain
 
 [![Left and right auditory pathways inside a mirrored skull](days/036-hearing-brain/cover.png)](days/036-hearing-brain/)
 
