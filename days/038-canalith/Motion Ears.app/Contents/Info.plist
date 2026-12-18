@@ -1,0 +1,1 @@
+<plist version="1.0"><dict><key>CFBundleExecutable</key><string>MotionEars</string><key>CFBundleIdentifier</key><string>local.day38.Vestibular</string><key>CFBundleName</key><string>Motion Ears</string><key>CFBundlePackageType</key><string>APPL</string><key>NSMotionUsageDescription</key><string>用耳机姿态控制 Day 38 前庭模拟。</string><key>LSUIElement</key><true/></dict></plist>

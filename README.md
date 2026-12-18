@@ -33,10 +33,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 035 | Triple Echo | [Open Day 035](days/035-triple-echo/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/035-triple-echo/) |
 | 036 | The Hearing Brain | [Open Day 036](days/036-hearing-brain/) | [TouchDesigner setup](days/036-hearing-brain/#run-on-a-mac) |
 | 037 | Spatial Hearing | [Open Day 037](days/037-spatial-hearing/) | [Stereo demo](days/037-spatial-hearing/media/demo.mp4) |
+| 038 | Epley Maneuver Illustration | [Open Day 038](days/038-canalith/) | [Gesture demo](days/038-canalith/media/follow.mp4) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 037 · Spatial Hearing
+## Latest — Day 038 · Epley Maneuver Illustration
+
+[![Hand-guided vestibular simulation](days/038-canalith/cover.png)](days/038-canalith/)
+
+Guide a 3D skull through five illustrated poses, one hand gesture at a time. Watch the particles settle in the utricle. This is a simulation for visualization only. [Open Day 038](days/038-canalith/) · [Gesture demo](days/038-canalith/media/follow.mp4)
+
+## Day 037 · Spatial Hearing
 
 [![Spatial hearing in TouchDesigner](days/037-spatial-hearing/cover.png)](days/037-spatial-hearing/)
 

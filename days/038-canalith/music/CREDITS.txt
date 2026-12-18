@@ -1,0 +1,4 @@
+Soundtrack: "EDM Detection Mode" Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500026
+Licensed under Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+Loudness normalized, decoded to stereo PCM. Playback starts at 02:15, loops and applies hand-controlled gain and filtering.

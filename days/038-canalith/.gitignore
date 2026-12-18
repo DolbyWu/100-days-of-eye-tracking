@@ -1,0 +1,9 @@
+*.mov
+*.mp4
+*.1.toe
+*.2.toe
+exports/
+__pycache__/
+.DS_Store
+Motion Ears.app/Contents/MacOS/
+Motion Ears.app/Contents/_CodeSignature/
