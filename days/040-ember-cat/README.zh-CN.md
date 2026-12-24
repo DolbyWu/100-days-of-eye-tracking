@@ -1,5 +1,9 @@
 # Day 040 · Ember Cat 火花猫
 
+[**在线体验 WebGPU 版**](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/)
+
+使用支持 WebGPU 的浏览器打开。鼠标悬停可扫描，拖动旋转，滚轮缩放。点击 Enable camera 后，保持头部稳定，依次注视五个橙色圆点。校准成功后，摄像头会根据虹膜位置估算注视区域。左手开合控制粒子，右手转腕切换视图、捏合拖动调整视角。可跳过眼动校准，只用手势和鼠标。网页无需 Neon，眼动为模拟效果，摄像头画面在浏览器本地处理。
+
 [English](README.md) · [实验过程图集](README.md#earlier-experiments)
 
 一只橘白猫低头进食，再抬起头。你可以把时间停在这一刻，绕到它背后，也可以张开手，让它的毛发像余烬一样从背上升起。眼睛看向胸口，毛色仍然隐约可见，蓝色的肋骨点云从下面浮现。

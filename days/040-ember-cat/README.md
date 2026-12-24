@@ -1,5 +1,9 @@
 # Day 040 · Ember Cat
 
+[**Play in your browser · WebGPU**](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) · [Web controls and privacy](demo/README.md)
+
+Use the mouse or opt into five-point webcam gaze simulation and hand control. No Neon hardware is required for the web edition.
+
 **What happens if you can lift the fur off a moving cat with one hand and look through it with your eyes?**
 
 A five-second 4D Gaussian splat capture plays on a Mac. Open your left hand and the cat’s orange and white coat rises into a cloud of embers. Close it and the same points settle back onto the moving animal. Look at the ribs or the skull to reveal a blue skeletal illustration beneath the fur.
