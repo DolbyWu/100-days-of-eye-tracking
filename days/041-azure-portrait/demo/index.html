@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Azure Portrait · 041 — 100 Days of Eye Tracking</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="camera" viewBox="0 0 24 24">
+        <rect x="2" y="6" width="14" height="12" rx="3" />
+        <path d="m16 10 6-3v10l-6-3Z" />
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5" />
+      </symbol>
+      <symbol id="reset" viewBox="0 0 24 24">
+        <path d="M4 10a8.3 8.3 0 1 1 .7 6M4 4v6h6" />
+      </symbol>
+      <symbol id="start" viewBox="0 0 24 24">
+        <path d="M7 4v16l13-8Z" fill="currentColor" />
+      </symbol>
+      <symbol id="stop" viewBox="0 0 24 24">
+        <path stroke-width="3.5" d="M8 5v14M16 5v14" />
+      </symbol>
+      <symbol id="eye" viewBox="0 0 24 24">
+        <path d="M1 12Q12-3 23 12 12 27 1 12Z" />
+        <circle cx="12" cy="12" r="3" />
+      </symbol>
+    </svg>
+    <header>
+      <div class="brand">
+        <canvas id="emblem" width="90" height="90"></canvas>
+        <h1>Azure Portrait</h1>
+        <span class="number">DAY 041</span>
+      </div>
+      <nav>
+        <button id="how">Guide</button
+        ><button id="full" aria-label="Toggle fullscreen">
+          <svg><use href="#expand" /></svg></button
+        ><button id="cam">
+          <svg><use href="#camera" /></svg><span>Enable camera</span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <canvas
+        id="scene"
+        aria-label="Interactive four-dimensional Gaussian portrait"
+      ></canvas
+      ><canvas id="bones"></canvas>
+      <div id="load"><b>Loading splats</b> <span>0%</span></div>
+      <section id="modes" aria-label="Rendering mode">
+        <h2>View mode</h2>
+      </section>
+      <div id="readout">
+        <span id="device">● &nbsp; WEBGPU</span><br />1,659,615 SPLATS
+      </div>
+      <div id="tracker" hidden>
+        <video playsinline muted></video><span id="tracking"></span
+        ><button id="recal">Recalibrate</button>
+      </div>
+      <div id="hint">
+        Drag to orbit <i></i> Scroll to zoom <i></i> Hover to scan
+      </div>
+    </main>
+    <footer>
+      <div class="timeline">
+        <button id="play" aria-label="Pause animation">
+          <svg><use href="#stop" /></svg></button
+        ><output id="seconds">0.00</output
+        ><input
+          type="range"
+          id="time"
+          aria-label="Time in seconds"
+          min="0"
+          max="5"
+          step=".001"
+          value="0"
+        /><span>5.00s</span>
+      </div>
+      <label class="lift" for="lift"
+        >Disperse
+        <input type="range" id="lift" min="0" max="100" value="0" /><output
+          id="amount"
+          >0%</output
+        ></label
+      >
+      <button id="xray" aria-pressed="true">
+        <svg><use href="#eye" /></svg> X-ray
+      </button>
+      <button id="restore" aria-label="Reset scene" title="Reset scene (R)">
+        <svg><use href="#reset" /></svg>
+      </button>
+    </footer>
+    <dialog id="help">
+      <button class="close" aria-label="Close">×</button>
+      <h2>DAY 041 &nbsp; / &nbsp; FIELD GUIDE</h2>
+      <h3>Explore Azure Portrait</h3>
+      <p>
+        Watch the face turn, pause with Space and drag around the frozen
+        pose. Choose a view or press 1–7. Scroll or pinch the screen to zoom. R
+        resets the scene.
+      </p>
+      <h4>Reveal the skeleton</h4>
+      <p>
+        Hover or touch the face. On camera, look at each calibration target while
+        keeping your head still. The blue points follow an approximate gaze
+        position. The skeleton is an artistic illustration.
+      </p>
+      <label
+        >Scan radius
+        <input id="radius" type="range" min="7" max="28" value="16"
+      /></label>
+      <h4>Steer the cloud</h4>
+      <p>
+        Slide Disperse, then move the pointer. On camera, open your left fist
+        slowly and move your palm. Close it to restore the portrait.
+      </p>
+      <h4>Change the view</h4>
+      <p>
+        Roll your open right palm 15° per view. Pinch thumb and index and drag
+        to orbit. Move closer to zoom in or farther away to zoom out. Release to hold.
+      </p>
+      <label
+        >Orbit sensitivity
+        <input id="gain" type="range" min="25" max="250" value="175"
+      /></label>
+      <p class="note">
+        Camera is optional. MediaPipe loads on demand. Frames stay in your
+        browser. No recording. Use good light, remove glare and recalibrate
+        after moving.
+      </p>
+      <p class="note">
+        Illustrated anatomy adapted from Z-Anatomy ·
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ·
+        Cropped, packed and stylized.
+        <a
+          href="https://github.com/DolbyWu/100-days-of-eye-tracking/tree/main/days/041-azure-portrait"
+          >Source &amp; credits ↗</a
+        >
+      </p>
+    </dialog>
+    <div id="cal" hidden>
+      <div id="target"></div>
+      <p id="prompt"></p>
+      <button id="skip">Skip gaze · Hands only</button>
+    </div>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="app.js?v=2"></script>
+  </body>
+</html>

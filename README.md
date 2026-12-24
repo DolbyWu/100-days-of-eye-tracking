@@ -35,10 +35,19 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 037 | Spatial Hearing | [Open Day 037](days/037-spatial-hearing/) | [Stereo demo](days/037-spatial-hearing/media/demo.mp4) |
 | 038 | Epley Maneuver Illustration | [Open Day 038](days/038-canalith/) | [Gesture demo](days/038-canalith/media/follow.mp4) |
 | 040 | Ember Cat · 4D Gaussian Splatting | [English](days/040-ember-cat/) · [中文](days/040-ember-cat/README.zh-CN.md) | [▶ Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) |
+| 041 | Azure Portrait · 4D Gaussian Splatting | [English](days/041-azure-portrait/) · [中文](days/041-azure-portrait/README.zh-CN.md) | [▶ Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/041-azure-portrait/demo/) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 040 · Ember Cat
+## Latest — Day 041 · Azure Portrait
+
+[![Play Azure Portrait](days/041-azure-portrait/media/play.svg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/041-azure-portrait/demo/)
+
+[![Gaze reveals a point-cloud skull](days/041-azure-portrait/media/web.jpg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/041-azure-portrait/demo/)
+
+Scan a moving face with your gaze, disperse it into blue particles and pinch to orbit or zoom. [Play in WebGPU](https://dolbywu.github.io/100-days-of-eye-tracking/days/041-azure-portrait/demo/) · [Unity and assets](days/041-azure-portrait/) · [中文说明](days/041-azure-portrait/README.zh-CN.md)
+
+## Day 040 · Ember Cat
 
 [![Play Ember Cat · WebGPU](days/040-ember-cat/media/play.svg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/)
 
