@@ -1,4 +1,4 @@
-# Day 004 · Ember Cat
+# Day 040 · Ember Cat
 
 **What happens if you can lift the fur off a moving cat with one hand and look through it with your eyes?**
 

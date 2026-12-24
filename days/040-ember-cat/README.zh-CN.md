@@ -1,4 +1,4 @@
-# Day 004 · Ember Cat 火花猫
+# Day 040 · Ember Cat 火花猫
 
 [English](README.md) · [实验过程图集](README.md#earlier-experiments)
 

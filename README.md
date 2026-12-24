@@ -7,7 +7,6 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | Day | Work | Code and notes | Try it |
 | --- | --- | --- | --- |
 | 004 | Blink Bloom | [Open Day 004](days/004-blink-bloom/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/004-blink-bloom/demo/) |
-| 004 | Ember Cat · 4D Gaussian Splatting | [English](days/004-ember-cat/) · [中文](days/004-ember-cat/README.zh-CN.md) | [Gesture and gaze gallery](days/004-ember-cat/#seven-ways-to-see-the-same-cat) |
 | 005 | Golden Colonies | [Open Day 005](days/005-golden-colonies/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/005-golden-colonies/demo/) |
 | 006 | Green Neural Touch | [Open Day 006](days/006-green-neural-touch/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/006-green-neural-touch/demo/) |
 | 007 | Glass Crawler | [Open Day 007](days/007-glass-crawler/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/007-glass-crawler/demo/) |
@@ -35,10 +34,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 036 | The Hearing Brain | [Open Day 036](days/036-hearing-brain/) | [TouchDesigner setup](days/036-hearing-brain/#run-on-a-mac) |
 | 037 | Spatial Hearing | [Open Day 037](days/037-spatial-hearing/) | [Stereo demo](days/037-spatial-hearing/media/demo.mp4) |
 | 038 | Epley Maneuver Illustration | [Open Day 038](days/038-canalith/) | [Gesture demo](days/038-canalith/media/follow.mp4) |
+| 040 | Ember Cat · 4D Gaussian Splatting | [English](days/040-ember-cat/) · [中文](days/040-ember-cat/README.zh-CN.md) | [Gesture and gaze gallery](days/040-ember-cat/#seven-ways-to-see-the-same-cat) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
-## Latest — Day 038 · Epley Maneuver Illustration
+## Latest — Day 040 · Ember Cat
+
+[![A cat turns into golden splats and reveals a blue skeleton under gaze](days/040-ember-cat/media/Lift-preview.jpg)](days/040-ember-cat/)
+
+Lift the coat into embers with the left hand, roll the right wrist through seven views, and scan the moving cat with Neon. [Unity project and controls](days/040-ember-cat/) · [中文说明](days/040-ember-cat/README.zh-CN.md)
+
+## Day 038 · Epley Maneuver Illustration
 
 [![Hand-guided vestibular simulation](days/038-canalith/cover.png)](days/038-canalith/)
 
@@ -242,12 +248,6 @@ Made in our **Eye5.js / Donut MIDI Workshop Editor**, Golden Colonies turns gaze
 4. For live blinks, capture a two-second open-eye reference. See each day's requirements and controls.
 
 The mouse playgrounds run directly in the browser. Live eye tracking requires the Workshop and its local Neon connector. Device and visual-verification limits are documented per work.
-
-## Day 004 · Ember Cat
-
-[![A cat turns into golden splats and reveals a blue skeleton under gaze](days/004-ember-cat/media/Lift-preview.jpg)](days/004-ember-cat/)
-
-Lift the coat into embers with the left hand, roll the right wrist through seven views, and scan the moving cat with Neon. [Unity project and controls](days/004-ember-cat/) · [中文说明](days/004-ember-cat/README.zh-CN.md)
 
 ## Day 004 video and gallery
 
