@@ -535,3 +535,4 @@ dialog label {
     width: 19px;
   }
 }
+dialog summary { color: var(--gold); cursor: pointer; margin: 15px 0; }

@@ -1,20 +1,38 @@
 # Day 040 · Ember Cat
 
-[**Play in your browser · WebGPU**](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) · [Web controls and privacy](demo/README.md)
+[![Play Ember Cat · WebGPU](media/play.svg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/)
 
-Use the mouse or opt into five-point webcam gaze simulation and hand control. No Neon hardware is required for the web edition.
+[**Play in the browser ↗**](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) · [中文说明](README.zh-CN.md) · [Unity on macOS](#run-on-macos) · [Gallery](#earlier-experiments)
 
-**What happens if you can lift the fur off a moving cat with one hand and look through it with your eyes?**
+[![Play Ember Cat in your browser](media/web-player.png)](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/)
 
-A five-second 4D Gaussian splat capture plays on a Mac. Open your left hand and the cat’s orange and white coat rises into a cloud of embers. Close it and the same points settle back onto the moving animal. Look at the ribs or the skull to reveal a blue skeletal illustration beneath the fur.
+## Play in the browser
 
-[中文说明](README.zh-CN.md) · [Run on macOS](#run-on-macos) · [How it works](#how-it-works) · [Earlier experiments](#earlier-experiments)
+Use a WebGPU-capable browser with hardware acceleration. Allow the first **22 MB** download to finish. The five-second capture loops automatically. No installation, camera or Neon glasses are required.
 
-![The coat lifts in stages, curls into amber clouds, then reveals blue skeletal points at the gaze position](media/Lift-preview.jpg)
+| Try this | What happens |
+| --- | --- |
+| Hover over the chest or touch the cat | **X-ray** reveals blue skeletal points. Toggle it in the bottom bar. |
+| Drag, then scroll or pinch the screen | Orbit and zoom. Pause and drag the timeline to study one pose. |
+| Raise **Disperse** slowly and move the pointer | The coat lifts and follows the pointer. Return to 0% to gather it. |
+| Choose **Motion** as the head rises | Faster points glow yellow. Try the other six views or press 1–7. |
+
+### Optional webcam controls
+
+1. Choose **Enable camera** and allow access. Face the camera in even light. Keep your head still and look at each of five amber dots until it moves. No clicks are needed.
+2. Look from the chest to the face. If the scan drifts, choose **Recalibrate**. **Skip gaze · Hands only** keeps hand tracking and lets the pointer scan instead.
+3. Open your left hand to disperse the coat. Move the palm to steer, then close your fist to gather. Roll your open right palm 15° per view. Pinch your right thumb and index finger and drag to orbit. Release to hold.
+4. Open **Guide** to adjust **Scan radius** and **Orbit sensitivity**. Use **Stop camera** to release the camera or **R** to reset the scene.
+
+Webcam gaze is an estimate. Frames stay in the browser. Models load on demand. If permission is denied, you can still play with the pointer. [Web implementation and privacy](demo/README.md)
+
+## From fur to embers
+
+[![Particle and skeletal scan gallery](media/Lift-preview.jpg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/)
 
 *Read the first two rows left to right. The bottom row compares a rib scan, a skull scan and the unmodified coat. These are Unity captures with simulated control input.*
 
-## Try it in 30 seconds
+## Unity controls with Neon
 
 1. Keep the left fist closed. Look at the cat’s chest, then its face. Only the area around your gaze reveals blue points. Looking away restores the coat.
 2. Open the left hand slowly. Watch the back release first. Move your palm sideways to carry the cloud, then close your hand.

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="48" viewBox="0 0 222 48" role="img" aria-label="Play · WebGPU">
+<rect width="222" height="48" rx="12" fill="#ffb66b"/>
+<path d="M23 15v18l15-9z" fill="#241608"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#241608">
+<text x="50" y="31" font-size="20" font-weight="700">Play</text>
+<path d="M109 13v22" stroke="#a76028"/>
+<text x="128" y="30" font-size="15" font-weight="600">WebGPU</text>
+</g></svg>

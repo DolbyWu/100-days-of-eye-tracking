@@ -1,6 +1,8 @@
 # Ember Cat · WebGPU edition
 
-[Open the live piece](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) · [Unity project and capture credits](../README.md)
+[![Play Ember Cat · WebGPU](../media/play.svg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/)
+
+[▶ Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) · [中文网页指南](../README.zh-CN.md#网页版怎么玩) · [Unity project and capture credits](../README.md)
 
 Use a browser with WebGPU and hardware acceleration, over HTTPS or localhost. The viewer streams the existing 22 MB Cat.bin. No Unity install or Neon device is required.
 

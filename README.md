@@ -34,15 +34,17 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | 036 | The Hearing Brain | [Open Day 036](days/036-hearing-brain/) | [TouchDesigner setup](days/036-hearing-brain/#run-on-a-mac) |
 | 037 | Spatial Hearing | [Open Day 037](days/037-spatial-hearing/) | [Stereo demo](days/037-spatial-hearing/media/demo.mp4) |
 | 038 | Epley Maneuver Illustration | [Open Day 038](days/038-canalith/) | [Gesture demo](days/038-canalith/media/follow.mp4) |
-| 040 | Ember Cat · 4D Gaussian Splatting | [English](days/040-ember-cat/) · [中文](days/040-ember-cat/README.zh-CN.md) | [Play in WebGPU](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) |
+| 040 | Ember Cat · 4D Gaussian Splatting | [English](days/040-ember-cat/) · [中文](days/040-ember-cat/README.zh-CN.md) | [▶ Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) |
 
 Each entry is stored in `days/NNN-title/`. Eye5.js entries include a paste-ready sketch and mouse demo. Day 012 includes a TouchDesigner build script and simulated gaze. Entries retain their project day numbers; days not yet documented here are omitted rather than renumbered.
 
 ## Latest — Day 040 · Ember Cat
 
-[![A cat turns into golden splats and reveals a blue skeleton under gaze](days/040-ember-cat/media/Lift-preview.jpg)](days/040-ember-cat/)
+[![Play Ember Cat · WebGPU](days/040-ember-cat/media/play.svg)](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/)
 
-Lift the coat into embers with the left hand, roll the right wrist through seven views, and scan the moving cat with Neon or a webcam. [Try the WebGPU edition](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/) · [Unity project and controls](days/040-ember-cat/) · [中文说明](days/040-ember-cat/README.zh-CN.md)
+[![Play Ember Cat in your browser](days/040-ember-cat/media/web-player.png)](https://dolbywu.github.io/100-days-of-eye-tracking/days/040-ember-cat/demo/)
+
+Hover to scan the cat, drag to orbit and move **Disperse** to lift the fur into embers. Enable the webcam for optional gaze and hand controls. [Web guide](days/040-ember-cat/#play-in-the-browser) · [Unity project and controls](days/040-ember-cat/) · [中文说明](days/040-ember-cat/README.zh-CN.md)
 
 ## Day 038 · Epley Maneuver Illustration
 
