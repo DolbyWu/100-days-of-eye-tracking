@@ -7,6 +7,7 @@ Creative coding with the eyes. Earlier entries use the **Eye5.js / Donut MIDI Wo
 | Day | Work | Code and notes | Try it |
 | --- | --- | --- | --- |
 | 004 | Blink Bloom | [Open Day 004](days/004-blink-bloom/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/004-blink-bloom/demo/) |
+| 004 | Ember Cat · 4D Gaussian Splatting | [English](days/004-ember-cat/) · [中文](days/004-ember-cat/README.zh-CN.md) | [Gesture and gaze gallery](days/004-ember-cat/#seven-ways-to-see-the-same-cat) |
 | 005 | Golden Colonies | [Open Day 005](days/005-golden-colonies/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/005-golden-colonies/demo/) |
 | 006 | Green Neural Touch | [Open Day 006](days/006-green-neural-touch/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/006-green-neural-touch/demo/) |
 | 007 | Glass Crawler | [Open Day 007](days/007-glass-crawler/) | [Play](https://dolbywu.github.io/100-days-of-eye-tracking/days/007-glass-crawler/demo/) |
@@ -241,6 +242,12 @@ Made in our **Eye5.js / Donut MIDI Workshop Editor**, Golden Colonies turns gaze
 4. For live blinks, capture a two-second open-eye reference. See each day's requirements and controls.
 
 The mouse playgrounds run directly in the browser. Live eye tracking requires the Workshop and its local Neon connector. Device and visual-verification limits are documented per work.
+
+## Day 004 · Ember Cat
+
+[![A cat turns into golden splats and reveals a blue skeleton under gaze](days/004-ember-cat/media/Lift-preview.jpg)](days/004-ember-cat/)
+
+Lift the coat into embers with the left hand, roll the right wrist through seven views, and scan the moving cat with Neon. [Unity project and controls](days/004-ember-cat/) · [中文说明](days/004-ember-cat/README.zh-CN.md)
 
 ## Day 004 video and gallery
 

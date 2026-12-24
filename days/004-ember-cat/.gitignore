@@ -1,0 +1,12 @@
+/Library/
+/Build/
+/Logs/
+/Temp/
+/UserSettings/
+/.venv/
+*.dylib
+*.csproj
+*.sln
+__pycache__/
+*.csv
+*.log

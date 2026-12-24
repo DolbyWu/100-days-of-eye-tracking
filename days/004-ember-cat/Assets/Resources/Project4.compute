@@ -1,0 +1,58 @@
+#pragma kernel Clear
+#pragma kernel Cull
+#pragma kernel Prefix
+#pragma kernel Scatter
+#include "Drift.cginc"
+struct Data { uint p,q,s,c,m,t; };
+struct Block {float3 lo,hi,sl,sh,cl,ch,ml,mh; float4 time;};
+StructuredBuffer<Data> V;
+StructuredBuffer<float> Bounds;
+RWStructuredBuffer<uint> Counts;
+RWStructuredBuffer<uint> Args;
+RWStructuredBuffer<uint2> Active;
+RWStructuredBuffer<uint> Order;
+float Clock;
+float3 ViewUp,Origin,Right,Forward;
+int N;
+float3 triple(uint p){return float3(p>>21,(p>>11)&1023,p&2047)/float3(2047,1023,2047);}
+float3 at3(uint i){return float3(Bounds[i],Bounds[i+1],Bounds[i+2]);}
+float3 expand3(uint i,uint p){return lerp(at3(i),at3(i+3),triple(p));}
+[numthreads(128,1,1)]
+void Clear(uint id:SV_DispatchThreadID){
+ Counts[id]=0;
+ if(id==0){Args[0]=6;Args[1]=0;Args[2]=0;Args[3]=0;}
+}
+[numthreads(256,1,1)]
+void Cull(uint id:SV_DispatchThreadID){
+ if(id>=N)return;
+ uint b=(id>>8)*28;
+ uint t=V[id].t;
+ float dt=Clock-lerp(Bounds[b+26],Bounds[b+27],((t>>11)&1023)/1023.);
+ float d=dt*exp(-lerp(Bounds[b+24],Bounds[b+25],(t>>21)/2047.));
+ if(abs(d)>3.25)return;
+ if((V[id].c&255)*exp(-.5*d*d)<1.1)return;
+ float3 p=expand3(b,V[id].p)+dt*expand3(b+18,V[id].m)-Origin;
+ float3 world=p+Origin;
+ float4 smoke=drift(world,id);
+ if(smoke.x>=.999 || (Dissolve>=.999&&(Ember>.5?smoke.w>=0:smoke.w==0)))return;
+ p=world-Origin;
+ float z=dot(p,Forward);
+ if(z<.05||abs(dot(p,ViewUp))>.32*z||abs(dot(p,Right))>.48*z)return;
+ uint k=4095-(uint)clamp((z-.3)*4200,0,4095);
+ uint j;
+ InterlockedAdd(Args[1],1,j);
+ Active[j]=uint2(id,k);
+ InterlockedAdd(Counts[k],1);
+}
+[numthreads(1,1,1)]
+void Prefix(){
+ uint off=0;
+ [loop]for(int i=0;i<4096;i++){uint c=Counts[i];Counts[i]=off;off+=c;}
+}
+[numthreads(256,1,1)]
+void Scatter(uint id:SV_DispatchThreadID){
+ if(id>=Args[1])return;
+ uint2 v=Active[id];uint slot;
+ InterlockedAdd(Counts[v.y],1,slot);
+ Order[slot]=v.x;
+}
