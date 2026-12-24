@@ -105,7 +105,7 @@ function play(on) {
     "aria-label",
     on ? "Pause animation" : "Play animation",
   );
-  $("play").firstChild.firstChild.setAttribute("href", on ? "#stop" : "#start");
+  $("play").querySelector("use").setAttribute("href", on ? "#stop" : "#start");
 }
 function reset() {
   angle = -2.29;
@@ -203,11 +203,11 @@ $("cam").onclick = async () => {
     camera.stop();
     camera = null;
     hover = false;
-    $("cam").lastChild.textContent = "Enable camera";
+    $("cam").querySelector("span").textContent = "Enable camera";
     return;
   }
   $("cam").disabled = true;
-  $("cam").lastChild.textContent = "Starting…";
+  $("cam").querySelector("span").textContent = "Starting…";
   try {
     const { start } = await import("./vision.js");
     camera = await start({
@@ -225,11 +225,11 @@ $("cam").onclick = async () => {
       },
       stop: () => $("cam").click(),
     });
-    $("cam").lastChild.textContent = "Stop camera";
+    $("cam").querySelector("span").textContent = "Stop camera";
   } catch (e) {
     console.error(e);
     toast("Camera unavailable. Check permission and network, then retry.");
-    $("cam").lastChild.textContent = "Enable camera";
+    $("cam").querySelector("span").textContent = "Enable camera";
   } finally {
     $("cam").disabled = false;
   }
@@ -313,7 +313,7 @@ try {
       toast("WebGPU connection lost. Reload to restart.");
       return;
     }
-    $("load").lastChild.textContent = Math.round(p * 100) + "%";
+    $("load").querySelector("span").textContent = Math.round(p * 100) + "%";
   });
   $("load").hidden = true;
   document.body.classList.add("loaded");
