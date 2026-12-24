@@ -8,7 +8,7 @@
     />
     <title>Ember Cat · 040 — 100 Days of Eye Tracking</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=3" />
   </head>
   <body>
     <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
@@ -40,6 +40,7 @@
         <span class="number">DAY 040</span>
       </div>
       <nav>
+        <button id="perf" title="AI Performance Dashboard (P)" aria-controls="metrics" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 13h5l3-9 4 16 3-10 2 3h3"/></svg>AI<span>Performance</span></button>
         <button id="how">Guide</button
         ><button id="full" aria-label="Toggle fullscreen">
           <svg><use href="#expand" /></svg></button
@@ -48,6 +49,9 @@
         </button>
       </nav>
     </header>
+    <aside id="metrics" hidden aria-label="AI Performance Dashboard">
+      <b>AI Performance Dashboard</b><button aria-label="Close dashboard">×</button>
+    </aside>
     <main>
       <canvas
         id="scene"
@@ -151,6 +155,6 @@
       <button id="skip">Skip gaze · Hands only</button>
     </div>
     <div id="toast" role="status" hidden></div>
-    <script type="module" src="app.js?v=2"></script>
+    <script type="module" src="app.js?v=3"></script>
   </body>
 </html>

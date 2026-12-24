@@ -1,4 +1,5 @@
-import { createRenderer } from "./gpu.js";
+import { tick, cameraOff, measure } from "./dashboard.js";
+import { createRenderer } from "./gpu.js?v=3";
 import { drawBones } from "./bones.js";
 const $ = (id) => document.getElementById(id),
   scene = $("scene"),
@@ -201,6 +202,7 @@ $("cam").onclick = async () => {
   if (camera) {
     if (camera.left) lift(0);
     camera.stop();
+    cameraOff();
     camera = null;
     hover = false;
     $("cam").querySelector("span").textContent = "Enable camera";
@@ -209,8 +211,9 @@ $("cam").onclick = async () => {
   $("cam").disabled = true;
   $("cam").querySelector("span").textContent = "Starting…";
   try {
-    const { start } = await import("./vision.js");
+    const { start } = await import("./vision.js?v=3");
     camera = await start({
+      measure,
       $,
       toast,
       lift,
@@ -304,6 +307,7 @@ function frame(now) {
     ...offset,
     amount,
   ]);
+  tick();
   drawBones(ctx, time, { side, up, fwd, dist, focal: viewFocal }, scan);
   requestAnimationFrame(frame);
 }

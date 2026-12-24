@@ -1,3 +1,4 @@
+import { gpuTimer } from "./dashboard.js";
 export async function createRenderer(canvas, progress) {
   const adapter = await navigator.gpu?.requestAdapter({
     powerPreference: "high-performance",
@@ -6,7 +7,12 @@ export async function createRenderer(canvas, progress) {
     throw Error(
       "WebGPU unavailable. Open in a WebGPU-enabled browser with hardware acceleration.",
     );
-  const device = await adapter.requestDevice(),
+  const device = await adapter.requestDevice({
+      requiredFeatures: adapter.features.has("timestamp-query")
+        ? ["timestamp-query"]
+        : [],
+    }),
+    sample = gpuTimer(device),
     ctx = canvas.getContext("webgpu"),
     format = navigator.gpu.getPreferredCanvasFormat();
   ctx.configure({ device, format, alphaMode: "premultiplied" });
@@ -89,7 +95,8 @@ export async function createRenderer(canvas, progress) {
     const enc = device.createCommandEncoder();
     enc.clearBuffer(args);
     enc.clearBuffer(bins);
-    const c = enc.beginComputePass();
+    const timing = sample();
+    const c = enc.beginComputePass({ timestampWrites: timing?.compute });
     for (const [p, g, count] of kernels) {
       c.setPipeline(p);
       c.setBindGroup(0, g);
@@ -97,6 +104,7 @@ export async function createRenderer(canvas, progress) {
     }
     c.end();
     const r = enc.beginRenderPass({
+      timestampWrites: timing?.render,
       colorAttachments: [
         {
           view: ctx.getCurrentTexture().createView(),
@@ -110,6 +118,8 @@ export async function createRenderer(canvas, progress) {
     r.setBindGroup(0, group);
     r.drawIndirect(args, 0);
     r.end();
+    timing?.encode(enc);
     device.queue.submit([enc.finish()]);
+    timing?.collect();
   };
 }

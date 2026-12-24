@@ -42,7 +42,7 @@ function fit([center, left, right, up, down]) {
     ];
   };
 }
-export async function start({ $, toast, lift, orbit, step, gaze, hand, stop }) {
+export async function start({ measure, $, toast, lift, orbit, step, gaze, hand, stop }) {
   const video = $("tracker").querySelector("video"),
     status = $("tracking"),
     panel = $("cal"),
@@ -231,7 +231,7 @@ export async function start({ $, toast, lift, orbit, step, gaze, hand, stop }) {
     await video.play();
     $("tracker").hidden = false;
     status.textContent = "LOADING MODELS";
-    worker = new Worker("./tracker.js");
+    worker = new Worker("./tracker.js?v=3");
     await new Promise((resolve, reject) => {
       const timeout = setTimeout(() => reject(Error("Model timeout")), 60000);
       const done = (err) => {
@@ -258,6 +258,8 @@ export async function start({ $, toast, lift, orbit, step, gaze, hand, stop }) {
         return;
       }
       const now = performance.now();
+      measure(0, data.eyeMs);
+      measure(1, data.handMs);
       trackEye(data.face, now);
       if (!calibrating) trackHands(data.hands, now);
     };

@@ -10,6 +10,8 @@
 
 Use a WebGPU-capable browser with hardware acceleration. Allow the first **22 MB** download to finish. The five-second capture loops automatically. No installation, camera or Neon glasses are required.
 
+Toggle **AI Performance** with **P**. Enable the camera to time MediaPipe face/iris and hand calls, including frames with no detections. GPU time samples WebGPU compute and draw passes where timestamps are supported. FPS counts submitted frames. The charts show 250 ms averages over 10 seconds with independent scales.
+
 | Try this | What happens |
 | --- | --- |
 | Hover over the chest or touch the cat | **X-ray** reveals blue skeletal points. Toggle it in the bottom bar. |

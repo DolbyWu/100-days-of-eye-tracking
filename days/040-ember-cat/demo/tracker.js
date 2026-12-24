@@ -31,9 +31,13 @@ onmessage = async ({ data }) => {
       await initialize();
       return;
     }
+    const start = performance.now();
     const f = face.detectForVideo(image, stamp).faceLandmarks[0];
+    const mid = performance.now();
     const h = hands.detectForVideo(image, stamp);
     postMessage({
+      eyeMs: mid - start,
+      handMs: performance.now() - mid,
       face:
         f &&
         [33, 133, 159, 145, 468, 362, 263, 386, 374, 473, 1].map((i) => f[i]),
